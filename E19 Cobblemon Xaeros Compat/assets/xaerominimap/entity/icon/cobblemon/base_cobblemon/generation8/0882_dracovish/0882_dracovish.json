@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0882_dracovish/dracovish.png": "normal_sprite:regular/0882_dracovish.png",
+    "cobblemon:textures/pokemon/0882_dracovish/dracovish.png#alpha": "normal_sprite:alpha/regular/0882_dracovish.png",
+
+    "cobblemon:textures/pokemon/0882_dracovish/dracovish_shiny.png": "normal_sprite:shiny/0882_dracovish_shiny.png",
+    "cobblemon:textures/pokemon/0882_dracovish/dracovish_shiny.png#alpha": "normal_sprite:alpha/shiny/0882_dracovish_shiny.png"
+  }
+}

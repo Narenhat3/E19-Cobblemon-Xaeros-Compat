@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0509_purrloin/purrloin.png": "normal_sprite:regular/0509_purrloin.png",
+    "cobblemon:textures/pokemon/0509_purrloin/purrloin.png#alpha": "normal_sprite:alpha/regular/0509_purrloin.png",
+
+    "cobblemon:textures/pokemon/0509_purrloin/purrloin_shiny.png": "normal_sprite:shiny/0509_purrloin_shiny.png",
+    "cobblemon:textures/pokemon/0509_purrloin/purrloin_shiny.png#alpha": "normal_sprite:alpha/shiny/0509_purrloin_shiny.png"
+  }
+}

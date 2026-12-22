@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0964_palafin/palafin.png": "normal_sprite:regular/0964_palafin.png",
+    "cobblemon:textures/pokemon/0964_palafin/palafin.png#alpha": "normal_sprite:alpha/regular/0964_palafin.png",
+
+    "cobblemon:textures/pokemon/0964_palafin/palafin_shiny.png": "normal_sprite:shiny/0964_palafin_shiny.png",
+    "cobblemon:textures/pokemon/0964_palafin/palafin_shiny.png#alpha": "normal_sprite:alpha/shiny/0964_palafin_shiny.png",
+
+    "cobblemon:textures/pokemon/0964_palafin/palafin_hero.png": "normal_sprite:regular/0964_palafin_hero.png",
+    "cobblemon:textures/pokemon/0964_palafin/palafin_hero.png#alpha": "normal_sprite:alpha/regular/0964_palafin_hero.png",
+
+    "cobblemon:textures/pokemon/0964_palafin/palafin_hero_shiny.png": "normal_sprite:shiny/0964_palafin_hero_shiny.png",
+    "cobblemon:textures/pokemon/0964_palafin/palafin_hero_shiny.png#alpha": "normal_sprite:alpha/shiny/0964_palafin_hero_shiny.png",
+
+    "cobblemon:textures/pokemon/0964_palafin/palafin_zero.png": "normal_sprite:regular/0964_palafin.png",
+    "cobblemon:textures/pokemon/0964_palafin/palafin_zero.png#alpha": "normal_sprite:alpha/regular/0964_palafin.png",
+
+    "cobblemon:textures/pokemon/0964_palafin/palafin_zero_shiny.png": "normal_sprite:shiny/0964_palafin_shiny.png",
+    "cobblemon:textures/pokemon/0964_palafin/palafin_zero_shiny.png#alpha": "normal_sprite:alpha/shiny/0964_palafin_shiny.png"
+  }
+}

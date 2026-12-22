@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty.png": "normal_sprite:regular/0560_scrafty.png",
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty.png#alpha": "normal_sprite:alpha/regular/0560_scrafty.png",
+
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty_shiny.png": "normal_sprite:shiny/0560_scrafty_shiny.png",
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty_shiny.png#alpha": "normal_sprite:alpha/shiny/0560_scrafty_shiny.png",
+
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty_mega.png": "normal_sprite:regular/0560_scrafty_mega.png",
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty_mega.png#alpha": "normal_sprite:alpha/regular/0560_scrafty_mega.png",
+
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty_mega_shiny.png": "normal_sprite:shiny/0560_scrafty_mega_shiny.png",
+    "cobblemon:textures/pokemon/0560_scrafty/scrafty_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0560_scrafty_mega_shiny.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc.png": "normal_sprite:regular/0745_lycanroc_midday.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc.png#alpha": "normal_sprite:alpha/regular/0745_lycanroc_midday.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_shiny.png": "normal_sprite:shiny/0745_lycanroc_midday_shiny.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_shiny.png#alpha": "normal_sprite:alpha/shiny/0745_lycanroc_midday_shiny.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_dusk.png": "normal_sprite:regular/0745_lycanroc_dusk.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_dusk.png#alpha": "normal_sprite:alpha/regular/0745_lycanroc_dusk.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_dusk_shiny.png": "normal_sprite:shiny/0745_lycanroc_dusk_shiny.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_dusk_shiny.png#alpha": "normal_sprite:alpha/shiny/0745_lycanroc_dusk_shiny.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday.png": "normal_sprite:regular/0745_lycanroc_midday.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday.png#alpha": "normal_sprite:alpha/regular/0745_lycanroc_midday.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday_shiny.png": "normal_sprite:shiny/0745_lycanroc_midday_shiny.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday_shiny.png#alpha": "normal_sprite:alpha/shiny/0745_lycanroc_midday_shiny.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday.png#midday-form": "normal_sprite:regular/0745_lycanroc_midday.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday.png#midday-form,alpha": "normal_sprite:alpha/regular/0745_lycanroc_midday.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday_shiny.png#midday-form": "normal_sprite:shiny/0745_lycanroc_midday_shiny.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midday_shiny.png#midday-form,alpha": "normal_sprite:alpha/shiny/0745_lycanroc_midday_shiny.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midnight.png": "normal_sprite:regular/0745_lycanroc_midnight.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midnight.png#alpha": "normal_sprite:alpha/regular/0745_lycanroc_midnight.png",
+
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midnight_shiny.png": "normal_sprite:shiny/0745_lycanroc_midnight_shiny.png",
+    "cobblemon:textures/pokemon/0745_lycanroc/lycanroc_midnight_shiny.png#alpha": "normal_sprite:alpha/shiny/0745_lycanroc_midnight_shiny.png"
+  }
+}

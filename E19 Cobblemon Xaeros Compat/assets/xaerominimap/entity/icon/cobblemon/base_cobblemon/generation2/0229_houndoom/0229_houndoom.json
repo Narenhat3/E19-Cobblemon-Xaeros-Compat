@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom.png": "normal_sprite:regular/0229_houndoom.png",
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom.png#alpha": "normal_sprite:alpha/regular/0229_houndoom.png",
+
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_shiny.png": "normal_sprite:shiny/0229_houndoom_shiny.png",
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_shiny.png#alpha": "normal_sprite:alpha/shiny/0229_houndoom_shiny.png",
+
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom.png#female": "normal_sprite:regular/0229_houndoom_female.png",
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom.png#female,alpha": "normal_sprite:alpha/regular/0229_houndoom_female.png",
+
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_shiny.png#female": "normal_sprite:shiny/0229_houndoom_female_shiny.png",
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0229_houndoom_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_mega.png": "normal_sprite:regular/0229_houndoom_mega.png",
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_mega.png#alpha": "normal_sprite:alpha/regular/0229_houndoom_mega.png",
+
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_mega_shiny.png": "normal_sprite:shiny/0229_houndoom_mega_shiny.png",
+    "cobblemon:textures/pokemon/0229_houndoom/houndoom_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0229_houndoom_mega_shiny.png"
+  }
+}

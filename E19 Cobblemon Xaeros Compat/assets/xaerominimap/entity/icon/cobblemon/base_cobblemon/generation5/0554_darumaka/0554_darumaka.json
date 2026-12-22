@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka.png": "normal_sprite:regular/0554_darumaka.png",
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka.png#alpha": "normal_sprite:alpha/regular/0554_darumaka.png",
+
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka_shiny.png": "normal_sprite:shiny/0554_darumaka_shiny.png",
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka_shiny.png#alpha": "normal_sprite:alpha/shiny/0554_darumaka_shiny.png",
+
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka_galarian.png": "normal_sprite:regular/0554_darumaka_galarian.png",
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka_galarian.png#alpha": "normal_sprite:alpha/regular/0554_darumaka_galarian.png",
+
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka_galarian_shiny.png": "normal_sprite:shiny/0554_darumaka_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0554_darumaka/darumaka_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0554_darumaka_galarian_shiny.png"
+  }
+}

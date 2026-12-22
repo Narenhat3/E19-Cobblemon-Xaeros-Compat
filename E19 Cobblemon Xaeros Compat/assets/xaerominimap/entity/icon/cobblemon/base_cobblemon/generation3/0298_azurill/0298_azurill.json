@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0298_azurill/azurill.png": "normal_sprite:regular/0298_azurill.png",
+    "cobblemon:textures/pokemon/0298_azurill/azurill.png#alpha": "normal_sprite:alpha/regular/0298_azurill.png",
+
+    "cobblemon:textures/pokemon/0298_azurill/azurill_shiny.png": "normal_sprite:shiny/0298_azurill_shiny.png",
+    "cobblemon:textures/pokemon/0298_azurill/azurill_shiny.png#alpha": "normal_sprite:alpha/shiny/0298_azurill_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0519_pidove/pidove.png": "normal_sprite:regular/0519_pidove.png",
+    "cobblemon:textures/pokemon/0519_pidove/pidove.png#alpha": "normal_sprite:alpha/regular/0519_pidove.png",
+
+    "cobblemon:textures/pokemon/0519_pidove/pidove_shiny.png": "normal_sprite:shiny/0519_pidove_shiny.png",
+    "cobblemon:textures/pokemon/0519_pidove/pidove_shiny.png#alpha": "normal_sprite:alpha/shiny/0519_pidove_shiny.png",
+
+    "cobblemon:textures/pokemon/0519_pidove/pidove.png#female": "normal_sprite:regular/0519_pidove_female.png",
+    "cobblemon:textures/pokemon/0519_pidove/pidove.png#female,alpha": "normal_sprite:alpha/regular/0519_pidove_female.png",
+
+    "cobblemon:textures/pokemon/0519_pidove/pidove_shiny.png#female": "normal_sprite:shiny/0519_pidove_female_shiny.png",
+    "cobblemon:textures/pokemon/0519_pidove/pidove_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0519_pidove_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0519_pidove/pidove.png#male": "normal_sprite:regular/0519_pidove_male.png",
+    "cobblemon:textures/pokemon/0519_pidove/pidove.png#male,alpha": "normal_sprite:alpha/regular/0519_pidove_male.png",
+
+    "cobblemon:textures/pokemon/0519_pidove/pidove_shiny.png#male": "normal_sprite:shiny/0519_pidove_male_shiny.png",
+    "cobblemon:textures/pokemon/0519_pidove/pidove_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0519_pidove_male_shiny.png"
+  }
+}

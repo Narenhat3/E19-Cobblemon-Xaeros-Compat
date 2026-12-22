@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0886_drakloak/drakloak.png": "normal_sprite:regular/0886_drakloak.png",
+    "cobblemon:textures/pokemon/0886_drakloak/drakloak.png#alpha": "normal_sprite:alpha/regular/0886_drakloak.png",
+
+    "cobblemon:textures/pokemon/0886_drakloak/drakloak_shiny.png": "normal_sprite:shiny/0886_drakloak_shiny.png",
+    "cobblemon:textures/pokemon/0886_drakloak/drakloak_shiny.png#alpha": "normal_sprite:alpha/shiny/0886_drakloak_shiny.png"
+  }
+}

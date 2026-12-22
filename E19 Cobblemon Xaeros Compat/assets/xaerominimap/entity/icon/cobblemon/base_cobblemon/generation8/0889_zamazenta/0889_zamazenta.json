@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta.png": "normal_sprite:regular/0889_zamazenta.png",
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta.png#alpha": "normal_sprite:alpha/regular/0889_zamazenta.png",
+
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_shiny.png": "normal_sprite:shiny/0889_zamazenta_shiny.png",
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_shiny.png#alpha": "normal_sprite:alpha/shiny/0889_zamazenta_shiny.png",
+
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_behemoth.png": "normal_sprite:regular/0889_zamazenta_behemoth.png",
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_behemoth.png#alpha": "normal_sprite:alpha/regular/0889_zamazenta_behemoth.png",
+
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_behemoth_shiny.png": "normal_sprite:shiny/0889_zamazenta_behemoth_shiny.png",
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_behemoth_shiny.png#alpha": "normal_sprite:alpha/shiny/0889_zamazenta_behemoth_shiny.png",
+
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_crown.png": "normal_sprite:regular/0889_zamazenta_crown.png",
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_crown.png#alpha": "normal_sprite:alpha/regular/0889_zamazenta_crown.png",
+
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_crown_shiny.png": "normal_sprite:shiny/0889_zamazenta_crown_shiny.png",
+    "cobblemon:textures/pokemon/0889_zamazenta/zamazenta_crown_shiny.png#alpha": "normal_sprite:alpha/shiny/0889_zamazenta_crown_shiny.png"
+  }
+}

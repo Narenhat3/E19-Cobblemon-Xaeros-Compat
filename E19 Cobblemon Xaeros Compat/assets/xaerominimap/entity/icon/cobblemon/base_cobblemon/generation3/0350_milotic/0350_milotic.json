@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0350_milotic/milotic.png": "normal_sprite:regular/0350_milotic.png",
+    "cobblemon:textures/pokemon/0350_milotic/milotic.png#alpha": "normal_sprite:alpha/regular/0350_milotic.png",
+
+    "cobblemon:textures/pokemon/0350_milotic/milotic_shiny.png": "normal_sprite:shiny/0350_milotic_shiny.png",
+    "cobblemon:textures/pokemon/0350_milotic/milotic_shiny.png#alpha": "normal_sprite:alpha/shiny/0350_milotic_shiny.png",
+
+    "cobblemon:textures/pokemon/0350_milotic/milotic.png#female": "normal_sprite:regular/0350_milotic_female.png",
+    "cobblemon:textures/pokemon/0350_milotic/milotic.png#female,alpha": "normal_sprite:alpha/regular/0350_milotic_female.png",
+
+    "cobblemon:textures/pokemon/0350_milotic/milotic_shiny.png#female": "normal_sprite:shiny/0350_milotic_female_shiny.png",
+    "cobblemon:textures/pokemon/0350_milotic/milotic_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0350_milotic_female_shiny.png"
+  }
+}

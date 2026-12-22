@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0023_ekans/ekans.png": "normal_sprite:regular/0023_ekans.png",
+    "cobblemon:textures/pokemon/0023_ekans/ekans.png#alpha": "normal_sprite:alpha/regular/0023_ekans.png",
+
+    "cobblemon:textures/pokemon/0023_ekans/ekans_shiny.png": "normal_sprite:shiny/0023_ekans_shiny.png",
+    "cobblemon:textures/pokemon/0023_ekans/ekans_shiny.png#alpha": "normal_sprite:alpha/shiny/0023_ekans_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0259_marshtomp/marshtomp.png": "normal_sprite:regular/0259_marshtomp.png",
+    "cobblemon:textures/pokemon/0259_marshtomp/marshtomp.png#alpha": "normal_sprite:alpha/regular/0259_marshtomp.png",
+
+    "cobblemon:textures/pokemon/0259_marshtomp/marshtomp_shiny.png": "normal_sprite:shiny/0259_marshtomp_shiny.png",
+    "cobblemon:textures/pokemon/0259_marshtomp/marshtomp_shiny.png#alpha": "normal_sprite:alpha/shiny/0259_marshtomp_shiny.png"
+  }
+}

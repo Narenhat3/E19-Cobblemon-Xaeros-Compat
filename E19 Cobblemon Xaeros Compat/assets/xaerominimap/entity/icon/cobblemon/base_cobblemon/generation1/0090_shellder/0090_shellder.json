@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0090_shellder/shellder.png": "normal_sprite:regular/0090_shellder.png",
+    "cobblemon:textures/pokemon/0090_shellder/shellder.png#alpha": "normal_sprite:alpha/regular/0090_shellder.png",
+
+    "cobblemon:textures/pokemon/0090_shellder/shellder_shiny.png": "normal_sprite:shiny/0090_shellder_shiny.png",
+    "cobblemon:textures/pokemon/0090_shellder/shellder_shiny.png#alpha": "normal_sprite:alpha/shiny/0090_shellder_shiny.png"
+  }
+}

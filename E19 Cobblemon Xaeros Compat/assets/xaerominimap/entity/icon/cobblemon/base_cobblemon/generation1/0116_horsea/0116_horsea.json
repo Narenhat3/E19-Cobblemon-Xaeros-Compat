@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0116_horsea/horsea.png": "normal_sprite:regular/0116_horsea.png",
+    "cobblemon:textures/pokemon/0116_horsea/horsea.png#alpha": "normal_sprite:alpha/regular/0116_horsea.png",
+
+    "cobblemon:textures/pokemon/0116_horsea/horsea_shiny.png": "normal_sprite:shiny/0116_horsea_shiny.png",
+    "cobblemon:textures/pokemon/0116_horsea/horsea_shiny.png#alpha": "normal_sprite:alpha/shiny/0116_horsea_shiny.png"
+  }
+}

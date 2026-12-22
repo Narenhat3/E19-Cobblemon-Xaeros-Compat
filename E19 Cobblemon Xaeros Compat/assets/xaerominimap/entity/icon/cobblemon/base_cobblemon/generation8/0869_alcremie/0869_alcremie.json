@@ -1,0 +1,219 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-berry": "normal_sprite:shiny/0869_alcremie_berry_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-berry,alpha": "normal_sprite:alpha/shiny/0869_alcremie_berry_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-clover": "normal_sprite:shiny/0869_alcremie_clover_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-clover,alpha": "normal_sprite:alpha/shiny/0869_alcremie_clover_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-flower": "normal_sprite:shiny/0869_alcremie_flower_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-flower,alpha": "normal_sprite:alpha/shiny/0869_alcremie_flower_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-love": "normal_sprite:shiny/0869_alcremie_heart_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-love,alpha": "normal_sprite:alpha/shiny/0869_alcremie_heart_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-ribbon": "normal_sprite:shiny/0869_alcremie_ribbon_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-ribbon,alpha": "normal_sprite:alpha/shiny/0869_alcremie_ribbon_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-star": "normal_sprite:shiny/0869_alcremie_star_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-star,alpha": "normal_sprite:alpha/shiny/0869_alcremie_star_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-strawberry": "normal_sprite:shiny/0869_alcremie_strawberry_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_shiny.png#decoration-strawberry,alpha": "normal_sprite:alpha/shiny/0869_alcremie_strawberry_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_caramel.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_caramel.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_caramel.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_gigantamax.png": "normal_sprite:regular/0869_alcremie_gigantamax.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_gigantamax.png#alpha": "normal_sprite:alpha/regular/0869_alcremie_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_gigantamax_shiny.png": "normal_sprite:shiny/0869_alcremie_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0869_alcremie_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_lemon.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_lemon.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_lemon.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_matcha.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_matcha.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_matcha.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_mint.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_mint.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_mint.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_rainbowswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rainbowswirl.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_rainbowswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_ruby.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_ruby.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_ruby.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_rubyswirl.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_rubyswirl.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_rubyswirl.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_salted.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_salted.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_salted.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-berry": "normal_sprite:regular/0869_alcremie_berry_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-berry,alpha": "normal_sprite:alpha/regular/0869_alcremie_berry_vanilla.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-clover": "normal_sprite:regular/0869_alcremie_clover_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-clover,alpha": "normal_sprite:alpha/regular/0869_alcremie_clover_vanilla.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-flower": "normal_sprite:regular/0869_alcremie_flower_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-flower,alpha": "normal_sprite:alpha/regular/0869_alcremie_flower_vanilla.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-love": "normal_sprite:regular/0869_alcremie_heart_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-love,alpha": "normal_sprite:alpha/regular/0869_alcremie_heart_vanilla.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-ribbon": "normal_sprite:regular/0869_alcremie_ribbon_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-ribbon,alpha": "normal_sprite:alpha/regular/0869_alcremie_ribbon_vanilla.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-star": "normal_sprite:regular/0869_alcremie_star_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-star,alpha": "normal_sprite:alpha/regular/0869_alcremie_star_vanilla.png",
+
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-strawberry": "normal_sprite:regular/0869_alcremie_strawberry_vanilla.png",
+    "cobblemon:textures/pokemon/0869_alcremie/alcremie_vanilla.png#decoration-strawberry,alpha": "normal_sprite:alpha/regular/0869_alcremie_strawberry_vanilla.png"
+  }
+}

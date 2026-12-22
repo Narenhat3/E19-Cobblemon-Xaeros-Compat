@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0895_regidrago/regidrago.png": "normal_sprite:regular/0895_regidrago.png",
+    "cobblemon:textures/pokemon/0895_regidrago/regidrago.png#alpha": "normal_sprite:alpha/regular/0895_regidrago.png",
+
+    "cobblemon:textures/pokemon/0895_regidrago/regidrago_shiny.png": "normal_sprite:shiny/0895_regidrago_shiny.png",
+    "cobblemon:textures/pokemon/0895_regidrago/regidrago_shiny.png#alpha": "normal_sprite:alpha/shiny/0895_regidrago_shiny.png"
+  }
+}

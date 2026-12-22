@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_female.png": "normal_sprite:regular/0450_hippowdon_female.png",
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_female.png#alpha": "normal_sprite:alpha/regular/0450_hippowdon_female.png",
+
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_female_shiny.png": "normal_sprite:shiny/0450_hippowdon_female_shiny.png",
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_female_shiny.png#alpha": "normal_sprite:alpha/shiny/0450_hippowdon_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_male.png": "normal_sprite:regular/0450_hippowdon_male.png",
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_male.png#alpha": "normal_sprite:alpha/regular/0450_hippowdon_male.png",
+
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_male_shiny.png": "normal_sprite:shiny/0450_hippowdon_male_shiny.png",
+    "cobblemon:textures/pokemon/0450_hippowdon/hippowdon_male_shiny.png#alpha": "normal_sprite:alpha/shiny/0450_hippowdon_male_shiny.png"
+  }
+}

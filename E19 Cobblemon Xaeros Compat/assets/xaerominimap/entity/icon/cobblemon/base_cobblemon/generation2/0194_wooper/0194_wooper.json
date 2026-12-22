@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png": "normal_sprite:regular/0194_wooper.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#alpha": "normal_sprite:alpha/regular/0194_wooper.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png": "normal_sprite:shiny/0194_wooper_shiny.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#alpha": "normal_sprite:alpha/shiny/0194_wooper_shiny.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#female": "normal_sprite:regular/0194_wooper_female.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#female,alpha": "normal_sprite:alpha/regular/0194_wooper_female.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#female": "normal_sprite:shiny/0194_wooper_female_shiny.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0194_wooper_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#wooper_heart": "normal_sprite:regular/0194_wooper_heart.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#wooper_heart,alpha": "normal_sprite:alpha/regular/0194_wooper_heart.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#wooper_heart": "normal_sprite:shiny/0194_wooper_heart_shiny.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#wooper_heart,alpha": "normal_sprite:alpha/shiny/0194_wooper_heart_shiny.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#female,wooper_heart": "normal_sprite:regular/0194_wooper_heart_female.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper.png#female,wooper_heart,alpha": "normal_sprite:alpha/regular/0194_wooper_heart_female.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#female,wooper_heart": "normal_sprite:shiny/0194_wooper_heart_female_shiny.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper_shiny.png#female,wooper_heart,alpha": "normal_sprite:alpha/shiny/0194_wooper_heart_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper_paldean.png": "normal_sprite:regular/0194_wooper_paldean.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper_paldean.png#alpha": "normal_sprite:alpha/regular/0194_wooper_paldean.png",
+
+    "cobblemon:textures/pokemon/0194_wooper/wooper_paldean_shiny.png": "normal_sprite:shiny/0194_wooper_paldean_shiny.png",
+    "cobblemon:textures/pokemon/0194_wooper/wooper_paldean_shiny.png#alpha": "normal_sprite:alpha/shiny/0194_wooper_paldean_shiny.png"
+  }
+}

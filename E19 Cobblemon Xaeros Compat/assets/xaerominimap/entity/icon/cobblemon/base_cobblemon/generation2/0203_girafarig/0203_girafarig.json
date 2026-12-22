@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig.png": "normal_sprite:regular/0203_girafarig.png",
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig.png#alpha": "normal_sprite:alpha/regular/0203_girafarig.png",
+
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig_shiny.png": "normal_sprite:shiny/0203_girafarig_shiny.png",
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig_shiny.png#alpha": "normal_sprite:alpha/shiny/0203_girafarig_shiny.png",
+
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig.png#female": "normal_sprite:regular/0203_girafarig_female.png",
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig.png#female,alpha": "normal_sprite:alpha/regular/0203_girafarig_female.png",
+
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig_shiny.png#female": "normal_sprite:shiny/0203_girafarig_female_shiny.png",
+    "cobblemon:textures/pokemon/0203_girafarig/girafarig_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0203_girafarig_female_shiny.png"
+  }
+}

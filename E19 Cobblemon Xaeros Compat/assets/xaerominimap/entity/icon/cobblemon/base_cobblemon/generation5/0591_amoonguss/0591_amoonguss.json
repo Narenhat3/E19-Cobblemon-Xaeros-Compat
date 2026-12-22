@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0591_amoonguss/amoonguss.png": "normal_sprite:regular/0591_amoonguss.png",
+    "cobblemon:textures/pokemon/0591_amoonguss/amoonguss.png#alpha": "normal_sprite:alpha/regular/0591_amoonguss.png",
+
+    "cobblemon:textures/pokemon/0591_amoonguss/amoonguss_shiny.png": "normal_sprite:shiny/0591_amoonguss_shiny.png",
+    "cobblemon:textures/pokemon/0591_amoonguss/amoonguss_shiny.png#alpha": "normal_sprite:alpha/shiny/0591_amoonguss_shiny.png"
+  }
+}

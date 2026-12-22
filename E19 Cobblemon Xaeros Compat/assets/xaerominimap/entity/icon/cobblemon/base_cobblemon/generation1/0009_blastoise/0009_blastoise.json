@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise.png": "normal_sprite:regular/0009_blastoise.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise.png#alpha": "normal_sprite:alpha/regular/0009_blastoise.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_shiny.png": "normal_sprite:shiny/0009_blastoise_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_shiny.png#alpha": "normal_sprite:alpha/shiny/0009_blastoise_shiny.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise.png#cosmetic_item-black_glasses": "normal_sprite:regular/0009_blastoise_black_glasses.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/regular/0009_blastoise_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_shiny.png#cosmetic_item-black_glasses": "normal_sprite:shiny/0009_blastoise_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/shiny/0009_blastoise_black_glasses_shiny.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise.png#cosmetic_item-wise_glasses": "normal_sprite:regular/0009_blastoise_wise_glasses.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/regular/0009_blastoise_wise_glasses.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_shiny.png#cosmetic_item-wise_glasses": "normal_sprite:shiny/0009_blastoise_wise_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_shiny.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/shiny/0009_blastoise_wise_glasses_shiny.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax.png": "normal_sprite:regular/0009_blastoise_gigantamax.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax.png#alpha": "normal_sprite:alpha/regular/0009_blastoise_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_shiny.png": "normal_sprite:shiny/0009_blastoise_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0009_blastoise_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png": "normal_sprite:regular/0009_blastoise_mega.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png#alpha": "normal_sprite:alpha/regular/0009_blastoise_mega.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png": "normal_sprite:shiny/0009_blastoise_mega_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0009_blastoise_mega_shiny.png"
+  }
+}

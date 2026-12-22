@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur.png": "normal_sprite:regular/0003_venusaur.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur.png#alpha": "normal_sprite:alpha/regular/0003_venusaur.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_shiny.png": "normal_sprite:shiny/0003_venusaur_shiny.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_shiny.png#alpha": "normal_sprite:alpha/shiny/0003_venusaur_shiny.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur.png#female": "normal_sprite:regular/0003_venusaur_female.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur.png#female,alpha": "normal_sprite:alpha/regular/0003_venusaur_female.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_shiny.png#female": "normal_sprite:shiny/0003_venusaur_female_shiny.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0003_venusaur_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_gigantamax.png": "normal_sprite:regular/0003_venusaur_gigantamax.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_gigantamax.png#alpha": "normal_sprite:alpha/regular/0003_venusaur_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_gigantamax_shiny.png": "normal_sprite:shiny/0003_venusaur_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0003_venusaur_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_mega.png": "normal_sprite:regular/0003_venusaur_mega.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_mega.png#alpha": "normal_sprite:alpha/regular/0003_venusaur_mega.png",
+
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_mega_shiny.png": "normal_sprite:shiny/0003_venusaur_mega_shiny.png",
+    "cobblemon:textures/pokemon/0003_venusaur/venusaur_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0003_venusaur_mega_shiny.png"
+  }
+}

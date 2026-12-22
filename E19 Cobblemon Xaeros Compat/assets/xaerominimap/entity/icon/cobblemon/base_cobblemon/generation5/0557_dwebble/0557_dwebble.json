@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0557_dwebble/dwebble.png": "normal_sprite:regular/0557_dwebble.png",
+    "cobblemon:textures/pokemon/0557_dwebble/dwebble.png#alpha": "normal_sprite:alpha/regular/0557_dwebble.png",
+
+    "cobblemon:textures/pokemon/0557_dwebble/dwebble_shiny.png": "normal_sprite:shiny/0557_dwebble_shiny.png",
+    "cobblemon:textures/pokemon/0557_dwebble/dwebble_shiny.png#alpha": "normal_sprite:alpha/shiny/0557_dwebble_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1005_roaringmoon/roaringmoon.png": "normal_sprite:regular/1005_roaringmoon.png",
+    "cobblemon:textures/pokemon/1005_roaringmoon/roaringmoon.png#alpha": "normal_sprite:alpha/regular/1005_roaringmoon.png",
+
+    "cobblemon:textures/pokemon/1005_roaringmoon/roaringmoon_shiny.png": "normal_sprite:shiny/1005_roaringmoon_shiny.png",
+    "cobblemon:textures/pokemon/1005_roaringmoon/roaringmoon_shiny.png#alpha": "normal_sprite:alpha/shiny/1005_roaringmoon_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo.png": "normal_sprite:regular/0319_sharpedo.png",
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo.png#alpha": "normal_sprite:alpha/regular/0319_sharpedo.png",
+
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo_shiny.png": "normal_sprite:shiny/0319_sharpedo_shiny.png",
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo_shiny.png#alpha": "normal_sprite:alpha/shiny/0319_sharpedo_shiny.png",
+
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo_mega.png": "normal_sprite:regular/0319_sharpedo_mega.png",
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo_mega.png#alpha": "normal_sprite:alpha/regular/0319_sharpedo_mega.png",
+
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo_mega_shiny.png": "normal_sprite:shiny/0319_sharpedo_mega_shiny.png",
+    "cobblemon:textures/pokemon/0319_sharpedo/sharpedo_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0319_sharpedo_mega_shiny.png"
+  }
+}

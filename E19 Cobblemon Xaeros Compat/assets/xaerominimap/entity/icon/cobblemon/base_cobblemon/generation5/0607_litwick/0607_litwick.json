@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0607_litwick/litwick.png": "normal_sprite:regular/0607_litwick.png",
+    "cobblemon:textures/pokemon/0607_litwick/litwick.png#alpha": "normal_sprite:alpha/regular/0607_litwick.png",
+
+    "cobblemon:textures/pokemon/0607_litwick/litwick_shiny.png": "normal_sprite:shiny/0607_litwick_shiny.png",
+    "cobblemon:textures/pokemon/0607_litwick/litwick_shiny.png#alpha": "normal_sprite:alpha/shiny/0607_litwick_shiny.png"
+  }
+}

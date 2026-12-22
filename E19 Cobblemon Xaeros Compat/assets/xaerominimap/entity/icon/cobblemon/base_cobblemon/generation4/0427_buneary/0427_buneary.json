@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0427_buneary/buneary.png": "normal_sprite:regular/0427_buneary.png",
+    "cobblemon:textures/pokemon/0427_buneary/buneary.png#alpha": "normal_sprite:alpha/regular/0427_buneary.png",
+
+    "cobblemon:textures/pokemon/0427_buneary/buneary_shiny.png": "normal_sprite:shiny/0427_buneary_shiny.png",
+    "cobblemon:textures/pokemon/0427_buneary/buneary_shiny.png#alpha": "normal_sprite:alpha/shiny/0427_buneary_shiny.png"
+  }
+}

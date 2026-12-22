@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0315_roselia/roselia.png": "normal_sprite:regular/0315_roselia.png",
+    "cobblemon:textures/pokemon/0315_roselia/roselia.png#alpha": "normal_sprite:alpha/regular/0315_roselia.png",
+
+    "cobblemon:textures/pokemon/0315_roselia/roselia_shiny.png": "normal_sprite:shiny/0315_roselia_shiny.png",
+    "cobblemon:textures/pokemon/0315_roselia/roselia_shiny.png#alpha": "normal_sprite:alpha/shiny/0315_roselia_shiny.png",
+
+    "cobblemon:textures/pokemon/0315_roselia/roselia.png#female": "normal_sprite:regular/0315_roselia_female.png",
+    "cobblemon:textures/pokemon/0315_roselia/roselia.png#female,alpha": "normal_sprite:alpha/regular/0315_roselia_female.png",
+
+    "cobblemon:textures/pokemon/0315_roselia/roselia_shiny.png#female": "normal_sprite:shiny/0315_roselia_female_shiny.png",
+    "cobblemon:textures/pokemon/0315_roselia/roselia_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0315_roselia_female_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0567_archeops/archeops.png": "normal_sprite:regular/0567_archeops.png",
+    "cobblemon:textures/pokemon/0567_archeops/archeops.png#alpha": "normal_sprite:alpha/regular/0567_archeops.png",
+
+    "cobblemon:textures/pokemon/0567_archeops/archeops_shiny.png": "normal_sprite:shiny/0567_archeops_shiny.png",
+    "cobblemon:textures/pokemon/0567_archeops/archeops_shiny.png#alpha": "normal_sprite:alpha/shiny/0567_archeops_shiny.png"
+  }
+}

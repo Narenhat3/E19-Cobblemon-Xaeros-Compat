@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0243_raikou/raikou.png": "normal_sprite:regular/0243_raikou.png",
+    "cobblemon:textures/pokemon/0243_raikou/raikou.png#alpha": "normal_sprite:alpha/regular/0243_raikou.png",
+
+    "cobblemon:textures/pokemon/0243_raikou/raikou_shiny.png": "normal_sprite:shiny/0243_raikou_shiny.png",
+    "cobblemon:textures/pokemon/0243_raikou/raikou_shiny.png#alpha": "normal_sprite:alpha/shiny/0243_raikou_shiny.png"
+  }
+}

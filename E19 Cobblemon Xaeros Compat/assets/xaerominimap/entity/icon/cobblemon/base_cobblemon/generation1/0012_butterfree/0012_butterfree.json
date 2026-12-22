@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree.png": "normal_sprite:regular/0012_butterfree.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree.png#alpha": "normal_sprite:alpha/regular/0012_butterfree.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_shiny.png": "normal_sprite:shiny/0012_butterfree_shiny.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_shiny.png#alpha": "normal_sprite:alpha/shiny/0012_butterfree_shiny.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree.png#female": "normal_sprite:regular/0012_butterfree_female.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree.png#female,alpha": "normal_sprite:alpha/regular/0012_butterfree_female.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_shiny.png#female": "normal_sprite:shiny/0012_butterfree_female_shiny.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0012_butterfree_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_gigantamax.png": "normal_sprite:regular/0012_butterfree_gigantamax.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_gigantamax.png#alpha": "normal_sprite:alpha/regular/0012_butterfree_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_gigantamax_shiny.png": "normal_sprite:shiny/0012_butterfree_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0012_butterfree_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian.png": "normal_sprite:regular/0012_butterfree_valencian.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian.png#alpha": "normal_sprite:alpha/regular/0012_butterfree_valencian.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian_shiny.png": "normal_sprite:shiny/0012_butterfree_valencian_shiny.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian_shiny.png#alpha": "normal_sprite:alpha/shiny/0012_butterfree_valencian_shiny.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian.png#female": "normal_sprite:regular/0012_butterfree_valencian_female.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian.png#female,alpha": "normal_sprite:alpha/regular/0012_butterfree_valencian_female.png",
+
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian_shiny.png#female": "normal_sprite:shiny/0012_butterfree_valencian_female_shiny.png",
+    "cobblemon:textures/pokemon/0012_butterfree/butterfree_valencian_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0012_butterfree_valencian_female_shiny.png"
+  }
+}

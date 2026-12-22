@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0590_foongus/foongus.png": "normal_sprite:regular/0590_foongus.png",
+    "cobblemon:textures/pokemon/0590_foongus/foongus.png#alpha": "normal_sprite:alpha/regular/0590_foongus.png",
+
+    "cobblemon:textures/pokemon/0590_foongus/foongus_shiny.png": "normal_sprite:shiny/0590_foongus_shiny.png",
+    "cobblemon:textures/pokemon/0590_foongus/foongus_shiny.png#alpha": "normal_sprite:alpha/shiny/0590_foongus_shiny.png"
+  }
+}

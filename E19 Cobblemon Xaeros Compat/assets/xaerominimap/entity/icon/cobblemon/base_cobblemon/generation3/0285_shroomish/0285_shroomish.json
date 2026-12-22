@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0285_shroomish/shroomish.png": "normal_sprite:regular/0285_shroomish.png",
+    "cobblemon:textures/pokemon/0285_shroomish/shroomish.png#alpha": "normal_sprite:alpha/regular/0285_shroomish.png",
+
+    "cobblemon:textures/pokemon/0285_shroomish/shroomish_shiny.png": "normal_sprite:shiny/0285_shroomish_shiny.png",
+    "cobblemon:textures/pokemon/0285_shroomish/shroomish_shiny.png#alpha": "normal_sprite:alpha/shiny/0285_shroomish_shiny.png"
+  }
+}

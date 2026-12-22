@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0565_carracosta/carracosta.png": "normal_sprite:regular/0565_carracosta.png",
+    "cobblemon:textures/pokemon/0565_carracosta/carracosta.png#alpha": "normal_sprite:alpha/regular/0565_carracosta.png",
+
+    "cobblemon:textures/pokemon/0565_carracosta/carracosta_shiny.png": "normal_sprite:shiny/0565_carracosta_shiny.png",
+    "cobblemon:textures/pokemon/0565_carracosta/carracosta_shiny.png#alpha": "normal_sprite:alpha/shiny/0565_carracosta_shiny.png"
+  }
+}

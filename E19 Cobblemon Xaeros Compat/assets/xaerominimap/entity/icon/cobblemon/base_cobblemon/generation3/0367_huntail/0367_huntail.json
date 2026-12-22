@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0367_huntail/huntail.png": "normal_sprite:regular/0367_huntail.png",
+    "cobblemon:textures/pokemon/0367_huntail/huntail.png#alpha": "normal_sprite:alpha/regular/0367_huntail.png",
+
+    "cobblemon:textures/pokemon/0367_huntail/huntail_shiny.png": "normal_sprite:shiny/0367_huntail_shiny.png",
+    "cobblemon:textures/pokemon/0367_huntail/huntail_shiny.png#alpha": "normal_sprite:alpha/shiny/0367_huntail_shiny.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0094_gengar/gengar.png": "normal_sprite:regular/0094_gengar.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar.png#alpha": "normal_sprite:alpha/regular/0094_gengar.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar_shiny.png": "normal_sprite:shiny/0094_gengar_shiny.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar_shiny.png#alpha": "normal_sprite:alpha/shiny/0094_gengar_shiny.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar.png#color-green": "normal_sprite:regular/0094_gengar_green.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar.png#color-green,alpha": "normal_sprite:alpha/regular/0094_gengar_green.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar_shiny.png#color-green": "normal_sprite:shiny/0094_gengar_green_shiny.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar_shiny.png#color-green,alpha": "normal_sprite:alpha/shiny/0094_gengar_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar_gigantamax.png": "normal_sprite:regular/0094_gengar_gigantamax.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar_gigantamax.png#alpha": "normal_sprite:alpha/regular/0094_gengar_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar_gigantamax_shiny.png": "normal_sprite:shiny/0094_gengar_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0094_gengar_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar_mega.png": "normal_sprite:regular/0094_gengar_mega.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar_mega.png#alpha": "normal_sprite:alpha/regular/0094_gengar_mega.png",
+
+    "cobblemon:textures/pokemon/0094_gengar/gengar_mega_shiny.png": "normal_sprite:shiny/0094_gengar_mega_shiny.png",
+    "cobblemon:textures/pokemon/0094_gengar/gengar_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0094_gengar_mega_shiny.png"
+  }
+}

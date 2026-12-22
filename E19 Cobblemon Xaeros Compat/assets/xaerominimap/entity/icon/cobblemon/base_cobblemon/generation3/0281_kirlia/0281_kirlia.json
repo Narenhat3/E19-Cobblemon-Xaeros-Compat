@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia.png#female": "normal_sprite:regular/0281_kirlia_female.png",
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia.png#female,alpha": "normal_sprite:alpha/regular/0281_kirlia_female.png",
+
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia_shiny.png#female": "normal_sprite:shiny/0281_kirlia_female_shiny.png",
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0281_kirlia_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia.png#male": "normal_sprite:regular/0281_kirlia_male.png",
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia.png#male,alpha": "normal_sprite:alpha/regular/0281_kirlia_male.png",
+
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia_shiny.png#male": "normal_sprite:shiny/0281_kirlia_male_shiny.png",
+    "cobblemon:textures/pokemon/0281_kirlia/kirlia_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0281_kirlia_male_shiny.png"
+  }
+}

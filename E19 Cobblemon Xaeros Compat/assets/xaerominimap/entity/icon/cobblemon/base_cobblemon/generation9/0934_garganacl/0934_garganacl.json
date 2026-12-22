@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0934_garganacl/garganacl.png": "normal_sprite:regular/0934_garganacl.png",
+    "cobblemon:textures/pokemon/0934_garganacl/garganacl.png#alpha": "normal_sprite:alpha/regular/0934_garganacl.png",
+
+    "cobblemon:textures/pokemon/0934_garganacl/garganacl_shiny.png": "normal_sprite:shiny/0934_garganacl_shiny.png",
+    "cobblemon:textures/pokemon/0934_garganacl/garganacl_shiny.png#alpha": "normal_sprite:alpha/shiny/0934_garganacl_shiny.png"
+  }
+}

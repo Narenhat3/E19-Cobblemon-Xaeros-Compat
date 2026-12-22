@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio.png": "normal_sprite:regular/0051_dugtrio.png",
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio.png#alpha": "normal_sprite:alpha/regular/0051_dugtrio.png",
+
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio_shiny.png": "normal_sprite:shiny/0051_dugtrio_shiny.png",
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio_shiny.png#alpha": "normal_sprite:alpha/shiny/0051_dugtrio_shiny.png",
+
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio_alolan.png": "normal_sprite:regular/0051_dugtrio_alolan.png",
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio_alolan.png#alpha": "normal_sprite:alpha/regular/0051_dugtrio_alolan.png",
+
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio_alolan_shiny.png": "normal_sprite:shiny/0051_dugtrio_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0051_dugtrio/dugtrio_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0051_dugtrio_alolan_shiny.png"
+  }
+}

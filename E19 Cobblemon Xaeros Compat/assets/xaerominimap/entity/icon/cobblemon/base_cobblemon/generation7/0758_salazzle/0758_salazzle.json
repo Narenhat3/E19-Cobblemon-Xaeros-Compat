@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0758_salazzle/salazzle.png": "normal_sprite:regular/0758_salazzle.png",
+    "cobblemon:textures/pokemon/0758_salazzle/salazzle.png#alpha": "normal_sprite:alpha/regular/0758_salazzle.png",
+
+    "cobblemon:textures/pokemon/0758_salazzle/salazzle_shiny.png": "normal_sprite:shiny/0758_salazzle_shiny.png",
+    "cobblemon:textures/pokemon/0758_salazzle/salazzle_shiny.png#alpha": "normal_sprite:alpha/shiny/0758_salazzle_shiny.png"
+  }
+}

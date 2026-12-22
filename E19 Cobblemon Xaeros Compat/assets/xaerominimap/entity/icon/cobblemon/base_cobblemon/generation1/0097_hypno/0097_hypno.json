@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0097_hypno/hypno.png": "normal_sprite:regular/0097_hypno.png",
+    "cobblemon:textures/pokemon/0097_hypno/hypno.png#alpha": "normal_sprite:alpha/regular/0097_hypno.png",
+
+    "cobblemon:textures/pokemon/0097_hypno/hypno_shiny.png": "normal_sprite:shiny/0097_hypno_shiny.png",
+    "cobblemon:textures/pokemon/0097_hypno/hypno_shiny.png#alpha": "normal_sprite:alpha/shiny/0097_hypno_shiny.png",
+
+    "cobblemon:textures/pokemon/0097_hypno/hypno.png#female": "normal_sprite:regular/0097_hypno_female.png",
+    "cobblemon:textures/pokemon/0097_hypno/hypno.png#female,alpha": "normal_sprite:alpha/regular/0097_hypno_female.png",
+
+    "cobblemon:textures/pokemon/0097_hypno/hypno_shiny.png#female": "normal_sprite:shiny/0097_hypno_female_shiny.png",
+    "cobblemon:textures/pokemon/0097_hypno/hypno_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0097_hypno_female_shiny.png"
+  }
+}

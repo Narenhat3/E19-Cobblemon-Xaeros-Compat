@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0707_klefki/klefki.png": "normal_sprite:regular/0707_klefki.png",
+    "cobblemon:textures/pokemon/0707_klefki/klefki.png#alpha": "normal_sprite:alpha/regular/0707_klefki.png",
+
+    "cobblemon:textures/pokemon/0707_klefki/klefki_shiny.png": "normal_sprite:shiny/0707_klefki_shiny.png",
+    "cobblemon:textures/pokemon/0707_klefki/klefki_shiny.png#alpha": "normal_sprite:alpha/shiny/0707_klefki_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0239_elekid/elekid.png": "normal_sprite:regular/0239_elekid.png",
+    "cobblemon:textures/pokemon/0239_elekid/elekid.png#alpha": "normal_sprite:alpha/regular/0239_elekid.png",
+
+    "cobblemon:textures/pokemon/0239_elekid/elekid_shiny.png": "normal_sprite:shiny/0239_elekid_shiny.png",
+    "cobblemon:textures/pokemon/0239_elekid/elekid_shiny.png#alpha": "normal_sprite:alpha/shiny/0239_elekid_shiny.png"
+  }
+}

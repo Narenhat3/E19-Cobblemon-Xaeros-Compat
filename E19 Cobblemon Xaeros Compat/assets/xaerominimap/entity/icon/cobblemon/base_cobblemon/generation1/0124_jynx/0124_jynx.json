@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0124_jynx/jynx.png": "normal_sprite:regular/0124_jynx.png",
+    "cobblemon:textures/pokemon/0124_jynx/jynx.png#alpha": "normal_sprite:alpha/regular/0124_jynx.png",
+
+    "cobblemon:textures/pokemon/0124_jynx/jynx_shiny.png": "normal_sprite:shiny/0124_jynx_shiny.png",
+    "cobblemon:textures/pokemon/0124_jynx/jynx_shiny.png#alpha": "normal_sprite:alpha/shiny/0124_jynx_shiny.png"
+  }
+}

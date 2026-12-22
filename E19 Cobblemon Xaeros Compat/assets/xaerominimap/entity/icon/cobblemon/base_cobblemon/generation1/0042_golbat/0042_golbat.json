@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0042_golbat/golbat.png": "normal_sprite:regular/0042_golbat.png",
+    "cobblemon:textures/pokemon/0042_golbat/golbat.png#alpha": "normal_sprite:alpha/regular/0042_golbat.png",
+
+    "cobblemon:textures/pokemon/0042_golbat/golbat_shiny.png": "normal_sprite:shiny/0042_golbat_shiny.png",
+    "cobblemon:textures/pokemon/0042_golbat/golbat_shiny.png#alpha": "normal_sprite:alpha/shiny/0042_golbat_shiny.png",
+
+    "cobblemon:textures/pokemon/0042_golbat/golbat.png#female": "normal_sprite:regular/0042_golbat_female.png",
+    "cobblemon:textures/pokemon/0042_golbat/golbat.png#female,alpha": "normal_sprite:alpha/regular/0042_golbat_female.png",
+
+    "cobblemon:textures/pokemon/0042_golbat/golbat_shiny.png#female": "normal_sprite:shiny/0042_golbat_female_shiny.png",
+    "cobblemon:textures/pokemon/0042_golbat/golbat_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0042_golbat_female_shiny.png"
+  }
+}

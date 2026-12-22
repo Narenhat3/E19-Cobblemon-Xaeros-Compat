@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0260_swampert/swampert.png": "normal_sprite:regular/0260_swampert.png",
+    "cobblemon:textures/pokemon/0260_swampert/swampert.png#alpha": "normal_sprite:alpha/regular/0260_swampert.png",
+
+    "cobblemon:textures/pokemon/0260_swampert/swampert_shiny.png": "normal_sprite:shiny/0260_swampert_shiny.png",
+    "cobblemon:textures/pokemon/0260_swampert/swampert_shiny.png#alpha": "normal_sprite:alpha/shiny/0260_swampert_shiny.png",
+
+    "cobblemon:textures/pokemon/0260_swampert/swampert_mega.png": "normal_sprite:regular/0260_swampert_mega.png",
+    "cobblemon:textures/pokemon/0260_swampert/swampert_mega.png#alpha": "normal_sprite:alpha/regular/0260_swampert_mega.png",
+
+    "cobblemon:textures/pokemon/0260_swampert/swampert_mega_shiny.png": "normal_sprite:shiny/0260_swampert_mega_shiny.png",
+    "cobblemon:textures/pokemon/0260_swampert/swampert_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0260_swampert_mega_shiny.png"
+  }
+}

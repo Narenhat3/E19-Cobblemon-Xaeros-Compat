@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0068_machamp/machamp.png": "normal_sprite:regular/0068_machamp.png",
+    "cobblemon:textures/pokemon/0068_machamp/machamp.png#alpha": "normal_sprite:alpha/regular/0068_machamp.png",
+
+    "cobblemon:textures/pokemon/0068_machamp/machamp_shiny.png": "normal_sprite:shiny/0068_machamp_shiny.png",
+    "cobblemon:textures/pokemon/0068_machamp/machamp_shiny.png#alpha": "normal_sprite:alpha/shiny/0068_machamp_shiny.png",
+
+    "cobblemon:textures/pokemon/0068_machamp/machamp_gigantamax.png": "normal_sprite:regular/0068_machamp_gigantamax.png",
+    "cobblemon:textures/pokemon/0068_machamp/machamp_gigantamax.png#alpha": "normal_sprite:alpha/regular/0068_machamp_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0068_machamp/machamp_gigantamax_shiny.png": "normal_sprite:shiny/0068_machamp_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0068_machamp/machamp_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0068_machamp_gigantamax_shiny.png"
+  }
+}

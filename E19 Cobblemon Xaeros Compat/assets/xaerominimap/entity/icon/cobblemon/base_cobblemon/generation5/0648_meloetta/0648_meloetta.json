@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta.png": "normal_sprite:regular/0648_meloetta.png",
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta.png#alpha": "normal_sprite:alpha/regular/0648_meloetta.png",
+
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_shiny.png": "normal_sprite:shiny/0648_meloetta_shiny.png",
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_shiny.png#alpha": "normal_sprite:alpha/shiny/0648_meloetta_shiny.png",
+
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_aria.png": "normal_sprite:regular/0648_meloetta.png",
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_aria.png#alpha": "normal_sprite:alpha/regular/0648_meloetta.png",
+
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_aria_shiny.png": "normal_sprite:shiny/0648_meloetta_shiny.png",
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_aria_shiny.png#alpha": "normal_sprite:alpha/shiny/0648_meloetta_shiny.png",
+
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_pirouette.png": "normal_sprite:regular/0648_meloetta_pirouette.png",
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_pirouette.png#alpha": "normal_sprite:alpha/regular/0648_meloetta_pirouette.png",
+
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_pirouette_shiny.png": "normal_sprite:shiny/0648_meloetta_pirouette_shiny.png",
+    "cobblemon:textures/pokemon/0648_meloetta/meloetta_pirouette_shiny.png#alpha": "normal_sprite:alpha/shiny/0648_meloetta_pirouette_shiny.png"
+  }
+}

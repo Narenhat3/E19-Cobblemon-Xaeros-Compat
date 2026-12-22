@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0287_slakoth/slakoth.png": "normal_sprite:regular/0287_slakoth.png",
+    "cobblemon:textures/pokemon/0287_slakoth/slakoth.png#alpha": "normal_sprite:alpha/regular/0287_slakoth.png",
+
+    "cobblemon:textures/pokemon/0287_slakoth/slakoth_shiny.png": "normal_sprite:shiny/0287_slakoth_shiny.png",
+    "cobblemon:textures/pokemon/0287_slakoth/slakoth_shiny.png#alpha": "normal_sprite:alpha/shiny/0287_slakoth_shiny.png"
+  }
+}

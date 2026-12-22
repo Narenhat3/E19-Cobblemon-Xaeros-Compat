@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0687_malamar/malamar.png": "normal_sprite:regular/0687_malamar.png",
+    "cobblemon:textures/pokemon/0687_malamar/malamar.png#alpha": "normal_sprite:alpha/regular/0687_malamar.png",
+
+    "cobblemon:textures/pokemon/0687_malamar/malamar_shiny.png": "normal_sprite:shiny/0687_malamar_shiny.png",
+    "cobblemon:textures/pokemon/0687_malamar/malamar_shiny.png#alpha": "normal_sprite:alpha/shiny/0687_malamar_shiny.png",
+
+    "cobblemon:textures/pokemon/0687_malamar/malamar_mega.png": "normal_sprite:regular/0687_malamar_mega.png",
+    "cobblemon:textures/pokemon/0687_malamar/malamar_mega.png#alpha": "normal_sprite:alpha/regular/0687_malamar_mega.png",
+
+    "cobblemon:textures/pokemon/0687_malamar/malamar_mega_shiny.png": "normal_sprite:shiny/0687_malamar_mega_shiny.png",
+    "cobblemon:textures/pokemon/0687_malamar/malamar_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0687_malamar_mega_shiny.png"
+  }
+}

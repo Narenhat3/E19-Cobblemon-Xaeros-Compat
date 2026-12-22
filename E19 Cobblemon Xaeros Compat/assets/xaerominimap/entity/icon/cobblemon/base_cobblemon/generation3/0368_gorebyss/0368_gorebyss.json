@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0368_gorebyss/gorebyss.png": "normal_sprite:regular/0368_gorebyss.png",
+    "cobblemon:textures/pokemon/0368_gorebyss/gorebyss.png#alpha": "normal_sprite:alpha/regular/0368_gorebyss.png",
+
+    "cobblemon:textures/pokemon/0368_gorebyss/gorebyss_shiny.png": "normal_sprite:shiny/0368_gorebyss_shiny.png",
+    "cobblemon:textures/pokemon/0368_gorebyss/gorebyss_shiny.png#alpha": "normal_sprite:alpha/shiny/0368_gorebyss_shiny.png"
+  }
+}

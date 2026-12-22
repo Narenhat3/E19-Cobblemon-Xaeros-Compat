@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0516_simipour/simipour.png": "normal_sprite:regular/0516_simipour.png",
+    "cobblemon:textures/pokemon/0516_simipour/simipour.png#alpha": "normal_sprite:alpha/regular/0516_simipour.png",
+
+    "cobblemon:textures/pokemon/0516_simipour/simipour_shiny.png": "normal_sprite:shiny/0516_simipour_shiny.png",
+    "cobblemon:textures/pokemon/0516_simipour/simipour_shiny.png#alpha": "normal_sprite:alpha/shiny/0516_simipour_shiny.png"
+  }
+}

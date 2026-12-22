@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0865_sirfetchd/sirfetchd.png": "normal_sprite:regular/0865_sirfetchd.png",
+    "cobblemon:textures/pokemon/0865_sirfetchd/sirfetchd.png#alpha": "normal_sprite:alpha/regular/0865_sirfetchd.png",
+
+    "cobblemon:textures/pokemon/0865_sirfetchd/sirfetchd_shiny.png": "normal_sprite:shiny/0865_sirfetchd_shiny.png",
+    "cobblemon:textures/pokemon/0865_sirfetchd/sirfetchd_shiny.png#alpha": "normal_sprite:alpha/shiny/0865_sirfetchd_shiny.png"
+  }
+}

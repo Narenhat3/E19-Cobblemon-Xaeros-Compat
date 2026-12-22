@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0043_oddish/oddish.png": "normal_sprite:regular/0043_oddish.png",
+    "cobblemon:textures/pokemon/0043_oddish/oddish.png#alpha": "normal_sprite:alpha/regular/0043_oddish.png",
+
+    "cobblemon:textures/pokemon/0043_oddish/oddish_shiny.png": "normal_sprite:shiny/0043_oddish_shiny.png",
+    "cobblemon:textures/pokemon/0043_oddish/oddish_shiny.png#alpha": "normal_sprite:alpha/shiny/0043_oddish_shiny.png",
+
+    "cobblemon:textures/pokemon/0043_oddish/oddish.png#valencian": "normal_sprite:regular/0043_oddish_valencian.png",
+    "cobblemon:textures/pokemon/0043_oddish/oddish.png#valencian,alpha": "normal_sprite:alpha/regular/0043_oddish_valencian.png",
+
+    "cobblemon:textures/pokemon/0043_oddish/oddish_shiny.png#valencian": "normal_sprite:shiny/0043_oddish_valencian_shiny.png",
+    "cobblemon:textures/pokemon/0043_oddish/oddish_shiny.png#valencian,alpha": "normal_sprite:alpha/shiny/0043_oddish_valencian_shiny.png"
+  }
+}

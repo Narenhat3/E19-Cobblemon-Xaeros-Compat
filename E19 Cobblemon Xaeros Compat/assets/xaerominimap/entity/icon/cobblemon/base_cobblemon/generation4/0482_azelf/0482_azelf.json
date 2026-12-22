@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0482_azelf/azelf.png": "normal_sprite:regular/0482_azelf.png",
+    "cobblemon:textures/pokemon/0482_azelf/azelf.png#alpha": "normal_sprite:alpha/regular/0482_azelf.png",
+
+    "cobblemon:textures/pokemon/0482_azelf/azelf_shiny.png": "normal_sprite:shiny/0482_azelf_shiny.png",
+    "cobblemon:textures/pokemon/0482_azelf/azelf_shiny.png#alpha": "normal_sprite:alpha/shiny/0482_azelf_shiny.png"
+  }
+}

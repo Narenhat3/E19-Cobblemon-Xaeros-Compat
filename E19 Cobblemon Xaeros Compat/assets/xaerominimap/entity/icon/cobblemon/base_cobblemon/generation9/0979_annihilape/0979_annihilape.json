@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0979_annihilape/annihilape.png": "normal_sprite:regular/0979_annihilape.png",
+    "cobblemon:textures/pokemon/0979_annihilape/annihilape.png#alpha": "normal_sprite:alpha/regular/0979_annihilape.png",
+
+    "cobblemon:textures/pokemon/0979_annihilape/annihilape_shiny.png": "normal_sprite:shiny/0979_annihilape_shiny.png",
+    "cobblemon:textures/pokemon/0979_annihilape/annihilape_shiny.png#alpha": "normal_sprite:alpha/shiny/0979_annihilape_shiny.png"
+  }
+}

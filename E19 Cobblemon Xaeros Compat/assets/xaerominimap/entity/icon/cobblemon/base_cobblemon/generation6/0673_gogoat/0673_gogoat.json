@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0673_gogoat/gogoat.png": "normal_sprite:regular/0673_gogoat.png",
+    "cobblemon:textures/pokemon/0673_gogoat/gogoat.png#alpha": "normal_sprite:alpha/regular/0673_gogoat.png",
+
+    "cobblemon:textures/pokemon/0673_gogoat/gogoat_shiny.png": "normal_sprite:shiny/0673_gogoat_shiny.png",
+    "cobblemon:textures/pokemon/0673_gogoat/gogoat_shiny.png#alpha": "normal_sprite:alpha/shiny/0673_gogoat_shiny.png"
+  }
+}

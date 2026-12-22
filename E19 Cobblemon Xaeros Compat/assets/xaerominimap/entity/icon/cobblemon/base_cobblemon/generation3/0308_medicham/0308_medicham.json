@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0308_medicham/medicham.png": "normal_sprite:regular/0308_medicham.png",
+    "cobblemon:textures/pokemon/0308_medicham/medicham.png#alpha": "normal_sprite:alpha/regular/0308_medicham.png",
+
+    "cobblemon:textures/pokemon/0308_medicham/medicham_shiny.png": "normal_sprite:shiny/0308_medicham_shiny.png",
+    "cobblemon:textures/pokemon/0308_medicham/medicham_shiny.png#alpha": "normal_sprite:alpha/shiny/0308_medicham_shiny.png",
+
+    "cobblemon:textures/pokemon/0308_medicham/medicham.png#female": "normal_sprite:regular/0308_medicham_female.png",
+    "cobblemon:textures/pokemon/0308_medicham/medicham.png#female,alpha": "normal_sprite:alpha/regular/0308_medicham_female.png",
+
+    "cobblemon:textures/pokemon/0308_medicham/medicham_shiny.png#female": "normal_sprite:shiny/0308_medicham_female_shiny.png",
+    "cobblemon:textures/pokemon/0308_medicham/medicham_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0308_medicham_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0308_medicham/medicham_mega.png": "normal_sprite:regular/0308_medicham_mega.png",
+    "cobblemon:textures/pokemon/0308_medicham/medicham_mega.png#alpha": "normal_sprite:alpha/regular/0308_medicham_mega.png",
+
+    "cobblemon:textures/pokemon/0308_medicham/medicham_mega_shiny.png": "normal_sprite:shiny/0308_medicham_mega_shiny.png",
+    "cobblemon:textures/pokemon/0308_medicham/medicham_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0308_medicham_mega_shiny.png"
+  }
+}

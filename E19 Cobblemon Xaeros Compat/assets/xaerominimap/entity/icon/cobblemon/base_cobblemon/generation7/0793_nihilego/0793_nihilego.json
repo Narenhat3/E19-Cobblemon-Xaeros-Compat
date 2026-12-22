@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0793_nihilego/nihilego.png": "normal_sprite:regular/0793_nihilego.png",
+    "cobblemon:textures/pokemon/0793_nihilego/nihilego.png#alpha": "normal_sprite:alpha/regular/0793_nihilego.png",
+
+    "cobblemon:textures/pokemon/0793_nihilego/nihilego_shiny.png": "normal_sprite:shiny/0793_nihilego_shiny.png",
+    "cobblemon:textures/pokemon/0793_nihilego/nihilego_shiny.png#alpha": "normal_sprite:alpha/shiny/0793_nihilego_shiny.png"
+  }
+}

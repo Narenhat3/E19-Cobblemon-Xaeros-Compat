@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk.png": "normal_sprite:regular/0618_stunfisk.png",
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk.png#alpha": "normal_sprite:alpha/regular/0618_stunfisk.png",
+
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk_shiny.png": "normal_sprite:shiny/0618_stunfisk_shiny.png",
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk_shiny.png#alpha": "normal_sprite:alpha/shiny/0618_stunfisk_shiny.png",
+
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk_galarian.png": "normal_sprite:regular/0618_stunfisk_galarian.png",
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk_galarian.png#alpha": "normal_sprite:alpha/regular/0618_stunfisk_galarian.png",
+
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk_galarian_shiny.png": "normal_sprite:shiny/0618_stunfisk_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0618_stunfisk/stunfisk_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0618_stunfisk_galarian_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0014_kakuna/kakuna.png": "normal_sprite:regular/0014_kakuna.png",
+    "cobblemon:textures/pokemon/0014_kakuna/kakuna.png#alpha": "normal_sprite:alpha/regular/0014_kakuna.png",
+
+    "cobblemon:textures/pokemon/0014_kakuna/kakuna_shiny.png": "normal_sprite:shiny/0014_kakuna_shiny.png",
+    "cobblemon:textures/pokemon/0014_kakuna/kakuna_shiny.png#alpha": "normal_sprite:alpha/shiny/0014_kakuna_shiny.png"
+  }
+}

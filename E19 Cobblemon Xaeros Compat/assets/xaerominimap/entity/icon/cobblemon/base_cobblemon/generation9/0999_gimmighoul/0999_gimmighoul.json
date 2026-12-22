@@ -1,0 +1,63 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png": "normal_sprite:regular/0999_gimmighoul.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#alpha": "normal_sprite:alpha/regular/0999_gimmighoul.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png": "normal_sprite:shiny/0999_gimmighoul_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#black-gilded-chest": "normal_sprite:regular/0999_gimmighoul_black.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#black-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_black.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#black-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_black_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#black-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_black_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#blue-gilded-chest": "normal_sprite:regular/0999_gimmighoul_blue.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#blue-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_blue.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#blue-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_blue_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#blue-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#green-gilded-chest": "normal_sprite:regular/0999_gimmighoul_green.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#green-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_green.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#green-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_green_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#green-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#pink-gilded-chest": "normal_sprite:regular/0999_gimmighoul_pink.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#pink-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_pink.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#pink-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_pink_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#pink-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_pink_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#red-gilded-chest": "normal_sprite:regular/0999_gimmighoul_red.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#red-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_red.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#red-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_red_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#red-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_red_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#white-gilded-chest": "normal_sprite:regular/0999_gimmighoul_white.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#white-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_white.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#white-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_white_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#white-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_white_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#yellow-gilded-chest": "normal_sprite:regular/0999_gimmighoul_yellow.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest.png#yellow-gilded-chest,alpha": "normal_sprite:alpha/regular/0999_gimmighoul_yellow.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#yellow-gilded-chest": "normal_sprite:shiny/0999_gimmighoul_yellow_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_shiny.png#yellow-gilded-chest,alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_yellow_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_minecraft.png": "normal_sprite:regular/0999_gimmighoul_minecraft.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_minecraft.png#alpha": "normal_sprite:alpha/regular/0999_gimmighoul_minecraft.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_minecraft_shiny.png": "normal_sprite:shiny/0999_gimmighoul_minecraft_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_chest_minecraft_shiny.png#alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_minecraft_shiny.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_roaming.png": "normal_sprite:regular/0999_gimmighoul_roaming.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_roaming.png#alpha": "normal_sprite:alpha/regular/0999_gimmighoul_roaming.png",
+
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_roaming_shiny.png": "normal_sprite:shiny/0999_gimmighoul_roaming_shiny.png",
+    "cobblemon:textures/pokemon/0999_gimmighoul/gimmighoul_roaming_shiny.png#alpha": "normal_sprite:alpha/shiny/0999_gimmighoul_roaming_shiny.png"
+  }
+}

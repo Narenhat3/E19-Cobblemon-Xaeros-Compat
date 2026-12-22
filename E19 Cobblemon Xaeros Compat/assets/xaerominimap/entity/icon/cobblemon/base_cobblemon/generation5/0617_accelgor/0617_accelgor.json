@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0617_accelgor/accelgor.png": "normal_sprite:regular/0617_accelgor.png",
+    "cobblemon:textures/pokemon/0617_accelgor/accelgor.png#alpha": "normal_sprite:alpha/regular/0617_accelgor.png",
+
+    "cobblemon:textures/pokemon/0617_accelgor/accelgor_shiny.png": "normal_sprite:shiny/0617_accelgor_shiny.png",
+    "cobblemon:textures/pokemon/0617_accelgor/accelgor_shiny.png#alpha": "normal_sprite:alpha/shiny/0617_accelgor_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0296_makuhita/makuhita.png": "normal_sprite:regular/0296_makuhita.png",
+    "cobblemon:textures/pokemon/0296_makuhita/makuhita.png#alpha": "normal_sprite:alpha/regular/0296_makuhita.png",
+
+    "cobblemon:textures/pokemon/0296_makuhita/makuhita_shiny.png": "normal_sprite:shiny/0296_makuhita_shiny.png",
+    "cobblemon:textures/pokemon/0296_makuhita/makuhita_shiny.png#alpha": "normal_sprite:alpha/shiny/0296_makuhita_shiny.png"
+  }
+}

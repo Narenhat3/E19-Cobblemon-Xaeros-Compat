@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill.png": "normal_sprite:regular/0015_beedrill.png",
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill.png#alpha": "normal_sprite:alpha/regular/0015_beedrill.png",
+
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill_shiny.png": "normal_sprite:shiny/0015_beedrill_shiny.png",
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill_shiny.png#alpha": "normal_sprite:alpha/shiny/0015_beedrill_shiny.png",
+
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill_mega.png": "normal_sprite:regular/0015_beedrill_mega.png",
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill_mega.png#alpha": "normal_sprite:alpha/regular/0015_beedrill_mega.png",
+
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill_mega_shiny.png": "normal_sprite:shiny/0015_beedrill_mega_shiny.png",
+    "cobblemon:textures/pokemon/0015_beedrill/beedrill_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0015_beedrill_mega_shiny.png"
+  }
+}

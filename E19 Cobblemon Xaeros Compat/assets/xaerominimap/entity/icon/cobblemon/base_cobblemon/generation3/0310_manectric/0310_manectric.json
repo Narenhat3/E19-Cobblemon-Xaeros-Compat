@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0310_manectric/manectric.png": "normal_sprite:regular/0310_manectric.png",
+    "cobblemon:textures/pokemon/0310_manectric/manectric.png#alpha": "normal_sprite:alpha/regular/0310_manectric.png",
+
+    "cobblemon:textures/pokemon/0310_manectric/manectric_shiny.png": "normal_sprite:shiny/0310_manectric_shiny.png",
+    "cobblemon:textures/pokemon/0310_manectric/manectric_shiny.png#alpha": "normal_sprite:alpha/shiny/0310_manectric_shiny.png",
+
+    "cobblemon:textures/pokemon/0310_manectric/manectric_mega.png": "normal_sprite:regular/0310_manectric_mega.png",
+    "cobblemon:textures/pokemon/0310_manectric/manectric_mega.png#alpha": "normal_sprite:alpha/regular/0310_manectric_mega.png",
+
+    "cobblemon:textures/pokemon/0310_manectric/manectric_mega_shiny.png": "normal_sprite:shiny/0310_manectric_mega_shiny.png",
+    "cobblemon:textures/pokemon/0310_manectric/manectric_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0310_manectric_mega_shiny.png"
+  }
+}

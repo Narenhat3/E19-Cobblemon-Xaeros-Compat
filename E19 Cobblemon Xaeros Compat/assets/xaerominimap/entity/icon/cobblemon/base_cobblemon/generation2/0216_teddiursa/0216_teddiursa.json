@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0216_teddiursa/teddiursa.png": "normal_sprite:regular/0216_teddiursa.png",
+    "cobblemon:textures/pokemon/0216_teddiursa/teddiursa.png#alpha": "normal_sprite:alpha/regular/0216_teddiursa.png",
+
+    "cobblemon:textures/pokemon/0216_teddiursa/teddiursa_shiny.png": "normal_sprite:shiny/0216_teddiursa_shiny.png",
+    "cobblemon:textures/pokemon/0216_teddiursa/teddiursa_shiny.png#alpha": "normal_sprite:alpha/shiny/0216_teddiursa_shiny.png"
+  }
+}

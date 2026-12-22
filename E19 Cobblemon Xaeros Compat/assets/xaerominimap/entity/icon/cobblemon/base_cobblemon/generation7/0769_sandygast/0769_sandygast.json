@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0769_sandygast/sandygast.png": "normal_sprite:regular/0769_sandygast.png",
+    "cobblemon:textures/pokemon/0769_sandygast/sandygast.png#alpha": "normal_sprite:alpha/regular/0769_sandygast.png",
+
+    "cobblemon:textures/pokemon/0769_sandygast/sandygast_shiny.png": "normal_sprite:shiny/0769_sandygast_shiny.png",
+    "cobblemon:textures/pokemon/0769_sandygast/sandygast_shiny.png#alpha": "normal_sprite:alpha/shiny/0769_sandygast_shiny.png"
+  }
+}

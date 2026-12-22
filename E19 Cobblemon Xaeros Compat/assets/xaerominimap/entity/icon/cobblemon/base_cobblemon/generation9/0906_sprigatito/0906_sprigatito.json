@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0906_sprigatito/sprigatito.png": "normal_sprite:regular/0906_sprigatito.png",
+    "cobblemon:textures/pokemon/0906_sprigatito/sprigatito.png#alpha": "normal_sprite:alpha/regular/0906_sprigatito.png",
+
+    "cobblemon:textures/pokemon/0906_sprigatito/sprigatito_shiny.png": "normal_sprite:shiny/0906_sprigatito_shiny.png",
+    "cobblemon:textures/pokemon/0906_sprigatito/sprigatito_shiny.png#alpha": "normal_sprite:alpha/shiny/0906_sprigatito_shiny.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri.png#tatsugiri-texture-curly,mega": "normal_sprite:regular/0978_tatsugiri_curly_mega.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_shiny.png#tatsugiri-texture-curly,mega": "normal_sprite:shiny/0978_tatsugiri_curly_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri.png#tatsugiri-texture-droopy,mega": "normal_sprite:regular/0978_tatsugiri_droopy_mega.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_shiny.png#tatsugiri-texture-droopy,mega": "normal_sprite:shiny/0978_tatsugiri_droopy_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri.png#tatsugiri-texture-stretchy,mega": "normal_sprite:regular/0978_tatsugiri_stretchy_mega.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_shiny.png#tatsugiri-texture-stretchy,mega": "normal_sprite:shiny/0978_tatsugiri_stretchy_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_curly.png": "normal_sprite:regular/0978_tatsugiri_curly.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_curly.png#alpha": "normal_sprite:alpha/regular/0978_tatsugiri_curly.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_curly_shiny.png": "normal_sprite:shiny/0978_tatsugiri_curly_shiny.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_curly_shiny.png#alpha": "normal_sprite:alpha/shiny/0978_tatsugiri_curly_shiny.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_droopy.png": "normal_sprite:regular/0978_tatsugiri_droopy.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_droopy.png#alpha": "normal_sprite:alpha/regular/0978_tatsugiri_droopy.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_droopy_shiny.png": "normal_sprite:shiny/0978_tatsugiri_droopy_shiny.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_droopy_shiny.png#alpha": "normal_sprite:alpha/shiny/0978_tatsugiri_droopy_shiny.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega.png": "normal_sprite:regular/0978_tatsugiri_curly_mega.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega.png#alpha": "normal_sprite:alpha/regular/0978_tatsugiri_curly_mega.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny.png": "normal_sprite:shiny/0978_tatsugiri_curly_mega_shiny.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0978_tatsugiri_curly_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_stretchy.png": "normal_sprite:regular/0978_tatsugiri_stretchy.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_stretchy.png#alpha": "normal_sprite:alpha/regular/0978_tatsugiri_stretchy.png",
+
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_stretchy_shiny.png": "normal_sprite:shiny/0978_tatsugiri_stretchy_shiny.png",
+    "cobblemon:textures/pokemon/0978_tatsugiri/tatsugiri_stretchy_shiny.png#alpha": "normal_sprite:alpha/shiny/0978_tatsugiri_stretchy_shiny.png"
+  }
+}

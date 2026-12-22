@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot.png": "normal_sprite:regular/0018_pidgeot.png",
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot.png#alpha": "normal_sprite:alpha/regular/0018_pidgeot.png",
+
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot_shiny.png": "normal_sprite:shiny/0018_pidgeot_shiny.png",
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot_shiny.png#alpha": "normal_sprite:alpha/shiny/0018_pidgeot_shiny.png",
+
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot_mega.png": "normal_sprite:regular/0018_pidgeot_mega.png",
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot_mega.png#alpha": "normal_sprite:alpha/regular/0018_pidgeot_mega.png",
+
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot_mega_shiny.png": "normal_sprite:shiny/0018_pidgeot_mega_shiny.png",
+    "cobblemon:textures/pokemon/0018_pidgeot/pidgeot_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0018_pidgeot_mega_shiny.png"
+  }
+}

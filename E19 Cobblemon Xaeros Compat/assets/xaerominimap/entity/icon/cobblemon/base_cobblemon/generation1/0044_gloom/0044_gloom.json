@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0044_gloom/gloom.png": "normal_sprite:regular/0044_gloom.png",
+    "cobblemon:textures/pokemon/0044_gloom/gloom.png#alpha": "normal_sprite:alpha/regular/0044_gloom.png",
+
+    "cobblemon:textures/pokemon/0044_gloom/gloom_shiny.png": "normal_sprite:shiny/0044_gloom_shiny.png",
+    "cobblemon:textures/pokemon/0044_gloom/gloom_shiny.png#alpha": "normal_sprite:alpha/shiny/0044_gloom_shiny.png",
+
+    "cobblemon:textures/pokemon/0044_gloom/gloom.png#female": "normal_sprite:regular/0044_gloom_female.png",
+    "cobblemon:textures/pokemon/0044_gloom/gloom.png#female,alpha": "normal_sprite:alpha/regular/0044_gloom_female.png",
+
+    "cobblemon:textures/pokemon/0044_gloom/gloom_shiny.png#female": "normal_sprite:shiny/0044_gloom_female_shiny.png",
+    "cobblemon:textures/pokemon/0044_gloom/gloom_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0044_gloom_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0044_gloom/gloom_valencian.png": "normal_sprite:regular/0044_gloom_valencian.png",
+    "cobblemon:textures/pokemon/0044_gloom/gloom_valencian.png#alpha": "normal_sprite:alpha/regular/0044_gloom_valencian.png",
+
+    "cobblemon:textures/pokemon/0044_gloom/gloom_valencian_shiny.png": "normal_sprite:shiny/0044_gloom_valencian_shiny.png",
+    "cobblemon:textures/pokemon/0044_gloom/gloom_valencian_shiny.png#alpha": "normal_sprite:alpha/shiny/0044_gloom_valencian_shiny.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge.png": "normal_sprite:regular/0936_armarouge.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge.png#alpha": "normal_sprite:alpha/regular/0936_armarouge.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny.png": "normal_sprite:shiny/0936_armarouge_shiny.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny.png#alpha": "normal_sprite:alpha/shiny/0936_armarouge_shiny.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_1.png": "normal_sprite:regular/0936_armarouge.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_1.png#alpha": "normal_sprite:alpha/regular/0936_armarouge.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_2.png": "normal_sprite:regular/0936_armarouge.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_2.png#alpha": "normal_sprite:alpha/regular/0936_armarouge.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_3.png": "normal_sprite:regular/0936_armarouge.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_3.png#alpha": "normal_sprite:alpha/regular/0936_armarouge.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_4.png": "normal_sprite:regular/0936_armarouge.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_4.png#alpha": "normal_sprite:alpha/regular/0936_armarouge.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_1.png": "normal_sprite:shiny/0936_armarouge_shiny.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_1.png#alpha": "normal_sprite:alpha/shiny/0936_armarouge_shiny.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_2.png": "normal_sprite:shiny/0936_armarouge_shiny.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_2.png#alpha": "normal_sprite:alpha/shiny/0936_armarouge_shiny.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_3.png": "normal_sprite:shiny/0936_armarouge_shiny.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_3.png#alpha": "normal_sprite:alpha/shiny/0936_armarouge_shiny.png",
+
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_4.png": "normal_sprite:shiny/0936_armarouge_shiny.png",
+    "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_4.png#alpha": "normal_sprite:alpha/shiny/0936_armarouge_shiny.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0101_electrode/electrode.png": "normal_sprite:regular/0101_electrode.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode.png#alpha": "normal_sprite:alpha/regular/0101_electrode.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_shiny.png": "normal_sprite:shiny/0101_electrode_shiny.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_shiny.png#alpha": "normal_sprite:alpha/shiny/0101_electrode_shiny.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode.png#color-green": "normal_sprite:regular/0101_electrode_green.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode.png#color-green,alpha": "normal_sprite:alpha/regular/0101_electrode_green.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_shiny.png#color-green": "normal_sprite:shiny/0101_electrode_green_shiny.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_shiny.png#color-green,alpha": "normal_sprite:alpha/shiny/0101_electrode_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode.png#color-lime": "normal_sprite:regular/0101_electrode_lime.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode.png#color-lime,alpha": "normal_sprite:alpha/regular/0101_electrode_lime.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_shiny.png#color-lime": "normal_sprite:shiny/0101_electrode_lime_shiny.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_shiny.png#color-lime,alpha": "normal_sprite:alpha/shiny/0101_electrode_lime_shiny.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian.png": "normal_sprite:regular/0101_electrode_hisuian.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian.png#alpha": "normal_sprite:alpha/regular/0101_electrode_hisuian.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian_shiny.png": "normal_sprite:shiny/0101_electrode_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0101_electrode_hisuian_shiny.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian.png#color-green": "normal_sprite:regular/0101_electrode_hisuian_green.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian.png#color-green,alpha": "normal_sprite:alpha/regular/0101_electrode_hisuian_green.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian_shiny.png#color-green": "normal_sprite:shiny/0101_electrode_hisuian_green_shiny.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian_shiny.png#color-green,alpha": "normal_sprite:alpha/shiny/0101_electrode_hisuian_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian.png#color-lime": "normal_sprite:regular/0101_electrode_hisuian_lime.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian.png#color-lime,alpha": "normal_sprite:alpha/regular/0101_electrode_hisuian_lime.png",
+
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian_shiny.png#color-lime": "normal_sprite:shiny/0101_electrode_hisuian_lime_shiny.png",
+    "cobblemon:textures/pokemon/0101_electrode/electrode_hisuian_shiny.png#color-lime,alpha": "normal_sprite:alpha/shiny/0101_electrode_hisuian_lime_shiny.png"
+  }
+}

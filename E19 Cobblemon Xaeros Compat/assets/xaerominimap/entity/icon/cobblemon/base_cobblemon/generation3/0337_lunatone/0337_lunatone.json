@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0337_lunatone/lunatone.png": "normal_sprite:regular/0337_lunatone.png",
+    "cobblemon:textures/pokemon/0337_lunatone/lunatone.png#alpha": "normal_sprite:alpha/regular/0337_lunatone.png",
+
+    "cobblemon:textures/pokemon/0337_lunatone/lunatone_shiny.png": "normal_sprite:shiny/0337_lunatone_shiny.png",
+    "cobblemon:textures/pokemon/0337_lunatone/lunatone_shiny.png#alpha": "normal_sprite:alpha/shiny/0337_lunatone_shiny.png"
+  }
+}

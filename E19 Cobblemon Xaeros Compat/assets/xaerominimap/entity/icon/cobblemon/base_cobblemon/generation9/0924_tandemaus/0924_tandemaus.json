@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0924_tandemaus/tandemaus.png": "normal_sprite:regular/0924_tandemaus.png",
+    "cobblemon:textures/pokemon/0924_tandemaus/tandemaus.png#alpha": "normal_sprite:alpha/regular/0924_tandemaus.png",
+
+    "cobblemon:textures/pokemon/0924_tandemaus/tandemaus_shiny.png": "normal_sprite:shiny/0924_tandemaus_shiny.png",
+    "cobblemon:textures/pokemon/0924_tandemaus/tandemaus_shiny.png#alpha": "normal_sprite:alpha/shiny/0924_tandemaus_shiny.png"
+  }
+}

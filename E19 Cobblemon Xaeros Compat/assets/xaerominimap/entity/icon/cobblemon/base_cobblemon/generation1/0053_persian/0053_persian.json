@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0053_persian/persian.png": "normal_sprite:regular/0053_persian.png",
+    "cobblemon:textures/pokemon/0053_persian/persian.png#alpha": "normal_sprite:alpha/regular/0053_persian.png",
+
+    "cobblemon:textures/pokemon/0053_persian/persian_shiny.png": "normal_sprite:shiny/0053_persian_shiny.png",
+    "cobblemon:textures/pokemon/0053_persian/persian_shiny.png#alpha": "normal_sprite:alpha/shiny/0053_persian_shiny.png",
+
+    "cobblemon:textures/pokemon/0053_persian/persian_alolan.png": "normal_sprite:regular/0053_persian_alolan.png",
+    "cobblemon:textures/pokemon/0053_persian/persian_alolan.png#alpha": "normal_sprite:alpha/regular/0053_persian_alolan.png",
+
+    "cobblemon:textures/pokemon/0053_persian/persian_alolan_shiny.png": "normal_sprite:shiny/0053_persian_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0053_persian/persian_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0053_persian_alolan_shiny.png"
+  }
+}

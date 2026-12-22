@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0896_glastrier/glastrier.png": "normal_sprite:regular/0896_glastrier.png",
+    "cobblemon:textures/pokemon/0896_glastrier/glastrier.png#alpha": "normal_sprite:alpha/regular/0896_glastrier.png",
+
+    "cobblemon:textures/pokemon/0896_glastrier/glastrier_shiny.png": "normal_sprite:shiny/0896_glastrier_shiny.png",
+    "cobblemon:textures/pokemon/0896_glastrier/glastrier_shiny.png#alpha": "normal_sprite:alpha/shiny/0896_glastrier_shiny.png"
+  }
+}

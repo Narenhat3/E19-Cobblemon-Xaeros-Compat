@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0631_heatmor/heatmor.png": "normal_sprite:regular/0631_heatmor.png",
+    "cobblemon:textures/pokemon/0631_heatmor/heatmor.png#alpha": "normal_sprite:alpha/regular/0631_heatmor.png",
+
+    "cobblemon:textures/pokemon/0631_heatmor/heatmor_shiny.png": "normal_sprite:shiny/0631_heatmor_shiny.png",
+    "cobblemon:textures/pokemon/0631_heatmor/heatmor_shiny.png#alpha": "normal_sprite:alpha/shiny/0631_heatmor_shiny.png"
+  }
+}

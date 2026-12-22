@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra.png": "normal_sprite:regular/0064_kadabra.png",
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra.png#alpha": "normal_sprite:alpha/regular/0064_kadabra.png",
+
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra_shiny.png": "normal_sprite:shiny/0064_kadabra_shiny.png",
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra_shiny.png#alpha": "normal_sprite:alpha/shiny/0064_kadabra_shiny.png",
+
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra.png#female": "normal_sprite:regular/0064_kadabra_female.png",
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra.png#female,alpha": "normal_sprite:alpha/regular/0064_kadabra_female.png",
+
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra_shiny.png#female": "normal_sprite:shiny/0064_kadabra_female_shiny.png",
+    "cobblemon:textures/pokemon/0064_kadabra/kadabra_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0064_kadabra_female_shiny.png"
+  }
+}

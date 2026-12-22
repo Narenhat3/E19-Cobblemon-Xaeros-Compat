@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0795_pheromosa/pheromosa.png": "normal_sprite:regular/0795_pheromosa.png",
+    "cobblemon:textures/pokemon/0795_pheromosa/pheromosa.png#alpha": "normal_sprite:alpha/regular/0795_pheromosa.png",
+
+    "cobblemon:textures/pokemon/0795_pheromosa/pheromosa_shiny.png": "normal_sprite:shiny/0795_pheromosa_shiny.png",
+    "cobblemon:textures/pokemon/0795_pheromosa/pheromosa_shiny.png#alpha": "normal_sprite:alpha/shiny/0795_pheromosa_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0771_pyukumuku/pyukumuku.png": "normal_sprite:regular/0771_pyukumuku.png",
+    "cobblemon:textures/pokemon/0771_pyukumuku/pyukumuku.png#alpha": "normal_sprite:alpha/regular/0771_pyukumuku.png",
+
+    "cobblemon:textures/pokemon/0771_pyukumuku/pyukumuku_shiny.png": "normal_sprite:shiny/0771_pyukumuku_shiny.png",
+    "cobblemon:textures/pokemon/0771_pyukumuku/pyukumuku_shiny.png#alpha": "normal_sprite:alpha/shiny/0771_pyukumuku_shiny.png"
+  }
+}

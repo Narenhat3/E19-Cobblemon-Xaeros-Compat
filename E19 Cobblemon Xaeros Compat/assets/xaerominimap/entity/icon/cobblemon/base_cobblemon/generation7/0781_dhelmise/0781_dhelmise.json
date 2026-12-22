@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0781_dhelmise/dhelmise.png": "normal_sprite:regular/0781_dhelmise.png",
+    "cobblemon:textures/pokemon/0781_dhelmise/dhelmise.png#alpha": "normal_sprite:alpha/regular/0781_dhelmise.png",
+
+    "cobblemon:textures/pokemon/0781_dhelmise/dhelmise_shiny.png": "normal_sprite:shiny/0781_dhelmise_shiny.png",
+    "cobblemon:textures/pokemon/0781_dhelmise/dhelmise_shiny.png#alpha": "normal_sprite:alpha/shiny/0781_dhelmise_shiny.png"
+  }
+}

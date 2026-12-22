@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0981_farigiraf/farigiraf.png": "normal_sprite:regular/0981_farigiraf.png",
+    "cobblemon:textures/pokemon/0981_farigiraf/farigiraf.png#alpha": "normal_sprite:alpha/regular/0981_farigiraf.png",
+
+    "cobblemon:textures/pokemon/0981_farigiraf/farigiraf_shiny.png": "normal_sprite:shiny/0981_farigiraf_shiny.png",
+    "cobblemon:textures/pokemon/0981_farigiraf/farigiraf_shiny.png#alpha": "normal_sprite:alpha/shiny/0981_farigiraf_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1004_chiyu/chiyu.png": "normal_sprite:regular/1004_chiyu.png",
+    "cobblemon:textures/pokemon/1004_chiyu/chiyu.png#alpha": "normal_sprite:alpha/regular/1004_chiyu.png",
+
+    "cobblemon:textures/pokemon/1004_chiyu/chiyu_shiny.png": "normal_sprite:shiny/1004_chiyu_shiny.png",
+    "cobblemon:textures/pokemon/1004_chiyu/chiyu_shiny.png#alpha": "normal_sprite:alpha/shiny/1004_chiyu_shiny.png"
+  }
+}

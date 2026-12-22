@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton.png": "normal_sprite:regular/0959_tinkaton.png",
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton.png#alpha": "normal_sprite:alpha/regular/0959_tinkaton.png",
+
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_shiny.png": "normal_sprite:shiny/0959_tinkaton_shiny.png",
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_shiny.png#alpha": "normal_sprite:alpha/shiny/0959_tinkaton_shiny.png",
+
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton.png#cosmetic_item-music": "normal_sprite:regular/0959_tinkaton_dot.png",
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton.png#cosmetic_item-music,alpha": "normal_sprite:alpha/regular/0959_tinkaton_dot.png",
+
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_shiny.png#cosmetic_item-music": "normal_sprite:shiny/0959_tinkaton_dot_shiny.png",
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_shiny.png#cosmetic_item-music,alpha": "normal_sprite:alpha/shiny/0959_tinkaton_dot_shiny.png",
+
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_dot.png": "normal_sprite:regular/0959_tinkaton_dot.png",
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_dot.png#alpha": "normal_sprite:alpha/regular/0959_tinkaton_dot.png",
+
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_dot_shiny.png": "normal_sprite:shiny/0959_tinkaton_dot_shiny.png",
+    "cobblemon:textures/pokemon/0959_tinkaton/tinkaton_dot_shiny.png#alpha": "normal_sprite:alpha/shiny/0959_tinkaton_dot_shiny.png"
+  }
+}

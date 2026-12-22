@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0688_binacle/binacle.png": "normal_sprite:regular/0688_binacle.png",
+    "cobblemon:textures/pokemon/0688_binacle/binacle.png#alpha": "normal_sprite:alpha/regular/0688_binacle.png",
+
+    "cobblemon:textures/pokemon/0688_binacle/binacle_shiny.png": "normal_sprite:shiny/0688_binacle_shiny.png",
+    "cobblemon:textures/pokemon/0688_binacle/binacle_shiny.png#alpha": "normal_sprite:alpha/shiny/0688_binacle_shiny.png"
+  }
+}

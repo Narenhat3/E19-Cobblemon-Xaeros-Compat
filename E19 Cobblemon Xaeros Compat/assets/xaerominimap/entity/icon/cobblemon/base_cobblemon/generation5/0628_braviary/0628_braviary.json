@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0628_braviary/braviary.png": "normal_sprite:regular/0628_braviary.png",
+    "cobblemon:textures/pokemon/0628_braviary/braviary.png#alpha": "normal_sprite:alpha/regular/0628_braviary.png",
+
+    "cobblemon:textures/pokemon/0628_braviary/braviary_shiny.png": "normal_sprite:shiny/0628_braviary_shiny.png",
+    "cobblemon:textures/pokemon/0628_braviary/braviary_shiny.png#alpha": "normal_sprite:alpha/shiny/0628_braviary_shiny.png",
+
+    "cobblemon:textures/pokemon/0628_braviary/braviary_hisuian.png": "normal_sprite:regular/0628_braviary_hisuian.png",
+    "cobblemon:textures/pokemon/0628_braviary/braviary_hisuian.png#alpha": "normal_sprite:alpha/regular/0628_braviary_hisuian.png",
+
+    "cobblemon:textures/pokemon/0628_braviary/braviary_hisuian_shiny.png": "normal_sprite:shiny/0628_braviary_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0628_braviary/braviary_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0628_braviary_hisuian_shiny.png"
+  }
+}

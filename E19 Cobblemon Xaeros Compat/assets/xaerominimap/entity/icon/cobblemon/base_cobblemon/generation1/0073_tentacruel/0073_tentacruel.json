@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0073_tentacruel/tentacruel.png": "normal_sprite:regular/0073_tentacruel.png",
+    "cobblemon:textures/pokemon/0073_tentacruel/tentacruel.png#alpha": "normal_sprite:alpha/regular/0073_tentacruel.png",
+
+    "cobblemon:textures/pokemon/0073_tentacruel/tentacruel_shiny.png": "normal_sprite:shiny/0073_tentacruel_shiny.png",
+    "cobblemon:textures/pokemon/0073_tentacruel/tentacruel_shiny.png#alpha": "normal_sprite:alpha/shiny/0073_tentacruel_shiny.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant.png#female": "normal_sprite:regular/0412_burmy_plant_female.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant.png#female,alpha": "normal_sprite:alpha/regular/0412_burmy_plant_female.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant_shiny.png#female": "normal_sprite:shiny/0412_burmy_plant_female_shiny.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0412_burmy_plant_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant.png#male": "normal_sprite:regular/0412_burmy_plant_male.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant.png#male,alpha": "normal_sprite:alpha/regular/0412_burmy_plant_male.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant_shiny.png#male": "normal_sprite:shiny/0412_burmy_plant_male_shiny.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_plant_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0412_burmy_plant_male_shiny.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy.png#female": "normal_sprite:regular/0412_burmy_sandy_female.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy.png#female,alpha": "normal_sprite:alpha/regular/0412_burmy_sandy_female.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy_shiny.png#female": "normal_sprite:shiny/0412_burmy_sandy_female_shiny.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0412_burmy_sandy_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy.png#male": "normal_sprite:regular/0412_burmy_sandy_male.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy.png#male,alpha": "normal_sprite:alpha/regular/0412_burmy_sandy_male.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy_shiny.png#male": "normal_sprite:shiny/0412_burmy_sandy_male_shiny.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_sandy_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0412_burmy_sandy_male_shiny.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash.png#female": "normal_sprite:regular/0412_burmy_trash_female.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash.png#female,alpha": "normal_sprite:alpha/regular/0412_burmy_trash_female.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash_shiny.png#female": "normal_sprite:shiny/0412_burmy_trash_female_shiny.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0412_burmy_trash_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash.png#male": "normal_sprite:regular/0412_burmy_trash_male.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash.png#male,alpha": "normal_sprite:alpha/regular/0412_burmy_trash_male.png",
+
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash_shiny.png#male": "normal_sprite:shiny/0412_burmy_trash_male_shiny.png",
+    "cobblemon:textures/pokemon/0412_burmy/burmy_trash_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0412_burmy_trash_male_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor.png": "normal_sprite:regular/0569_garbodor.png",
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor.png#alpha": "normal_sprite:alpha/regular/0569_garbodor.png",
+
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor_shiny.png": "normal_sprite:shiny/0569_garbodor_shiny.png",
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor_shiny.png#alpha": "normal_sprite:alpha/shiny/0569_garbodor_shiny.png",
+
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor_gigantamax.png": "normal_sprite:regular/0569_garbodor_gigantamax.png",
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor_gigantamax.png#alpha": "normal_sprite:alpha/regular/0569_garbodor_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor_gigantamax_shiny.png": "normal_sprite:shiny/0569_garbodor_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0569_garbodor/garbodor_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0569_garbodor_gigantamax_shiny.png"
+  }
+}

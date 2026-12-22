@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0346_cradily/cradily.png": "normal_sprite:regular/0346_cradily.png",
+    "cobblemon:textures/pokemon/0346_cradily/cradily.png#alpha": "normal_sprite:alpha/regular/0346_cradily.png",
+
+    "cobblemon:textures/pokemon/0346_cradily/cradily_shiny.png": "normal_sprite:shiny/0346_cradily_shiny.png",
+    "cobblemon:textures/pokemon/0346_cradily/cradily_shiny.png#alpha": "normal_sprite:alpha/shiny/0346_cradily_shiny.png"
+  }
+}

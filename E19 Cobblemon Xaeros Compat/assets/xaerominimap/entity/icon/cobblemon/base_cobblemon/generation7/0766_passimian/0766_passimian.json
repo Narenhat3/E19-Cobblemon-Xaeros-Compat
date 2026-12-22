@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0766_passimian/passimian.png": "normal_sprite:regular/0766_passimian.png",
+    "cobblemon:textures/pokemon/0766_passimian/passimian.png#alpha": "normal_sprite:alpha/regular/0766_passimian.png",
+
+    "cobblemon:textures/pokemon/0766_passimian/passimian_shiny.png": "normal_sprite:shiny/0766_passimian_shiny.png",
+    "cobblemon:textures/pokemon/0766_passimian/passimian_shiny.png#alpha": "normal_sprite:alpha/shiny/0766_passimian_shiny.png"
+  }
+}

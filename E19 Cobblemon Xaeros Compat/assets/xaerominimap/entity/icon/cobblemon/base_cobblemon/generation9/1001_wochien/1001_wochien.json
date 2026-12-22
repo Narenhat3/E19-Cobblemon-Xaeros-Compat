@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1001_wochien/wochien.png": "normal_sprite:regular/1001_wochien.png",
+    "cobblemon:textures/pokemon/1001_wochien/wochien.png#alpha": "normal_sprite:alpha/regular/1001_wochien.png",
+
+    "cobblemon:textures/pokemon/1001_wochien/wochien_shiny.png": "normal_sprite:shiny/1001_wochien_shiny.png",
+    "cobblemon:textures/pokemon/1001_wochien/wochien_shiny.png#alpha": "normal_sprite:alpha/shiny/1001_wochien_shiny.png"
+  }
+}

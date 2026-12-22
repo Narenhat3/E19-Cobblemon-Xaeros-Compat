@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0994_ironmoth/ironmoth.png": "normal_sprite:regular/0994_ironmoth.png",
+    "cobblemon:textures/pokemon/0994_ironmoth/ironmoth.png#alpha": "normal_sprite:alpha/regular/0994_ironmoth.png",
+
+    "cobblemon:textures/pokemon/0994_ironmoth/ironmoth_shiny.png": "normal_sprite:shiny/0994_ironmoth_shiny.png",
+    "cobblemon:textures/pokemon/0994_ironmoth/ironmoth_shiny.png#alpha": "normal_sprite:alpha/shiny/0994_ironmoth_shiny.png"
+  }
+}

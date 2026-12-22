@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0328_trapinch/trapinch.png": "normal_sprite:regular/0328_trapinch.png",
+    "cobblemon:textures/pokemon/0328_trapinch/trapinch.png#alpha": "normal_sprite:alpha/regular/0328_trapinch.png",
+
+    "cobblemon:textures/pokemon/0328_trapinch/trapinch_shiny.png": "normal_sprite:shiny/0328_trapinch_shiny.png",
+    "cobblemon:textures/pokemon/0328_trapinch/trapinch_shiny.png#alpha": "normal_sprite:alpha/shiny/0328_trapinch_shiny.png"
+  }
+}

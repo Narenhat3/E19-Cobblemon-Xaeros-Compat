@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0013_weedle/weedle.png": "normal_sprite:regular/0013_weedle.png",
+    "cobblemon:textures/pokemon/0013_weedle/weedle.png#alpha": "normal_sprite:alpha/regular/0013_weedle.png",
+
+    "cobblemon:textures/pokemon/0013_weedle/weedle_shiny.png": "normal_sprite:shiny/0013_weedle_shiny.png",
+    "cobblemon:textures/pokemon/0013_weedle/weedle_shiny.png#alpha": "normal_sprite:alpha/shiny/0013_weedle_shiny.png"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0389_torterra/torterra.png": "normal_sprite:regular/0389_torterra.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra.png#alpha": "normal_sprite:alpha/regular/0389_torterra.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_shiny.png": "normal_sprite:shiny/0389_torterra_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_acacia.png": "normal_sprite:regular/0389_torterra_acacia.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_acacia.png#alpha": "normal_sprite:alpha/regular/0389_torterra_acacia.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_acacia_shiny.png": "normal_sprite:shiny/0389_torterra_acacia_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_acacia_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_acacia_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_azalea.png": "normal_sprite:regular/0389_torterra_azalea.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_azalea.png#alpha": "normal_sprite:alpha/regular/0389_torterra_azalea.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_azalea_shiny.png": "normal_sprite:shiny/0389_torterra_azalea_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_azalea_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_azalea_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_birch.png": "normal_sprite:regular/0389_torterra_birch.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_birch.png#alpha": "normal_sprite:alpha/regular/0389_torterra_birch.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_birch_shiny.png": "normal_sprite:shiny/0389_torterra_birch_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_birch_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_birch_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_cherry.png": "normal_sprite:regular/0389_torterra_cherry.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_cherry.png#alpha": "normal_sprite:alpha/regular/0389_torterra_cherry.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_cherry_shiny.png": "normal_sprite:shiny/0389_torterra_cherry_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_cherry_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_cherry_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_darkoak.png": "normal_sprite:regular/0389_torterra_darkoak.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_darkoak.png#alpha": "normal_sprite:alpha/regular/0389_torterra_darkoak.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_darkoak_shiny.png": "normal_sprite:shiny/0389_torterra_darkoak_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_darkoak_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_darkoak_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_jungle.png": "normal_sprite:regular/0389_torterra_jungle.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_jungle.png#alpha": "normal_sprite:alpha/regular/0389_torterra_jungle.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_jungle_shiny.png": "normal_sprite:shiny/0389_torterra_jungle_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_jungle_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_jungle_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_mangrove.png": "normal_sprite:regular/0389_torterra_mangrove.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_mangrove.png#alpha": "normal_sprite:alpha/regular/0389_torterra_mangrove.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_mangrove_shiny.png": "normal_sprite:shiny/0389_torterra_mangrove_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_mangrove_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_mangrove_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_oak.png": "normal_sprite:regular/0389_torterra_oak.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_oak.png#alpha": "normal_sprite:alpha/regular/0389_torterra_oak.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_oak_shiny.png": "normal_sprite:shiny/0389_torterra_oak_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_oak_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_oak_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_spruce.png": "normal_sprite:regular/0389_torterra_spruce.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_spruce.png#alpha": "normal_sprite:alpha/regular/0389_torterra_spruce.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_spruce_shiny.png": "normal_sprite:shiny/0389_torterra_spruce_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_spruce_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_spruce_shiny.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_swamp.png": "normal_sprite:regular/0389_torterra_swamp.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_swamp.png#alpha": "normal_sprite:alpha/regular/0389_torterra_swamp.png",
+
+    "cobblemon:textures/pokemon/0389_torterra/torterra_swamp_shiny.png": "normal_sprite:shiny/0389_torterra_swamp_shiny.png",
+    "cobblemon:textures/pokemon/0389_torterra/torterra_swamp_shiny.png#alpha": "normal_sprite:alpha/shiny/0389_torterra_swamp_shiny.png"
+  }
+}

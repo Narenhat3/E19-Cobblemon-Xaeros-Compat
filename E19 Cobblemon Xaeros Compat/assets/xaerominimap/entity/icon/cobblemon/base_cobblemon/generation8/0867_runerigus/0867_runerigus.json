@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0867_runerigus/runerigus.png": "normal_sprite:regular/0867_runerigus.png",
+    "cobblemon:textures/pokemon/0867_runerigus/runerigus.png#alpha": "normal_sprite:alpha/regular/0867_runerigus.png",
+
+    "cobblemon:textures/pokemon/0867_runerigus/runerigus_shiny.png": "normal_sprite:shiny/0867_runerigus_shiny.png",
+    "cobblemon:textures/pokemon/0867_runerigus/runerigus_shiny.png#alpha": "normal_sprite:alpha/shiny/0867_runerigus_shiny.png"
+  }
+}

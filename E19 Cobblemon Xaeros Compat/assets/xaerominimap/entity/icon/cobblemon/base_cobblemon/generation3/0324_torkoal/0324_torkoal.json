@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0324_torkoal/torkoal.png": "normal_sprite:regular/0324_torkoal.png",
+    "cobblemon:textures/pokemon/0324_torkoal/torkoal.png#alpha": "normal_sprite:alpha/regular/0324_torkoal.png",
+
+    "cobblemon:textures/pokemon/0324_torkoal/torkoal_shiny.png": "normal_sprite:shiny/0324_torkoal_shiny.png",
+    "cobblemon:textures/pokemon/0324_torkoal/torkoal_shiny.png#alpha": "normal_sprite:alpha/shiny/0324_torkoal_shiny.png"
+  }
+}

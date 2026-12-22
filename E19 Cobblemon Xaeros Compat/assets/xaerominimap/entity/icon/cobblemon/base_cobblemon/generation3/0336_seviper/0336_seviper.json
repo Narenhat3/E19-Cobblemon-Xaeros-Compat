@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0336_seviper/seviper.png": "normal_sprite:regular/0336_seviper.png",
+    "cobblemon:textures/pokemon/0336_seviper/seviper.png#alpha": "normal_sprite:alpha/regular/0336_seviper.png",
+
+    "cobblemon:textures/pokemon/0336_seviper/seviper_shiny.png": "normal_sprite:shiny/0336_seviper_shiny.png",
+    "cobblemon:textures/pokemon/0336_seviper/seviper_shiny.png#alpha": "normal_sprite:alpha/shiny/0336_seviper_shiny.png"
+  }
+}

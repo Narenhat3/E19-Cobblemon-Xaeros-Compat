@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0665_spewpa/spewpa.png": "normal_sprite:regular/0665_spewpa.png",
+    "cobblemon:textures/pokemon/0665_spewpa/spewpa.png#alpha": "normal_sprite:alpha/regular/0665_spewpa.png",
+
+    "cobblemon:textures/pokemon/0665_spewpa/spewpa_shiny.png": "normal_sprite:shiny/0665_spewpa_shiny.png",
+    "cobblemon:textures/pokemon/0665_spewpa/spewpa_shiny.png#alpha": "normal_sprite:alpha/shiny/0665_spewpa_shiny.png"
+  }
+}

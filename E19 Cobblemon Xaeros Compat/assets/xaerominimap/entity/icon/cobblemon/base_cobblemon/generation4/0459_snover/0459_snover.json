@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0459_snover/snover.png": "normal_sprite:regular/0459_snover.png",
+    "cobblemon:textures/pokemon/0459_snover/snover.png#alpha": "normal_sprite:alpha/regular/0459_snover.png",
+
+    "cobblemon:textures/pokemon/0459_snover/snover_shiny.png": "normal_sprite:shiny/0459_snover_shiny.png",
+    "cobblemon:textures/pokemon/0459_snover/snover_shiny.png#alpha": "normal_sprite:alpha/shiny/0459_snover_shiny.png",
+
+    "cobblemon:textures/pokemon/0459_snover/snover.png#female": "normal_sprite:regular/0459_snover_female.png",
+    "cobblemon:textures/pokemon/0459_snover/snover.png#female,alpha": "normal_sprite:alpha/regular/0459_snover_female.png",
+
+    "cobblemon:textures/pokemon/0459_snover/snover_shiny.png#female": "normal_sprite:shiny/0459_snover_female_shiny.png",
+    "cobblemon:textures/pokemon/0459_snover/snover_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0459_snover_female_shiny.png"
+  }
+}

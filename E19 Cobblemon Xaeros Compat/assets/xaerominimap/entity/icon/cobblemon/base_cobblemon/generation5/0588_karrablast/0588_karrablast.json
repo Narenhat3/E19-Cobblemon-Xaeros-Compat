@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0588_karrablast/karrablast.png": "normal_sprite:regular/0588_karrablast.png",
+    "cobblemon:textures/pokemon/0588_karrablast/karrablast.png#alpha": "normal_sprite:alpha/regular/0588_karrablast.png",
+
+    "cobblemon:textures/pokemon/0588_karrablast/karrablast_shiny.png": "normal_sprite:shiny/0588_karrablast_shiny.png",
+    "cobblemon:textures/pokemon/0588_karrablast/karrablast_shiny.png#alpha": "normal_sprite:alpha/shiny/0588_karrablast_shiny.png"
+  }
+}

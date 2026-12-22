@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0483_dialga/dialga.png": "normal_sprite:regular/0483_dialga.png",
+    "cobblemon:textures/pokemon/0483_dialga/dialga.png#alpha": "normal_sprite:alpha/regular/0483_dialga.png",
+
+    "cobblemon:textures/pokemon/0483_dialga/dialga_shiny.png": "normal_sprite:shiny/0483_dialga_shiny.png",
+    "cobblemon:textures/pokemon/0483_dialga/dialga_shiny.png#alpha": "normal_sprite:alpha/shiny/0483_dialga_shiny.png",
+
+    "cobblemon:textures/pokemon/0483_dialga/dialga_origin.png": "normal_sprite:regular/0483_dialga_origin.png",
+    "cobblemon:textures/pokemon/0483_dialga/dialga_origin.png#alpha": "normal_sprite:alpha/regular/0483_dialga_origin.png",
+
+    "cobblemon:textures/pokemon/0483_dialga/dialga_origin_shiny.png": "normal_sprite:shiny/0483_dialga_origin_shiny.png",
+    "cobblemon:textures/pokemon/0483_dialga/dialga_origin_shiny.png#alpha": "normal_sprite:alpha/shiny/0483_dialga_origin_shiny.png"
+  }
+}

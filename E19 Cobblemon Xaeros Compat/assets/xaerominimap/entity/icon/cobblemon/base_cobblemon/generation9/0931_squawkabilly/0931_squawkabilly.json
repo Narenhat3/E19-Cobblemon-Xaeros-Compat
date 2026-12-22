@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_blue.png": "normal_sprite:regular/0931_squawkabilly_blue.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_blue.png#alpha": "normal_sprite:alpha/regular/0931_squawkabilly_blue.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_blue_shiny.png": "normal_sprite:shiny/0931_squawkabilly_blue_shiny.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_blue_shiny.png#alpha": "normal_sprite:alpha/shiny/0931_squawkabilly_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_gray.png": "normal_sprite:regular/0931_squawkabilly_gray.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_gray.png#alpha": "normal_sprite:alpha/regular/0931_squawkabilly_gray.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_gray_shiny.png": "normal_sprite:shiny/0931_squawkabilly_gray_shiny.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_gray_shiny.png#alpha": "normal_sprite:alpha/shiny/0931_squawkabilly_gray_shiny.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_green.png": "normal_sprite:regular/0931_squawkabilly_green.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_green.png#alpha": "normal_sprite:alpha/regular/0931_squawkabilly_green.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_green_shiny.png": "normal_sprite:shiny/0931_squawkabilly_green_shiny.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_green_shiny.png#alpha": "normal_sprite:alpha/shiny/0931_squawkabilly_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_yellow.png": "normal_sprite:regular/0931_squawkabilly_yellow.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_yellow.png#alpha": "normal_sprite:alpha/regular/0931_squawkabilly_yellow.png",
+
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_yellow_shiny.png": "normal_sprite:shiny/0931_squawkabilly_yellow_shiny.png",
+    "cobblemon:textures/pokemon/0931_squawkabilly/squawkabilly_yellow_shiny.png#alpha": "normal_sprite:alpha/shiny/0931_squawkabilly_yellow_shiny.png"
+  }
+}

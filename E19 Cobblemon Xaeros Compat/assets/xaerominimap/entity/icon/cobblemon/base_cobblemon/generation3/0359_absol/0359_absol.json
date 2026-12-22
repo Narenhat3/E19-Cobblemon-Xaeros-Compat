@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0359_absol/absol.png": "normal_sprite:regular/0359_absol.png",
+    "cobblemon:textures/pokemon/0359_absol/absol.png#alpha": "normal_sprite:alpha/regular/0359_absol.png",
+
+    "cobblemon:textures/pokemon/0359_absol/absol_shiny.png": "normal_sprite:shiny/0359_absol_shiny.png",
+    "cobblemon:textures/pokemon/0359_absol/absol_shiny.png#alpha": "normal_sprite:alpha/shiny/0359_absol_shiny.png",
+
+    "cobblemon:textures/pokemon/0359_absol/absol_mega.png": "normal_sprite:regular/0359_absol_mega.png",
+    "cobblemon:textures/pokemon/0359_absol/absol_mega.png#alpha": "normal_sprite:alpha/regular/0359_absol_mega.png",
+
+    "cobblemon:textures/pokemon/0359_absol/absol_mega_shiny.png": "normal_sprite:shiny/0359_absol_mega_shiny.png",
+    "cobblemon:textures/pokemon/0359_absol/absol_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0359_absol_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0359_absol/absol_megaz.png": "normal_sprite:regular/0359_absol_megaz.png",
+    "cobblemon:textures/pokemon/0359_absol/absol_megaz.png#alpha": "normal_sprite:alpha/regular/0359_absol_megaz.png",
+
+    "cobblemon:textures/pokemon/0359_absol/absol_megaz_shiny.png": "normal_sprite:shiny/0359_absol_megaz_shiny.png",
+    "cobblemon:textures/pokemon/0359_absol/absol_megaz_shiny.png#alpha": "normal_sprite:alpha/shiny/0359_absol_megaz_shiny.png"
+  }
+}

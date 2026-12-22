@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0512_simisage/simisage.png": "normal_sprite:regular/0512_simisage.png",
+    "cobblemon:textures/pokemon/0512_simisage/simisage.png#alpha": "normal_sprite:alpha/regular/0512_simisage.png",
+
+    "cobblemon:textures/pokemon/0512_simisage/simisage_shiny.png": "normal_sprite:shiny/0512_simisage_shiny.png",
+    "cobblemon:textures/pokemon/0512_simisage/simisage_shiny.png#alpha": "normal_sprite:alpha/shiny/0512_simisage_shiny.png"
+  }
+}

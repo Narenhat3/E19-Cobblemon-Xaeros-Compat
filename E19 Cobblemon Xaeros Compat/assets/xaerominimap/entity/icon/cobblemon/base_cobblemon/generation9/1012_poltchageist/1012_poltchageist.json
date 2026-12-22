@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist.png": "normal_sprite:regular/1012_poltchageist.png",
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist.png#alpha": "normal_sprite:alpha/regular/1012_poltchageist.png",
+
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist_shiny.png": "normal_sprite:shiny/1012_poltchageist_shiny.png",
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist_shiny.png#alpha": "normal_sprite:alpha/shiny/1012_poltchageist_shiny.png",
+
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist.png#artisan": "normal_sprite:regular/1012_poltchageist_artisan.png",
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist.png#artisan,alpha": "normal_sprite:alpha/regular/1012_poltchageist_artisan.png",
+
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist_shiny.png#artisan": "normal_sprite:shiny/1012_poltchageist_artisan_shiny.png",
+    "cobblemon:textures/pokemon/1012_poltchageist/poltchageist_shiny.png#artisan,alpha": "normal_sprite:alpha/shiny/1012_poltchageist_artisan_shiny.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png": "normal_sprite:regular/1007_koraidon_limited.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png#alpha": "normal_sprite:alpha/regular/1007_koraidon_limited.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png": "normal_sprite:shiny/1007_koraidon_limited_shiny.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png#alpha": "normal_sprite:alpha/shiny/1007_koraidon_limited_shiny.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png@flying": "normal_sprite:regular/1007_koraidon_gliding.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png#alpha@flying": "normal_sprite:alpha/regular/1007_koraidon_gliding.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png@flying": "normal_sprite:shiny/1007_koraidon_gliding_shiny.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png#alpha@flying": "normal_sprite:alpha/shiny/1007_koraidon_gliding_shiny.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png@in_battle": "normal_sprite:regular/1007_koraidon.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png#alpha@in_battle": "normal_sprite:alpha/regular/1007_koraidon.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png@in_battle": "normal_sprite:shiny/1007_koraidon_shiny.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png#alpha@in_battle": "normal_sprite:alpha/shiny/1007_koraidon_shiny.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png@in_water": "normal_sprite:regular/1007_koraidon_swimming.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png#alpha@in_water": "normal_sprite:alpha/regular/1007_koraidon_swimming.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png@in_water": "normal_sprite:shiny/1007_koraidon_swimming_shiny.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png#alpha@in_water": "normal_sprite:alpha/shiny/1007_koraidon_swimming_shiny.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png@riding": "normal_sprite:regular/1007_koraidon_sprinting.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon.png#alpha@riding": "normal_sprite:alpha/regular/1007_koraidon_sprinting.png",
+
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png@riding": "normal_sprite:shiny/1007_koraidon_sprinting_shiny.png",
+    "cobblemon:textures/pokemon/1007_koraidon/koraidon_shiny.png#alpha@riding": "normal_sprite:alpha/shiny/1007_koraidon_sprinting_shiny.png"
+  }
+}

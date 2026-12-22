@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0314_illumise/illumise.png": "normal_sprite:regular/0314_illumise.png",
+    "cobblemon:textures/pokemon/0314_illumise/illumise.png#alpha": "normal_sprite:alpha/regular/0314_illumise.png",
+
+    "cobblemon:textures/pokemon/0314_illumise/illumise_shiny.png": "normal_sprite:shiny/0314_illumise_shiny.png",
+    "cobblemon:textures/pokemon/0314_illumise/illumise_shiny.png#alpha": "normal_sprite:alpha/shiny/0314_illumise_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0472_gliscor/gliscor.png": "normal_sprite:regular/0472_gliscor.png",
+    "cobblemon:textures/pokemon/0472_gliscor/gliscor.png#alpha": "normal_sprite:alpha/regular/0472_gliscor.png",
+
+    "cobblemon:textures/pokemon/0472_gliscor/gliscor_shiny.png": "normal_sprite:shiny/0472_gliscor_shiny.png",
+    "cobblemon:textures/pokemon/0472_gliscor/gliscor_shiny.png#alpha": "normal_sprite:alpha/shiny/0472_gliscor_shiny.png"
+  }
+}

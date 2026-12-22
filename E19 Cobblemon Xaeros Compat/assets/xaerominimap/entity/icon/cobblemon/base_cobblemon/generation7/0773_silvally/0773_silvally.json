@@ -1,0 +1,77 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png": "normal_sprite:regular/0773_silvally.png",
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#alpha": "normal_sprite:alpha/regular/0773_silvally.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png": "normal_sprite:shiny/0773_silvally_shiny.png",
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#alpha": "normal_sprite:alpha/shiny/0773_silvally_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#bug-memory": "normal_sprite:regular/0773_silvally_bug.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#bug-memory": "normal_sprite:shiny/0773_silvally_bug_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#dark-memory": "normal_sprite:regular/0773_silvally_dark.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#dark-memory": "normal_sprite:shiny/0773_silvally_dark_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#dragon-memory": "normal_sprite:regular/0773_silvally_dragon.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#dragon-memory": "normal_sprite:shiny/0773_silvally_dragon_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#electric-memory": "normal_sprite:regular/0773_silvally_electric.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#electric-memory": "normal_sprite:shiny/0773_silvally_electric_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#fairy-memory": "normal_sprite:regular/0773_silvally_fairy.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#fairy-memory": "normal_sprite:shiny/0773_silvally_fairy_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#fighting-memory": "normal_sprite:regular/0773_silvally_fighting.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#fighting-memory": "normal_sprite:shiny/0773_silvally_fighting_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#fire-memory": "normal_sprite:regular/0773_silvally_fire.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#fire-memory": "normal_sprite:shiny/0773_silvally_fire_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#flying-memory": "normal_sprite:regular/0773_silvally_flying.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#flying-memory": "normal_sprite:shiny/0773_silvally_flying_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#ghost-memory": "normal_sprite:regular/0773_silvally_ghost.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#ghost-memory": "normal_sprite:shiny/0773_silvally_ghost_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#grass-memory": "normal_sprite:regular/0773_silvally_grass.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#grass-memory": "normal_sprite:shiny/0773_silvally_grass_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#ground-memory": "normal_sprite:regular/0773_silvally_ground.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#ground-memory": "normal_sprite:shiny/0773_silvally_ground_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#ice-memory": "normal_sprite:regular/0773_silvally_ice.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#ice-memory": "normal_sprite:shiny/0773_silvally_ice_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#poison-memory": "normal_sprite:regular/0773_silvally_poison.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#poison-memory": "normal_sprite:shiny/0773_silvally_poison_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#psychic-memory": "normal_sprite:regular/0773_silvally_psychic.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#psychic-memory": "normal_sprite:shiny/0773_silvally_psychic_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#rock-memory": "normal_sprite:regular/0773_silvally_rock.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#rock-memory": "normal_sprite:shiny/0773_silvally_rock_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#steel-memory": "normal_sprite:regular/0773_silvally_steel.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#steel-memory": "normal_sprite:shiny/0773_silvally_steel_shiny.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally.png#water-memory": "normal_sprite:regular/0773_silvally_water.png",
+
+    "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png#water-memory": "normal_sprite:shiny/0773_silvally_water_shiny.png"
+  }
+}

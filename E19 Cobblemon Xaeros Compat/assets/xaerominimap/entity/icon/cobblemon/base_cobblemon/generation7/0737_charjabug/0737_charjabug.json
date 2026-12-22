@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0737_charjabug/charjabug.png": "normal_sprite:regular/0737_charjabug.png",
+    "cobblemon:textures/pokemon/0737_charjabug/charjabug.png#alpha": "normal_sprite:alpha/regular/0737_charjabug.png",
+
+    "cobblemon:textures/pokemon/0737_charjabug/charjabug_shiny.png": "normal_sprite:shiny/0737_charjabug_shiny.png",
+    "cobblemon:textures/pokemon/0737_charjabug/charjabug_shiny.png#alpha": "normal_sprite:alpha/shiny/0737_charjabug_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0595_joltik/joltik.png": "normal_sprite:regular/0595_joltik.png",
+    "cobblemon:textures/pokemon/0595_joltik/joltik.png#alpha": "normal_sprite:alpha/regular/0595_joltik.png",
+
+    "cobblemon:textures/pokemon/0595_joltik/joltik_shiny.png": "normal_sprite:shiny/0595_joltik_shiny.png",
+    "cobblemon:textures/pokemon/0595_joltik/joltik_shiny.png#alpha": "normal_sprite:alpha/shiny/0595_joltik_shiny.png"
+  }
+}

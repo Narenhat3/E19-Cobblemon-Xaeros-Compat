@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0513_pansear/pansear.png": "normal_sprite:regular/0513_pansear.png",
+    "cobblemon:textures/pokemon/0513_pansear/pansear.png#alpha": "normal_sprite:alpha/regular/0513_pansear.png",
+
+    "cobblemon:textures/pokemon/0513_pansear/pansear_shiny.png": "normal_sprite:shiny/0513_pansear_shiny.png",
+    "cobblemon:textures/pokemon/0513_pansear/pansear_shiny.png#alpha": "normal_sprite:alpha/shiny/0513_pansear_shiny.png"
+  }
+}

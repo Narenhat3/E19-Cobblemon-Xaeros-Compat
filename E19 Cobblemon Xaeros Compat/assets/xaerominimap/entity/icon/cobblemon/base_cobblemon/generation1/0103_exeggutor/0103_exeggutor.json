@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor.png": "normal_sprite:regular/0103_exeggutor.png",
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor.png#alpha": "normal_sprite:alpha/regular/0103_exeggutor.png",
+
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor_shiny.png": "normal_sprite:shiny/0103_exeggutor_shiny.png",
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor_shiny.png#alpha": "normal_sprite:alpha/shiny/0103_exeggutor_shiny.png",
+
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor_alolan.png": "normal_sprite:regular/0103_exeggutor_alolan.png",
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor_alolan.png#alpha": "normal_sprite:alpha/regular/0103_exeggutor_alolan.png",
+
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor_alolan_shiny.png": "normal_sprite:shiny/0103_exeggutor_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0103_exeggutor/exeggutor_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0103_exeggutor_alolan_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1019_hydrapple/hydrapple.png": "normal_sprite:regular/1019_hydrapple.png",
+    "cobblemon:textures/pokemon/1019_hydrapple/hydrapple.png#alpha": "normal_sprite:alpha/regular/1019_hydrapple.png",
+
+    "cobblemon:textures/pokemon/1019_hydrapple/hydrapple_shiny.png": "normal_sprite:shiny/1019_hydrapple_shiny.png",
+    "cobblemon:textures/pokemon/1019_hydrapple/hydrapple_shiny.png#alpha": "normal_sprite:alpha/shiny/1019_hydrapple_shiny.png"
+  }
+}

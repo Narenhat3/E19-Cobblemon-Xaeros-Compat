@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0418_buizel/buizel.png": "normal_sprite:regular/0418_buizel.png",
+    "cobblemon:textures/pokemon/0418_buizel/buizel.png#alpha": "normal_sprite:alpha/regular/0418_buizel.png",
+
+    "cobblemon:textures/pokemon/0418_buizel/buizel_shiny.png": "normal_sprite:shiny/0418_buizel_shiny.png",
+    "cobblemon:textures/pokemon/0418_buizel/buizel_shiny.png#alpha": "normal_sprite:alpha/shiny/0418_buizel_shiny.png",
+
+    "cobblemon:textures/pokemon/0418_buizel/buizel.png#female": "normal_sprite:regular/0418_buizel_female.png",
+    "cobblemon:textures/pokemon/0418_buizel/buizel.png#female,alpha": "normal_sprite:alpha/regular/0418_buizel_female.png",
+
+    "cobblemon:textures/pokemon/0418_buizel/buizel_shiny.png#female": "normal_sprite:shiny/0418_buizel_female_shiny.png",
+    "cobblemon:textures/pokemon/0418_buizel/buizel_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0418_buizel_female_shiny.png"
+  }
+}

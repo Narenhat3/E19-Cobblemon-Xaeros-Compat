@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0695_heliolisk/heliolisk.png": "normal_sprite:regular/0695_heliolisk.png",
+    "cobblemon:textures/pokemon/0695_heliolisk/heliolisk.png#alpha": "normal_sprite:alpha/regular/0695_heliolisk.png",
+
+    "cobblemon:textures/pokemon/0695_heliolisk/heliolisk_shiny.png": "normal_sprite:shiny/0695_heliolisk_shiny.png",
+    "cobblemon:textures/pokemon/0695_heliolisk/heliolisk_shiny.png#alpha": "normal_sprite:alpha/shiny/0695_heliolisk_shiny.png"
+  }
+}

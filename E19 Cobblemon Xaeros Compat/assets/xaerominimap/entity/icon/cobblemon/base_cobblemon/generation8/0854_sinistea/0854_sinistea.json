@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea.png": "normal_sprite:regular/0854_sinistea.png",
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea.png#alpha": "normal_sprite:alpha/regular/0854_sinistea.png",
+
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea_shiny.png": "normal_sprite:shiny/0854_sinistea_shiny.png",
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea_shiny.png#alpha": "normal_sprite:alpha/shiny/0854_sinistea_shiny.png",
+
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea.png#antique": "normal_sprite:regular/0854_sinistea_antique.png",
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea.png#antique,alpha": "normal_sprite:alpha/regular/0854_sinistea_antique.png",
+
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea_shiny.png#antique": "normal_sprite:shiny/0854_sinistea_antique_shiny.png",
+    "cobblemon:textures/pokemon/0854_sinistea/sinistea_shiny.png#antique,alpha": "normal_sprite:alpha/shiny/0854_sinistea_antique_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0502_dewott/dewott.png": "normal_sprite:regular/0502_dewott.png",
+    "cobblemon:textures/pokemon/0502_dewott/dewott.png#alpha": "normal_sprite:alpha/regular/0502_dewott.png",
+
+    "cobblemon:textures/pokemon/0502_dewott/dewott_shiny.png": "normal_sprite:shiny/0502_dewott_shiny.png",
+    "cobblemon:textures/pokemon/0502_dewott/dewott_shiny.png#alpha": "normal_sprite:alpha/shiny/0502_dewott_shiny.png",
+
+    "cobblemon:textures/pokemon/0502_dewott/dewott.png#region-bias-hisui": "normal_sprite:regular/0502_dewott_hisui_bias.png",
+    "cobblemon:textures/pokemon/0502_dewott/dewott.png#region-bias-hisui,alpha": "normal_sprite:alpha/regular/0502_dewott_hisui_bias.png",
+
+    "cobblemon:textures/pokemon/0502_dewott/dewott_shiny.png#region-bias-hisui": "normal_sprite:shiny/0502_dewott_hisui_bias_shiny.png",
+    "cobblemon:textures/pokemon/0502_dewott/dewott_shiny.png#region-bias-hisui,alpha": "normal_sprite:alpha/shiny/0502_dewott_hisui_bias_shiny.png"
+  }
+}

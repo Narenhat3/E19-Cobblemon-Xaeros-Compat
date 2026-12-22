@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0840_applin/applin.png": "normal_sprite:regular/0840_applin.png",
+    "cobblemon:textures/pokemon/0840_applin/applin.png#alpha": "normal_sprite:alpha/regular/0840_applin.png",
+
+    "cobblemon:textures/pokemon/0840_applin/applin_shiny.png": "normal_sprite:shiny/0840_applin_shiny.png",
+    "cobblemon:textures/pokemon/0840_applin/applin_shiny.png#alpha": "normal_sprite:alpha/shiny/0840_applin_shiny.png"
+  }
+}

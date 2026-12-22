@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-blue": "normal_sprite:regular/0671_florges_blue.png",
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-blue,alpha": "normal_sprite:alpha/regular/0671_florges_blue.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-blue": "normal_sprite:shiny/0671_florges_blue_shiny.png",
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-blue,alpha": "normal_sprite:alpha/shiny/0671_florges_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-orange": "normal_sprite:regular/0671_florges_orange.png",
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-orange,alpha": "normal_sprite:alpha/regular/0671_florges_orange.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-orange": "normal_sprite:shiny/0671_florges_orange_shiny.png",
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-orange,alpha": "normal_sprite:alpha/shiny/0671_florges_orange_shiny.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-pink": "normal_sprite:regular/0671_florges_pink.png",
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-pink,alpha": "normal_sprite:alpha/regular/0671_florges_pink.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-pink": "normal_sprite:shiny/0671_florges_pink_shiny.png",
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-pink,alpha": "normal_sprite:alpha/shiny/0671_florges_pink_shiny.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-red": "normal_sprite:regular/0671_florges_red.png",
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-red,alpha": "normal_sprite:alpha/regular/0671_florges_red.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-red": "normal_sprite:shiny/0671_florges_red_shiny.png",
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-red,alpha": "normal_sprite:alpha/shiny/0671_florges_red_shiny.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-white": "normal_sprite:regular/0671_florges_white.png",
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-white,alpha": "normal_sprite:alpha/regular/0671_florges_white.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-white": "normal_sprite:shiny/0671_florges_white_shiny.png",
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-white,alpha": "normal_sprite:alpha/shiny/0671_florges_white_shiny.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-yellow": "normal_sprite:regular/0671_florges_yellow.png",
+    "cobblemon:textures/pokemon/0671_florges/florges.png#flower-yellow,alpha": "normal_sprite:alpha/regular/0671_florges_yellow.png",
+
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-yellow": "normal_sprite:shiny/0671_florges_yellow_shiny.png",
+    "cobblemon:textures/pokemon/0671_florges/florges_shiny.png#flower-yellow,alpha": "normal_sprite:alpha/shiny/0671_florges_yellow_shiny.png"
+  }
+}

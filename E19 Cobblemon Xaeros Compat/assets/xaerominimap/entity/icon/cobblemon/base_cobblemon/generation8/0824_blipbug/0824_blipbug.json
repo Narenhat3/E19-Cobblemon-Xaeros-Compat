@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0824_blipbug/blipbug.png": "normal_sprite:regular/0824_blipbug.png",
+    "cobblemon:textures/pokemon/0824_blipbug/blipbug.png#alpha": "normal_sprite:alpha/regular/0824_blipbug.png",
+
+    "cobblemon:textures/pokemon/0824_blipbug/blipbug_shiny.png": "normal_sprite:shiny/0824_blipbug_shiny.png",
+    "cobblemon:textures/pokemon/0824_blipbug/blipbug_shiny.png#alpha": "normal_sprite:alpha/shiny/0824_blipbug_shiny.png"
+  }
+}

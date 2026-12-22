@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0664_scatterbug/scatterbug.png": "normal_sprite:regular/0664_scatterbug.png",
+    "cobblemon:textures/pokemon/0664_scatterbug/scatterbug.png#alpha": "normal_sprite:alpha/regular/0664_scatterbug.png",
+
+    "cobblemon:textures/pokemon/0664_scatterbug/scatterbug_shiny.png": "normal_sprite:shiny/0664_scatterbug_shiny.png",
+    "cobblemon:textures/pokemon/0664_scatterbug/scatterbug_shiny.png#alpha": "normal_sprite:alpha/shiny/0664_scatterbug_shiny.png"
+  }
+}

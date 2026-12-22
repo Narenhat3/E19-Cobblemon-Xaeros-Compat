@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0244_entei/entei.png": "normal_sprite:regular/0244_entei.png",
+    "cobblemon:textures/pokemon/0244_entei/entei.png#alpha": "normal_sprite:alpha/regular/0244_entei.png",
+
+    "cobblemon:textures/pokemon/0244_entei/entei_shiny.png": "normal_sprite:shiny/0244_entei_shiny.png",
+    "cobblemon:textures/pokemon/0244_entei/entei_shiny.png#alpha": "normal_sprite:alpha/shiny/0244_entei_shiny.png"
+  }
+}

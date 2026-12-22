@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine.png": "normal_sprite:regular/0221_piloswine.png",
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine.png#alpha": "normal_sprite:alpha/regular/0221_piloswine.png",
+
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine_shiny.png": "normal_sprite:shiny/0221_piloswine_shiny.png",
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine_shiny.png#alpha": "normal_sprite:alpha/shiny/0221_piloswine_shiny.png",
+
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine.png#female": "normal_sprite:regular/0221_piloswine_female.png",
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine.png#female,alpha": "normal_sprite:alpha/regular/0221_piloswine_female.png",
+
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine_shiny.png#female": "normal_sprite:shiny/0221_piloswine_female_shiny.png",
+    "cobblemon:textures/pokemon/0221_piloswine/piloswine_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0221_piloswine_female_shiny.png"
+  }
+}

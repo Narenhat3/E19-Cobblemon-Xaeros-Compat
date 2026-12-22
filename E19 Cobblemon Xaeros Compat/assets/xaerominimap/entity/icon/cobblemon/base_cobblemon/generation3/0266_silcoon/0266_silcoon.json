@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0266_silcoon/silcoon.png": "normal_sprite:regular/0266_silcoon.png",
+    "cobblemon:textures/pokemon/0266_silcoon/silcoon.png#alpha": "normal_sprite:alpha/regular/0266_silcoon.png",
+
+    "cobblemon:textures/pokemon/0266_silcoon/silcoon_shiny.png": "normal_sprite:shiny/0266_silcoon_shiny.png",
+    "cobblemon:textures/pokemon/0266_silcoon/silcoon_shiny.png#alpha": "normal_sprite:alpha/shiny/0266_silcoon_shiny.png"
+  }
+}

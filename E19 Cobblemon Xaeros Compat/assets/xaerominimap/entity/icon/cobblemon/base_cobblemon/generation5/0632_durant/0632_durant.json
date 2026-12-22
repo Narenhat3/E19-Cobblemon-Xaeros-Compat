@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0632_durant/durant.png": "normal_sprite:regular/0632_durant.png",
+    "cobblemon:textures/pokemon/0632_durant/durant.png#alpha": "normal_sprite:alpha/regular/0632_durant.png",
+
+    "cobblemon:textures/pokemon/0632_durant/durant_shiny.png": "normal_sprite:shiny/0632_durant_shiny.png",
+    "cobblemon:textures/pokemon/0632_durant/durant_shiny.png#alpha": "normal_sprite:alpha/shiny/0632_durant_shiny.png"
+  }
+}

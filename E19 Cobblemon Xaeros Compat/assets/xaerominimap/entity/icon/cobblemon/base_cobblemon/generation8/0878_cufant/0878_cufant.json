@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0878_cufant/cufant.png": "normal_sprite:regular/0878_cufant.png",
+    "cobblemon:textures/pokemon/0878_cufant/cufant.png#alpha": "normal_sprite:alpha/regular/0878_cufant.png",
+
+    "cobblemon:textures/pokemon/0878_cufant/cufant_shiny.png": "normal_sprite:shiny/0878_cufant_shiny.png",
+    "cobblemon:textures/pokemon/0878_cufant/cufant_shiny.png#alpha": "normal_sprite:alpha/shiny/0878_cufant_shiny.png"
+  }
+}

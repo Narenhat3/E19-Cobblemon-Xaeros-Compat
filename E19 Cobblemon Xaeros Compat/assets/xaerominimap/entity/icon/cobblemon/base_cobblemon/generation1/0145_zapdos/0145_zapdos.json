@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos.png": "normal_sprite:regular/0145_zapdos.png",
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos.png#alpha": "normal_sprite:alpha/regular/0145_zapdos.png",
+
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos_shiny.png": "normal_sprite:shiny/0145_zapdos_shiny.png",
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos_shiny.png#alpha": "normal_sprite:alpha/shiny/0145_zapdos_shiny.png",
+
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos_galarian.png": "normal_sprite:regular/0145_zapdos_galarian.png",
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos_galarian.png#alpha": "normal_sprite:alpha/regular/0145_zapdos_galarian.png",
+
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos_galarian_shiny.png": "normal_sprite:shiny/0145_zapdos_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0145_zapdos/zapdos_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0145_zapdos_galarian_shiny.png"
+  }
+}

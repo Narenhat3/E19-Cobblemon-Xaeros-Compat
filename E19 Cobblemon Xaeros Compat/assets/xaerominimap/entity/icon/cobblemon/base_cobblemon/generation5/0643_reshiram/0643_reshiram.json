@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0643_reshiram/reshiram.png": "normal_sprite:regular/0643_reshiram.png",
+    "cobblemon:textures/pokemon/0643_reshiram/reshiram.png#alpha": "normal_sprite:alpha/regular/0643_reshiram.png",
+
+    "cobblemon:textures/pokemon/0643_reshiram/reshiram_shiny.png": "normal_sprite:shiny/0643_reshiram_shiny.png",
+    "cobblemon:textures/pokemon/0643_reshiram/reshiram_shiny.png#alpha": "normal_sprite:alpha/shiny/0643_reshiram_shiny.png"
+  }
+}

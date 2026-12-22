@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0345_lileep/lileep.png": "normal_sprite:regular/0345_lileep.png",
+    "cobblemon:textures/pokemon/0345_lileep/lileep.png#alpha": "normal_sprite:alpha/regular/0345_lileep.png",
+
+    "cobblemon:textures/pokemon/0345_lileep/lileep_shiny.png": "normal_sprite:shiny/0345_lileep_shiny.png",
+    "cobblemon:textures/pokemon/0345_lileep/lileep_shiny.png#alpha": "normal_sprite:alpha/shiny/0345_lileep_shiny.png"
+  }
+}

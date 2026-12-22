@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0087_dewgong/dewgong.png": "normal_sprite:regular/0087_dewgong.png",
+    "cobblemon:textures/pokemon/0087_dewgong/dewgong.png#alpha": "normal_sprite:alpha/regular/0087_dewgong.png",
+
+    "cobblemon:textures/pokemon/0087_dewgong/dewgong_shiny.png": "normal_sprite:shiny/0087_dewgong_shiny.png",
+    "cobblemon:textures/pokemon/0087_dewgong/dewgong_shiny.png#alpha": "normal_sprite:alpha/shiny/0087_dewgong_shiny.png"
+  }
+}

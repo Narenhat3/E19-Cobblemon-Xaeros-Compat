@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0909_fuecoco/fuecoco.png": "normal_sprite:regular/0909_fuecoco.png",
+    "cobblemon:textures/pokemon/0909_fuecoco/fuecoco.png#alpha": "normal_sprite:alpha/regular/0909_fuecoco.png",
+
+    "cobblemon:textures/pokemon/0909_fuecoco/fuecoco_shiny.png": "normal_sprite:shiny/0909_fuecoco_shiny.png",
+    "cobblemon:textures/pokemon/0909_fuecoco/fuecoco_shiny.png#alpha": "normal_sprite:alpha/shiny/0909_fuecoco_shiny.png"
+  }
+}

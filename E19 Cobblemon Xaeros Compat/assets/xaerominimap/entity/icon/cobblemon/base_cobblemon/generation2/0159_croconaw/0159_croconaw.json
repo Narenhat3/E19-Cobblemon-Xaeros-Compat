@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0159_croconaw/croconaw.png": "normal_sprite:regular/0159_croconaw.png",
+    "cobblemon:textures/pokemon/0159_croconaw/croconaw.png#alpha": "normal_sprite:alpha/regular/0159_croconaw.png",
+
+    "cobblemon:textures/pokemon/0159_croconaw/croconaw_shiny.png": "normal_sprite:shiny/0159_croconaw_shiny.png",
+    "cobblemon:textures/pokemon/0159_croconaw/croconaw_shiny.png#alpha": "normal_sprite:alpha/shiny/0159_croconaw_shiny.png"
+  }
+}

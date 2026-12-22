@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_female.png": "normal_sprite:regular/0876_indeedee_female.png",
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_female.png#alpha": "normal_sprite:alpha/regular/0876_indeedee_female.png",
+
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_female_shiny.png": "normal_sprite:shiny/0876_indeedee_female_shiny.png",
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_female_shiny.png#alpha": "normal_sprite:alpha/shiny/0876_indeedee_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_male.png": "normal_sprite:regular/0876_indeedee_male.png",
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_male.png#alpha": "normal_sprite:alpha/regular/0876_indeedee_male.png",
+
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_male_shiny.png": "normal_sprite:shiny/0876_indeedee_male_shiny.png",
+    "cobblemon:textures/pokemon/0876_indeedee/indeedee_male_shiny.png#alpha": "normal_sprite:alpha/shiny/0876_indeedee_male_shiny.png"
+  }
+}

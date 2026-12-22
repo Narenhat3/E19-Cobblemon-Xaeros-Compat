@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_plant.png": "normal_sprite:regular/0413_wormadam_plant.png",
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_plant.png#alpha": "normal_sprite:alpha/regular/0413_wormadam_plant.png",
+
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_plant_shiny.png": "normal_sprite:shiny/0413_wormadam_plant_shiny.png",
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_plant_shiny.png#alpha": "normal_sprite:alpha/shiny/0413_wormadam_plant_shiny.png",
+
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_sandy.png": "normal_sprite:regular/0413_wormadam_sandy.png",
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_sandy.png#alpha": "normal_sprite:alpha/regular/0413_wormadam_sandy.png",
+
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_sandy_shiny.png": "normal_sprite:shiny/0413_wormadam_sandy_shiny.png",
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_sandy_shiny.png#alpha": "normal_sprite:alpha/shiny/0413_wormadam_sandy_shiny.png",
+
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_trash.png": "normal_sprite:regular/0413_wormadam_trash.png",
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_trash.png#alpha": "normal_sprite:alpha/regular/0413_wormadam_trash.png",
+
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_trash_shiny.png": "normal_sprite:shiny/0413_wormadam_trash_shiny.png",
+    "cobblemon:textures/pokemon/0413_wormadam/wormadam_trash_shiny.png#alpha": "normal_sprite:alpha/shiny/0413_wormadam_trash_shiny.png"
+  }
+}

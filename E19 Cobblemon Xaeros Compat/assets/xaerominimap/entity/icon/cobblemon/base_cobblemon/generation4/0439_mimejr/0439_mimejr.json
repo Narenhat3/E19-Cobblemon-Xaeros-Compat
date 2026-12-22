@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr.png": "normal_sprite:regular/0439_mimejr.png",
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr.png#alpha": "normal_sprite:alpha/regular/0439_mimejr.png",
+
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr_shiny.png": "normal_sprite:shiny/0439_mimejr_shiny.png",
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr_shiny.png#alpha": "normal_sprite:alpha/shiny/0439_mimejr_shiny.png",
+
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr.png#region-bias-galar": "normal_sprite:regular/0439_mimejr_galar_bias.png",
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr.png#region-bias-galar,alpha": "normal_sprite:alpha/regular/0439_mimejr_galar_bias.png",
+
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr_shiny.png#region-bias-galar": "normal_sprite:shiny/0439_mimejr_galar_bias_shiny.png",
+    "cobblemon:textures/pokemon/0439_mimejr/mime_jr_shiny.png#region-bias-galar,alpha": "normal_sprite:alpha/shiny/0439_mimejr_galar_bias_shiny.png"
+  }
+}

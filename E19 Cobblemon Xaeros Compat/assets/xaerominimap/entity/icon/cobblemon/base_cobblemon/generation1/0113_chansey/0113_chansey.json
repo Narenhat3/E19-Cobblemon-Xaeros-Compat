@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0113_chansey/chansey.png": "normal_sprite:regular/0113_chansey.png",
+    "cobblemon:textures/pokemon/0113_chansey/chansey.png#alpha": "normal_sprite:alpha/regular/0113_chansey.png",
+
+    "cobblemon:textures/pokemon/0113_chansey/chansey_shiny.png": "normal_sprite:shiny/0113_chansey_shiny.png",
+    "cobblemon:textures/pokemon/0113_chansey/chansey_shiny.png#alpha": "normal_sprite:alpha/shiny/0113_chansey_shiny.png"
+  }
+}

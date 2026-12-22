@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0529_drilbur/drilbur.png": "normal_sprite:regular/0529_drilbur.png",
+    "cobblemon:textures/pokemon/0529_drilbur/drilbur.png#alpha": "normal_sprite:alpha/regular/0529_drilbur.png",
+
+    "cobblemon:textures/pokemon/0529_drilbur/drilbur_shiny.png": "normal_sprite:shiny/0529_drilbur_shiny.png",
+    "cobblemon:textures/pokemon/0529_drilbur/drilbur_shiny.png#alpha": "normal_sprite:alpha/shiny/0529_drilbur_shiny.png"
+  }
+}

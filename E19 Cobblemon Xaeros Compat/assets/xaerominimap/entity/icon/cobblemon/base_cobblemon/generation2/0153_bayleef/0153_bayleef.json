@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0153_bayleef/bayleef.png": "normal_sprite:regular/0153_bayleef.png",
+    "cobblemon:textures/pokemon/0153_bayleef/bayleef.png#alpha": "normal_sprite:alpha/regular/0153_bayleef.png",
+
+    "cobblemon:textures/pokemon/0153_bayleef/bayleef_shiny.png": "normal_sprite:shiny/0153_bayleef_shiny.png",
+    "cobblemon:textures/pokemon/0153_bayleef/bayleef_shiny.png#alpha": "normal_sprite:alpha/shiny/0153_bayleef_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0304_aron/aron.png": "normal_sprite:regular/0304_aron.png",
+    "cobblemon:textures/pokemon/0304_aron/aron.png#alpha": "normal_sprite:alpha/regular/0304_aron.png",
+
+    "cobblemon:textures/pokemon/0304_aron/aron_shiny.png": "normal_sprite:shiny/0304_aron_shiny.png",
+    "cobblemon:textures/pokemon/0304_aron/aron_shiny.png#alpha": "normal_sprite:alpha/shiny/0304_aron_shiny.png"
+  }
+}

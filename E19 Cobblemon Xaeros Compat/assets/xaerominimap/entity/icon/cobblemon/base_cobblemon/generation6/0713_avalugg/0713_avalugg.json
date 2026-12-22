@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg.png": "normal_sprite:regular/0713_avalugg.png",
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg.png#alpha": "normal_sprite:alpha/regular/0713_avalugg.png",
+
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg_shiny.png": "normal_sprite:shiny/0713_avalugg_shiny.png",
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg_shiny.png#alpha": "normal_sprite:alpha/shiny/0713_avalugg_shiny.png",
+
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg_hisuian.png": "normal_sprite:regular/0713_avalugg_hisuian.png",
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg_hisuian.png#alpha": "normal_sprite:alpha/regular/0713_avalugg_hisuian.png",
+
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg_hisuian_shiny.png": "normal_sprite:shiny/0713_avalugg_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0713_avalugg/avalugg_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0713_avalugg_hisuian_shiny.png"
+  }
+}

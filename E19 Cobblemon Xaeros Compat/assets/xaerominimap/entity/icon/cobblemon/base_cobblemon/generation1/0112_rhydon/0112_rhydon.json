@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon.png": "normal_sprite:regular/0112_rhydon.png",
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon.png#alpha": "normal_sprite:alpha/regular/0112_rhydon.png",
+
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon_shiny.png": "normal_sprite:shiny/0112_rhydon_shiny.png",
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon_shiny.png#alpha": "normal_sprite:alpha/shiny/0112_rhydon_shiny.png",
+
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon.png#female": "normal_sprite:regular/0112_rhydon_female.png",
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon.png#female,alpha": "normal_sprite:alpha/regular/0112_rhydon_female.png",
+
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon_shiny.png#female": "normal_sprite:shiny/0112_rhydon_female_shiny.png",
+    "cobblemon:textures/pokemon/0112_rhydon/rhydon_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0112_rhydon_female_shiny.png"
+  }
+}

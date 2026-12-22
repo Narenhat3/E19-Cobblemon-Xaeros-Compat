@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0682_spritzee/spritzee.png": "normal_sprite:regular/0682_spritzee.png",
+    "cobblemon:textures/pokemon/0682_spritzee/spritzee.png#alpha": "normal_sprite:alpha/regular/0682_spritzee.png",
+
+    "cobblemon:textures/pokemon/0682_spritzee/spritzee_shiny.png": "normal_sprite:shiny/0682_spritzee_shiny.png",
+    "cobblemon:textures/pokemon/0682_spritzee/spritzee_shiny.png#alpha": "normal_sprite:alpha/shiny/0682_spritzee_shiny.png"
+  }
+}

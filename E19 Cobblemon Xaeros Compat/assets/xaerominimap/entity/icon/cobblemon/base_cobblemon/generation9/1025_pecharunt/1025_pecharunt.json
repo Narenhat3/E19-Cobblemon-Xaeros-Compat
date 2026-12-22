@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt.png": "normal_sprite:regular/1025_pecharunt.png",
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt.png#alpha": "normal_sprite:alpha/regular/1025_pecharunt.png",
+
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt_shiny.png": "normal_sprite:shiny/1025_pecharunt_shiny.png",
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt_shiny.png#alpha": "normal_sprite:alpha/shiny/1025_pecharunt_shiny.png",
+
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt_shell.png": "normal_sprite:regular/1025_pecharunt_shell.png",
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt_shell.png#alpha": "normal_sprite:alpha/regular/1025_pecharunt_shell.png",
+
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt_shell_shiny.png": "normal_sprite:shiny/1025_pecharunt_shell_shiny.png",
+    "cobblemon:textures/pokemon/1025_pecharunt/pecharunt_shell_shiny.png#alpha": "normal_sprite:alpha/shiny/1025_pecharunt_shell_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0629_vullaby/vullaby.png": "normal_sprite:regular/0629_vullaby.png",
+    "cobblemon:textures/pokemon/0629_vullaby/vullaby.png#alpha": "normal_sprite:alpha/regular/0629_vullaby.png",
+
+    "cobblemon:textures/pokemon/0629_vullaby/vullaby_shiny.png": "normal_sprite:shiny/0629_vullaby_shiny.png",
+    "cobblemon:textures/pokemon/0629_vullaby/vullaby_shiny.png#alpha": "normal_sprite:alpha/shiny/0629_vullaby_shiny.png"
+  }
+}

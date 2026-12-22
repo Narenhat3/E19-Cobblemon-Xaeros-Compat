@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0658_greninja/greninja.png": "normal_sprite:regular/0658_greninja.png",
+    "cobblemon:textures/pokemon/0658_greninja/greninja.png#alpha": "normal_sprite:alpha/regular/0658_greninja.png",
+
+    "cobblemon:textures/pokemon/0658_greninja/greninja_shiny.png": "normal_sprite:shiny/0658_greninja_shiny.png",
+    "cobblemon:textures/pokemon/0658_greninja/greninja_shiny.png#alpha": "normal_sprite:alpha/shiny/0658_greninja_shiny.png",
+
+    "cobblemon:textures/pokemon/0658_greninja/greninja_ash.png": "normal_sprite:regular/0658_greninja_ash.png",
+    "cobblemon:textures/pokemon/0658_greninja/greninja_ash.png#alpha": "normal_sprite:alpha/regular/0658_greninja_ash.png",
+
+    "cobblemon:textures/pokemon/0658_greninja/greninja_ash_shiny.png": "normal_sprite:shiny/0658_greninja_ash_shiny.png",
+    "cobblemon:textures/pokemon/0658_greninja/greninja_ash_shiny.png#alpha": "normal_sprite:alpha/shiny/0658_greninja_ash_shiny.png",
+
+    "cobblemon:textures/pokemon/0658_greninja/greninja_mega.png": "normal_sprite:regular/0658_greninja_mega.png",
+    "cobblemon:textures/pokemon/0658_greninja/greninja_mega.png#alpha": "normal_sprite:alpha/regular/0658_greninja_mega.png",
+
+    "cobblemon:textures/pokemon/0658_greninja/greninja_mega_shiny.png": "normal_sprite:shiny/0658_greninja_mega_shiny.png",
+    "cobblemon:textures/pokemon/0658_greninja/greninja_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0658_greninja_mega_shiny.png"
+  }
+}

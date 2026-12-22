@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0517_munna/munna.png": "normal_sprite:regular/0517_munna.png",
+    "cobblemon:textures/pokemon/0517_munna/munna.png#alpha": "normal_sprite:alpha/regular/0517_munna.png",
+
+    "cobblemon:textures/pokemon/0517_munna/munna_shiny.png": "normal_sprite:shiny/0517_munna_shiny.png",
+    "cobblemon:textures/pokemon/0517_munna/munna_shiny.png#alpha": "normal_sprite:alpha/shiny/0517_munna_shiny.png"
+  }
+}

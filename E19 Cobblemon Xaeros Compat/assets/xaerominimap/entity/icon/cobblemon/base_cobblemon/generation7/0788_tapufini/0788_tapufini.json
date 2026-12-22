@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini.png": "normal_sprite:regular/0788_tapufini.png",
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini.png#alpha": "normal_sprite:alpha/regular/0788_tapufini.png",
+
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini_shiny.png": "normal_sprite:shiny/0788_tapufini_shiny.png",
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini_shiny.png#alpha": "normal_sprite:alpha/shiny/0788_tapufini_shiny.png",
+
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini_zmove.png": "normal_sprite:regular/0788_tapufini_zmove.png",
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini_zmove.png#alpha": "normal_sprite:alpha/regular/0788_tapufini_zmove.png",
+
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini_zmove_shiny.png": "normal_sprite:shiny/0788_tapufini_zmove_shiny.png",
+    "cobblemon:textures/pokemon/0788_tapufini/tapufini_zmove_shiny.png#alpha": "normal_sprite:alpha/shiny/0788_tapufini_zmove_shiny.png"
+  }
+}

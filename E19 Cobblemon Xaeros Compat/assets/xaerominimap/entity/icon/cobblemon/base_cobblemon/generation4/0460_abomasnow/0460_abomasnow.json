@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow.png": "normal_sprite:regular/0460_abomasnow.png",
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow.png#alpha": "normal_sprite:alpha/regular/0460_abomasnow.png",
+
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_shiny.png": "normal_sprite:shiny/0460_abomasnow_shiny.png",
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_shiny.png#alpha": "normal_sprite:alpha/shiny/0460_abomasnow_shiny.png",
+
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow.png#female": "normal_sprite:regular/0460_abomasnow_female.png",
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow.png#female,alpha": "normal_sprite:alpha/regular/0460_abomasnow_female.png",
+
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_shiny.png#female": "normal_sprite:shiny/0460_abomasnow_female_shiny.png",
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0460_abomasnow_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_mega.png": "normal_sprite:regular/0460_abomasnow_mega.png",
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_mega.png#alpha": "normal_sprite:alpha/regular/0460_abomasnow_mega.png",
+
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_mega_shiny.png": "normal_sprite:shiny/0460_abomasnow_mega_shiny.png",
+    "cobblemon:textures/pokemon/0460_abomasnow/abomasnow_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0460_abomasnow_mega_shiny.png"
+  }
+}

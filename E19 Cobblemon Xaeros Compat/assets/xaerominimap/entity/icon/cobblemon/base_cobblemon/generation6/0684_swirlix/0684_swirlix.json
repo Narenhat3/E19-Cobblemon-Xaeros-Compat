@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0684_swirlix/swirlix.png": "normal_sprite:regular/0684_swirlix.png",
+    "cobblemon:textures/pokemon/0684_swirlix/swirlix.png#alpha": "normal_sprite:alpha/regular/0684_swirlix.png",
+
+    "cobblemon:textures/pokemon/0684_swirlix/swirlix_shiny.png": "normal_sprite:shiny/0684_swirlix_shiny.png",
+    "cobblemon:textures/pokemon/0684_swirlix/swirlix_shiny.png#alpha": "normal_sprite:alpha/shiny/0684_swirlix_shiny.png"
+  }
+}

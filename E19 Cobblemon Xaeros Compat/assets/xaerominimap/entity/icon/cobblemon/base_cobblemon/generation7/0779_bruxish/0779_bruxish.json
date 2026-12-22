@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0779_bruxish/bruxish.png": "normal_sprite:regular/0779_bruxish.png",
+    "cobblemon:textures/pokemon/0779_bruxish/bruxish.png#alpha": "normal_sprite:alpha/regular/0779_bruxish.png",
+
+    "cobblemon:textures/pokemon/0779_bruxish/bruxish_shiny.png": "normal_sprite:shiny/0779_bruxish_shiny.png",
+    "cobblemon:textures/pokemon/0779_bruxish/bruxish_shiny.png#alpha": "normal_sprite:alpha/shiny/0779_bruxish_shiny.png"
+  }
+}

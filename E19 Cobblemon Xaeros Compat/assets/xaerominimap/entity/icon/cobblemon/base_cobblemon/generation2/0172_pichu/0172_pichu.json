@@ -1,0 +1,197 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png": "normal_sprite:regular/0172_pichu.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#alpha": "normal_sprite:alpha/regular/0172_pichu.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png": "normal_sprite:shiny/0172_pichu_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#alpha": "normal_sprite:alpha/shiny/0172_pichu_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-ancient_light_ball": "normal_sprite:regular/0172_pichu_spiky_ear.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-ancient_light_ball": "normal_sprite:shiny/0172_pichu_spiky_ear_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-atmxmsd": "normal_sprite:regular/0172_pichu_spiky_ear.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-atmxmsd": "normal_sprite:shiny/0172_pichu_spiky_ear_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-big_malasada": "normal_sprite:regular/0172_pichu_alola.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-big_malasada,alpha": "normal_sprite:alpha/regular/0172_pichu_alola.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-big_malasada": "normal_sprite:shiny/0172_pichu_alola_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-big_malasada,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-big_malasada,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_alola.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-big_malasada,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_alola.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-big_malasada,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_alola_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-big_malasada,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_alola_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-casteliacone": "normal_sprite:regular/0172_pichu_unova.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-casteliacone,alpha": "normal_sprite:alpha/regular/0172_pichu_unova.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-casteliacone": "normal_sprite:shiny/0172_pichu_unova_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-casteliacone,alpha": "normal_sprite:alpha/shiny/0172_pichu_unova_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-casteliacone,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_unova.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-casteliacone,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_unova.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-casteliacone,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_unova_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-casteliacone,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_unova_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-cocoa_beans": "normal_sprite:regular/0172_pichu_harry.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-cocoa_beans,alpha": "normal_sprite:alpha/regular/0172_pichu_harry.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-cocoa_beans": "normal_sprite:shiny/0172_pichu_harry_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-cocoa_beans,alpha": "normal_sprite:alpha/shiny/0172_pichu_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-cocoa_beans,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_harry.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-cocoa_beans,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_harry.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-cocoa_beans,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_harry_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-cocoa_beans,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-compass": "normal_sprite:regular/0172_pichu_cap.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-compass,alpha": "normal_sprite:alpha/regular/0172_pichu_cap.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-compass": "normal_sprite:shiny/0172_pichu_cap_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-compass,alpha": "normal_sprite:alpha/shiny/0172_pichu_cap_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-compass,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_cap.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-compass,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_cap.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-compass,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_cap_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-compass,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_cap_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lava_cookie": "normal_sprite:regular/0172_pichu_hoenn.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lava_cookie,alpha": "normal_sprite:alpha/regular/0172_pichu_hoenn.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lava_cookie": "normal_sprite:shiny/0172_pichu_hoenn_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lava_cookie,alpha": "normal_sprite:alpha/shiny/0172_pichu_hoenn_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lava_cookie,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_hoenn.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lava_cookie,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_hoenn.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lava_cookie,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_hoenn_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lava_cookie,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_hoenn_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-leather_helmet": "normal_sprite:regular/0172_pichu_harry.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-leather_helmet,alpha": "normal_sprite:alpha/regular/0172_pichu_harry.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-leather_helmet": "normal_sprite:shiny/0172_pichu_harry_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-leather_helmet,alpha": "normal_sprite:alpha/shiny/0172_pichu_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-leather_helmet,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_harry.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-leather_helmet,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_harry.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-leather_helmet,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_harry_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-leather_helmet,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lumiose_galette": "normal_sprite:regular/0172_pichu_kalos.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lumiose_galette,alpha": "normal_sprite:alpha/regular/0172_pichu_kalos.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lumiose_galette": "normal_sprite:shiny/0172_pichu_kalos_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lumiose_galette,alpha": "normal_sprite:alpha/shiny/0172_pichu_kalos_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lumiose_galette,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_kalos.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-lumiose_galette,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_kalos.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lumiose_galette,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_kalos_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-lumiose_galette,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_kalos_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-music": "normal_sprite:regular/0172_pichu_music.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-music,alpha": "normal_sprite:alpha/regular/0172_pichu_music.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-music": "normal_sprite:shiny/0172_pichu_music_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-music,alpha": "normal_sprite:alpha/shiny/0172_pichu_music_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-music,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_music.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-music,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_music.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-music,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_music_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-music,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_music_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-old_gateau": "normal_sprite:regular/0172_pichu_sinnoh.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-old_gateau,alpha": "normal_sprite:alpha/regular/0172_pichu_sinnoh.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-old_gateau": "normal_sprite:shiny/0172_pichu_sinnoh_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-old_gateau,alpha": "normal_sprite:alpha/shiny/0172_pichu_sinnoh_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-old_gateau,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_sinnoh.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-old_gateau,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_sinnoh.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-old_gateau,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_sinnoh_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-old_gateau,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_sinnoh_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-pewter_crunchies": "normal_sprite:regular/0172_pichu_partner.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-pewter_crunchies,alpha": "normal_sprite:alpha/regular/0172_pichu_partner.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-pewter_crunchies": "normal_sprite:shiny/0172_pichu_partner_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-pewter_crunchies,alpha": "normal_sprite:alpha/shiny/0172_pichu_partner_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-pewter_crunchies,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_partner.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-pewter_crunchies,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_partner.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-pewter_crunchies,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_partner_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-pewter_crunchies,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_partner_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-rage_candy_bar": "normal_sprite:regular/0172_pichu_original.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-rage_candy_bar,alpha": "normal_sprite:alpha/regular/0172_pichu_original.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-rage_candy_bar": "normal_sprite:shiny/0172_pichu_original_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-rage_candy_bar,alpha": "normal_sprite:alpha/shiny/0172_pichu_original_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-rage_candy_bar,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_original.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-rage_candy_bar,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_original.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-rage_candy_bar,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_original_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-rage_candy_bar,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_original_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-shears": "normal_sprite:regular/0172_pichu_fluff.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-shears,alpha": "normal_sprite:alpha/regular/0172_pichu_fluff.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-shears": "normal_sprite:shiny/0172_pichu_fluff_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-shears,alpha": "normal_sprite:alpha/shiny/0172_pichu_fluff_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-shears,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_fluff.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-shears,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_fluff.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-shears,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_fluff_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-shears,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_fluff_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-sinister_tea": "normal_sprite:regular/0172_pichu_harry.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-sinister_tea,alpha": "normal_sprite:alpha/regular/0172_pichu_harry.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-sinister_tea": "normal_sprite:shiny/0172_pichu_harry_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-sinister_tea,alpha": "normal_sprite:alpha/shiny/0172_pichu_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-sinister_tea,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_harry.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-sinister_tea,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_harry.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-sinister_tea,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_harry_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-sinister_tea,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-smoked_tail_curry": "normal_sprite:regular/0172_pichu_world.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-smoked_tail_curry,alpha": "normal_sprite:alpha/regular/0172_pichu_world.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-smoked_tail_curry": "normal_sprite:shiny/0172_pichu_world_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-smoked_tail_curry,alpha": "normal_sprite:alpha/shiny/0172_pichu_world_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-smoked_tail_curry,region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias_world.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#cosmetic_item-smoked_tail_curry,region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias_world.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-smoked_tail_curry,region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_world_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#cosmetic_item-smoked_tail_curry,region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_world_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#region-bias-alola": "normal_sprite:regular/0172_pichu_alola_bias.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu.png#region-bias-alola,alpha": "normal_sprite:alpha/regular/0172_pichu_alola_bias.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#region-bias-alola": "normal_sprite:shiny/0172_pichu_alola_bias_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_shiny.png#region-bias-alola,alpha": "normal_sprite:alpha/shiny/0172_pichu_alola_bias_shiny.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_spiky_ear.png": "normal_sprite:regular/0172_pichu_spiky_ear.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_spiky_ear.png#alpha": "normal_sprite:alpha/regular/0172_pichu_spiky_ear.png",
+
+    "cobblemon:textures/pokemon/0172_pichu/pichu_spiky_ear_shiny.png": "normal_sprite:shiny/0172_pichu_spiky_ear_shiny.png",
+    "cobblemon:textures/pokemon/0172_pichu/pichu_spiky_ear_shiny.png#alpha": "normal_sprite:alpha/shiny/0172_pichu_spiky_ear_shiny.png"
+  }
+}

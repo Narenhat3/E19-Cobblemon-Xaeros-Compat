@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0262_mightyena/mightyena.png": "normal_sprite:regular/0262_mightyena.png",
+    "cobblemon:textures/pokemon/0262_mightyena/mightyena.png#alpha": "normal_sprite:alpha/regular/0262_mightyena.png",
+
+    "cobblemon:textures/pokemon/0262_mightyena/mightyena_shiny.png": "normal_sprite:shiny/0262_mightyena_shiny.png",
+    "cobblemon:textures/pokemon/0262_mightyena/mightyena_shiny.png#alpha": "normal_sprite:alpha/shiny/0262_mightyena_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0603_eelektrik/eelektrik.png": "normal_sprite:regular/0603_eelektrik.png",
+    "cobblemon:textures/pokemon/0603_eelektrik/eelektrik.png#alpha": "normal_sprite:alpha/regular/0603_eelektrik.png",
+
+    "cobblemon:textures/pokemon/0603_eelektrik/eelektrik_shiny.png": "normal_sprite:shiny/0603_eelektrik_shiny.png",
+    "cobblemon:textures/pokemon/0603_eelektrik/eelektrik_shiny.png#alpha": "normal_sprite:alpha/shiny/0603_eelektrik_shiny.png"
+  }
+}

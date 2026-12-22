@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0463_lickilicky/lickilicky.png": "normal_sprite:regular/0463_lickilicky.png",
+    "cobblemon:textures/pokemon/0463_lickilicky/lickilicky.png#alpha": "normal_sprite:alpha/regular/0463_lickilicky.png",
+
+    "cobblemon:textures/pokemon/0463_lickilicky/lickilicky_shiny.png": "normal_sprite:shiny/0463_lickilicky_shiny.png",
+    "cobblemon:textures/pokemon/0463_lickilicky/lickilicky_shiny.png#alpha": "normal_sprite:alpha/shiny/0463_lickilicky_shiny.png"
+  }
+}

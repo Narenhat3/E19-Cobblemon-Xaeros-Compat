@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0870_falinks/falinks.png": "normal_sprite:regular/0870_falinks.png",
+    "cobblemon:textures/pokemon/0870_falinks/falinks.png#alpha": "normal_sprite:alpha/regular/0870_falinks.png",
+
+    "cobblemon:textures/pokemon/0870_falinks/falinks_shiny.png": "normal_sprite:shiny/0870_falinks_shiny.png",
+    "cobblemon:textures/pokemon/0870_falinks/falinks_shiny.png#alpha": "normal_sprite:alpha/shiny/0870_falinks_shiny.png",
+
+    "cobblemon:textures/pokemon/0870_falinks/falinks_mega.png": "normal_sprite:regular/0870_falinks_mega.png",
+    "cobblemon:textures/pokemon/0870_falinks/falinks_mega.png#alpha": "normal_sprite:alpha/regular/0870_falinks_mega.png",
+
+    "cobblemon:textures/pokemon/0870_falinks/falinks_mega_shiny.png": "normal_sprite:shiny/0870_falinks_mega_shiny.png",
+    "cobblemon:textures/pokemon/0870_falinks/falinks_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0870_falinks_mega_shiny.png"
+  }
+}

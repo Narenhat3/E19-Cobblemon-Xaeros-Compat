@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0091_cloyster/cloyster.png": "normal_sprite:regular/0091_cloyster.png",
+    "cobblemon:textures/pokemon/0091_cloyster/cloyster.png#alpha": "normal_sprite:alpha/regular/0091_cloyster.png",
+
+    "cobblemon:textures/pokemon/0091_cloyster/cloyster_shiny.png": "normal_sprite:shiny/0091_cloyster_shiny.png",
+    "cobblemon:textures/pokemon/0091_cloyster/cloyster_shiny.png#alpha": "normal_sprite:alpha/shiny/0091_cloyster_shiny.png"
+  }
+}

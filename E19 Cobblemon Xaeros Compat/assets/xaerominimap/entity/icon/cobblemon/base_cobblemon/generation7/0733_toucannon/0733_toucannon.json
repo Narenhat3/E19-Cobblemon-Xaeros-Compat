@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0733_toucannon/toucannon.png": "normal_sprite:regular/0733_toucannon.png",
+    "cobblemon:textures/pokemon/0733_toucannon/toucannon.png#alpha": "normal_sprite:alpha/regular/0733_toucannon.png",
+
+    "cobblemon:textures/pokemon/0733_toucannon/toucannon_shiny.png": "normal_sprite:shiny/0733_toucannon_shiny.png",
+    "cobblemon:textures/pokemon/0733_toucannon/toucannon_shiny.png#alpha": "normal_sprite:alpha/shiny/0733_toucannon_shiny.png"
+  }
+}

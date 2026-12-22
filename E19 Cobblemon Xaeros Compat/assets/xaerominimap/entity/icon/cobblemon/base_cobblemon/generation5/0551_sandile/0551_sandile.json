@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0551_sandile/sandile.png": "normal_sprite:regular/0551_sandile.png",
+    "cobblemon:textures/pokemon/0551_sandile/sandile.png#alpha": "normal_sprite:alpha/regular/0551_sandile.png",
+
+    "cobblemon:textures/pokemon/0551_sandile/sandile_shiny.png": "normal_sprite:shiny/0551_sandile_shiny.png",
+    "cobblemon:textures/pokemon/0551_sandile/sandile_shiny.png#alpha": "normal_sprite:alpha/shiny/0551_sandile_shiny.png",
+
+    "cobblemon:textures/pokemon/0551_sandile/sandile.png#cosmetic_item-black_glasses": "normal_sprite:regular/0551_sandile_black_glasses.png",
+    "cobblemon:textures/pokemon/0551_sandile/sandile.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/regular/0551_sandile_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0551_sandile/sandile_shiny.png#cosmetic_item-black_glasses": "normal_sprite:shiny/0551_sandile_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0551_sandile/sandile_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/shiny/0551_sandile_black_glasses_shiny.png"
+  }
+}

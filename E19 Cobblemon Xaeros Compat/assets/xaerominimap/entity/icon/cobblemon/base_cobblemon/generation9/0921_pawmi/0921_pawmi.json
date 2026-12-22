@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0921_pawmi/pawmi.png": "normal_sprite:regular/0921_pawmi.png",
+    "cobblemon:textures/pokemon/0921_pawmi/pawmi.png#alpha": "normal_sprite:alpha/regular/0921_pawmi.png",
+
+    "cobblemon:textures/pokemon/0921_pawmi/pawmi_shiny.png": "normal_sprite:shiny/0921_pawmi_shiny.png",
+    "cobblemon:textures/pokemon/0921_pawmi/pawmi_shiny.png#alpha": "normal_sprite:alpha/shiny/0921_pawmi_shiny.png"
+  }
+}

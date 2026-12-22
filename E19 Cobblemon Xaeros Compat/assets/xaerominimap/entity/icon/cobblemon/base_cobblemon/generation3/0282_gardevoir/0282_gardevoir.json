@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir.png": "normal_sprite:regular/0282_gardevoir.png",
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir.png#alpha": "normal_sprite:alpha/regular/0282_gardevoir.png",
+
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir_shiny.png": "normal_sprite:shiny/0282_gardevoir_shiny.png",
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir_shiny.png#alpha": "normal_sprite:alpha/shiny/0282_gardevoir_shiny.png",
+
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir_mega.png": "normal_sprite:regular/0282_gardevoir_mega.png",
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir_mega.png#alpha": "normal_sprite:alpha/regular/0282_gardevoir_mega.png",
+
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir_mega_shiny.png": "normal_sprite:shiny/0282_gardevoir_mega_shiny.png",
+    "cobblemon:textures/pokemon/0282_gardevoir/gardevoir_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0282_gardevoir_mega_shiny.png"
+  }
+}

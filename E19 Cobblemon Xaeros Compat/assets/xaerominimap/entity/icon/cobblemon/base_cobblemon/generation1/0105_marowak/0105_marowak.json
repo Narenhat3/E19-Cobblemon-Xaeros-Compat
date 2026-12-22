@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0105_marowak/marowak.png": "normal_sprite:regular/0105_marowak.png",
+    "cobblemon:textures/pokemon/0105_marowak/marowak.png#alpha": "normal_sprite:alpha/regular/0105_marowak.png",
+
+    "cobblemon:textures/pokemon/0105_marowak/marowak_shiny.png": "normal_sprite:shiny/0105_marowak_shiny.png",
+    "cobblemon:textures/pokemon/0105_marowak/marowak_shiny.png#alpha": "normal_sprite:alpha/shiny/0105_marowak_shiny.png",
+
+    "cobblemon:textures/pokemon/0105_marowak/marowak_alolan.png": "normal_sprite:regular/0105_marowak_alolan.png",
+    "cobblemon:textures/pokemon/0105_marowak/marowak_alolan.png#alpha": "normal_sprite:alpha/regular/0105_marowak_alolan.png",
+
+    "cobblemon:textures/pokemon/0105_marowak/marowak_alolan_shiny.png": "normal_sprite:shiny/0105_marowak_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0105_marowak/marowak_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0105_marowak_alolan_shiny.png"
+  }
+}

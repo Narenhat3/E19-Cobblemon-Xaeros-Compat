@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0152_chikorita/chikorita.png": "normal_sprite:regular/0152_chikorita.png",
+    "cobblemon:textures/pokemon/0152_chikorita/chikorita.png#alpha": "normal_sprite:alpha/regular/0152_chikorita.png",
+
+    "cobblemon:textures/pokemon/0152_chikorita/chikorita_shiny.png": "normal_sprite:shiny/0152_chikorita_shiny.png",
+    "cobblemon:textures/pokemon/0152_chikorita/chikorita_shiny.png#alpha": "normal_sprite:alpha/shiny/0152_chikorita_shiny.png"
+  }
+}

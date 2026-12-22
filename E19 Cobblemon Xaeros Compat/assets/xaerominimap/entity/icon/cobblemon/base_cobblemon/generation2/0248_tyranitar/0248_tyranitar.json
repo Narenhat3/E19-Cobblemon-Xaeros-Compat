@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar.png": "normal_sprite:regular/0248_tyranitar.png",
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar.png#alpha": "normal_sprite:alpha/regular/0248_tyranitar.png",
+
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_shiny.png": "normal_sprite:shiny/0248_tyranitar_shiny.png",
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_shiny.png#alpha": "normal_sprite:alpha/shiny/0248_tyranitar_shiny.png",
+
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_mega.png": "normal_sprite:regular/0248_tyranitar_mega.png",
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_mega.png#alpha": "normal_sprite:alpha/regular/0248_tyranitar_mega.png",
+
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_mega_shiny.png": "normal_sprite:shiny/0248_tyranitar_mega_shiny.png",
+    "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0248_tyranitar_mega_shiny.png"
+  }
+}

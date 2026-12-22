@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow.png": "normal_sprite:regular/0802_marshadow.png",
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow.png#alpha": "normal_sprite:alpha/regular/0802_marshadow.png",
+
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow_shiny.png": "normal_sprite:shiny/0802_marshadow_shiny.png",
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow_shiny.png#alpha": "normal_sprite:alpha/shiny/0802_marshadow_shiny.png",
+
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow_zenith.png": "normal_sprite:regular/0802_marshadow_zenith.png",
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow_zenith.png#alpha": "normal_sprite:alpha/regular/0802_marshadow_zenith.png",
+
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow_zenith_shiny.png": "normal_sprite:shiny/0802_marshadow_zenith_shiny.png",
+    "cobblemon:textures/pokemon/0802_marshadow/marshadow_zenith_shiny.png#alpha": "normal_sprite:alpha/shiny/0802_marshadow_zenith_shiny.png"
+  }
+}

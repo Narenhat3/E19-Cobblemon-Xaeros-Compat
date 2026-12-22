@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0577_solosis/solosis.png": "normal_sprite:regular/0577_solosis.png",
+    "cobblemon:textures/pokemon/0577_solosis/solosis.png#alpha": "normal_sprite:alpha/regular/0577_solosis.png",
+
+    "cobblemon:textures/pokemon/0577_solosis/solosis_shiny.png": "normal_sprite:shiny/0577_solosis_shiny.png",
+    "cobblemon:textures/pokemon/0577_solosis/solosis_shiny.png#alpha": "normal_sprite:alpha/shiny/0577_solosis_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho.png": "normal_sprite:regular/0358_chimecho.png",
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho.png#alpha": "normal_sprite:alpha/regular/0358_chimecho.png",
+
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho_shiny.png": "normal_sprite:shiny/0358_chimecho_shiny.png",
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho_shiny.png#alpha": "normal_sprite:alpha/shiny/0358_chimecho_shiny.png",
+
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho_mega.png": "normal_sprite:regular/0358_chimecho_mega.png",
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho_mega.png#alpha": "normal_sprite:alpha/regular/0358_chimecho_mega.png",
+
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho_mega_shiny.png": "normal_sprite:shiny/0358_chimecho_mega_shiny.png",
+    "cobblemon:textures/pokemon/0358_chimecho/chimecho_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0358_chimecho_mega_shiny.png"
+  }
+}

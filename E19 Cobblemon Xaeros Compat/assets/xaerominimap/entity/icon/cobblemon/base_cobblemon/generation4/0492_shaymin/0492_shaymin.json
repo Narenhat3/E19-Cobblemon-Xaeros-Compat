@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin.png": "normal_sprite:regular/0492_shaymin.png",
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin.png#alpha": "normal_sprite:alpha/regular/0492_shaymin.png",
+
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_shiny.png": "normal_sprite:shiny/0492_shaymin_shiny.png",
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_shiny.png#alpha": "normal_sprite:alpha/shiny/0492_shaymin_shiny.png",
+
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_land.png": "normal_sprite:regular/0492_shaymin.png",
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_land.png#alpha": "normal_sprite:alpha/regular/0492_shaymin.png",
+
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_land_shiny.png": "normal_sprite:shiny/0492_shaymin_shiny.png",
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_land_shiny.png#alpha": "normal_sprite:alpha/shiny/0492_shaymin_shiny.png",
+
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_sky.png": "normal_sprite:regular/0492_shaymin_sky.png",
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_sky.png#alpha": "normal_sprite:alpha/regular/0492_shaymin_sky.png",
+
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_sky_shiny.png": "normal_sprite:shiny/0492_shaymin_sky_shiny.png",
+    "cobblemon:textures/pokemon/0492_shaymin/shaymin_sky_shiny.png#alpha": "normal_sprite:alpha/shiny/0492_shaymin_sky_shiny.png"
+  }
+}

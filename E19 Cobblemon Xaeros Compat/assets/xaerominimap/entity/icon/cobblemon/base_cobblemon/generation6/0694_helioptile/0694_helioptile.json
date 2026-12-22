@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0694_helioptile/helioptile.png": "normal_sprite:regular/0694_helioptile.png",
+    "cobblemon:textures/pokemon/0694_helioptile/helioptile.png#alpha": "normal_sprite:alpha/regular/0694_helioptile.png",
+
+    "cobblemon:textures/pokemon/0694_helioptile/helioptile_shiny.png": "normal_sprite:shiny/0694_helioptile_shiny.png",
+    "cobblemon:textures/pokemon/0694_helioptile/helioptile_shiny.png#alpha": "normal_sprite:alpha/shiny/0694_helioptile_shiny.png"
+  }
+}

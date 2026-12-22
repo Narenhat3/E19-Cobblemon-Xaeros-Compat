@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle.png": "normal_sprite:regular/0689_barbaracle.png",
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle.png#alpha": "normal_sprite:alpha/regular/0689_barbaracle.png",
+
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle_shiny.png": "normal_sprite:shiny/0689_barbaracle_shiny.png",
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle_shiny.png#alpha": "normal_sprite:alpha/shiny/0689_barbaracle_shiny.png",
+
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle_mega.png": "normal_sprite:regular/0689_barbaracle_mega.png",
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle_mega.png#alpha": "normal_sprite:alpha/regular/0689_barbaracle_mega.png",
+
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle_mega_shiny.png": "normal_sprite:shiny/0689_barbaracle_mega_shiny.png",
+    "cobblemon:textures/pokemon/0689_barbaracle/barbaracle_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0689_barbaracle_mega_shiny.png"
+  }
+}

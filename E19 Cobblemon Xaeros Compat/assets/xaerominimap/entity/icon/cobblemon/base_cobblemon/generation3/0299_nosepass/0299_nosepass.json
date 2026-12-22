@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0299_nosepass/nosepass.png": "normal_sprite:regular/0299_nosepass.png",
+    "cobblemon:textures/pokemon/0299_nosepass/nosepass.png#alpha": "normal_sprite:alpha/regular/0299_nosepass.png",
+
+    "cobblemon:textures/pokemon/0299_nosepass/nosepass_shiny.png": "normal_sprite:shiny/0299_nosepass_shiny.png",
+    "cobblemon:textures/pokemon/0299_nosepass/nosepass_shiny.png#alpha": "normal_sprite:alpha/shiny/0299_nosepass_shiny.png"
+  }
+}

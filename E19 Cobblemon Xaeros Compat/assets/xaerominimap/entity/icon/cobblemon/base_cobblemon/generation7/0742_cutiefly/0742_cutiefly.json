@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0742_cutiefly/cutiefly.png": "normal_sprite:regular/0742_cutiefly.png",
+    "cobblemon:textures/pokemon/0742_cutiefly/cutiefly.png#alpha": "normal_sprite:alpha/regular/0742_cutiefly.png",
+
+    "cobblemon:textures/pokemon/0742_cutiefly/cutiefly_shiny.png": "normal_sprite:shiny/0742_cutiefly_shiny.png",
+    "cobblemon:textures/pokemon/0742_cutiefly/cutiefly_shiny.png#alpha": "normal_sprite:alpha/shiny/0742_cutiefly_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0495_snivy/snivy.png": "normal_sprite:regular/0495_snivy.png",
+    "cobblemon:textures/pokemon/0495_snivy/snivy.png#alpha": "normal_sprite:alpha/regular/0495_snivy.png",
+
+    "cobblemon:textures/pokemon/0495_snivy/snivy_shiny.png": "normal_sprite:shiny/0495_snivy_shiny.png",
+    "cobblemon:textures/pokemon/0495_snivy/snivy_shiny.png#alpha": "normal_sprite:alpha/shiny/0495_snivy_shiny.png"
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png": "normal_sprite:regular/0026_raichu.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#alpha": "normal_sprite:alpha/regular/0026_raichu.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png": "normal_sprite:shiny/0026_raichu_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#alpha": "normal_sprite:alpha/shiny/0026_raichu_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#female": "normal_sprite:regular/0026_raichu_female.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#female,alpha": "normal_sprite:alpha/regular/0026_raichu_female.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#female": "normal_sprite:shiny/0026_raichu_female_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-big_malasada": "normal_sprite:regular/0026_raichu_alola.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-big_malasada,alpha": "normal_sprite:alpha/regular/0026_raichu_alola.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-big_malasada": "normal_sprite:shiny/0026_raichu_alola_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-big_malasada,alpha": "normal_sprite:alpha/shiny/0026_raichu_alola_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-big_malasada,female": "normal_sprite:regular/0026_raichu_female_alola.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-big_malasada,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_alola.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-big_malasada,female": "normal_sprite:shiny/0026_raichu_female_alola_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-big_malasada,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_alola_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-casteliacone": "normal_sprite:regular/0026_raichu_unova.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-casteliacone,alpha": "normal_sprite:alpha/regular/0026_raichu_unova.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-casteliacone": "normal_sprite:shiny/0026_raichu_unova_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-casteliacone,alpha": "normal_sprite:alpha/shiny/0026_raichu_unova_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-casteliacone,female": "normal_sprite:regular/0026_raichu_female_unova.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-casteliacone,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_unova.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-casteliacone,female": "normal_sprite:shiny/0026_raichu_female_unova_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-casteliacone,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_unova_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-cocoa_beans": "normal_sprite:regular/0026_raichu_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-cocoa_beans,alpha": "normal_sprite:alpha/regular/0026_raichu_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-cocoa_beans": "normal_sprite:shiny/0026_raichu_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-cocoa_beans,alpha": "normal_sprite:alpha/shiny/0026_raichu_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-cocoa_beans,female": "normal_sprite:regular/0026_raichu_female_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-cocoa_beans,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-cocoa_beans,female": "normal_sprite:shiny/0026_raichu_female_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-cocoa_beans,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-compass": "normal_sprite:regular/0026_raichu_cap.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-compass,alpha": "normal_sprite:alpha/regular/0026_raichu_cap.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-compass": "normal_sprite:shiny/0026_raichu_cap_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-compass,alpha": "normal_sprite:alpha/shiny/0026_raichu_cap_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-compass,female": "normal_sprite:regular/0026_raichu_female_cap.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-compass,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_cap.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-compass,female": "normal_sprite:shiny/0026_raichu_female_cap_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-compass,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_cap_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lava_cookie": "normal_sprite:regular/0026_raichu_hoenn.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lava_cookie,alpha": "normal_sprite:alpha/regular/0026_raichu_hoenn.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lava_cookie": "normal_sprite:shiny/0026_raichu_hoenn_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lava_cookie,alpha": "normal_sprite:alpha/shiny/0026_raichu_hoenn_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lava_cookie,female": "normal_sprite:regular/0026_raichu_female_hoenn.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lava_cookie,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_hoenn.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lava_cookie,female": "normal_sprite:shiny/0026_raichu_female_hoenn_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lava_cookie,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_hoenn_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-leather_helmet": "normal_sprite:regular/0026_raichu_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-leather_helmet,alpha": "normal_sprite:alpha/regular/0026_raichu_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-leather_helmet": "normal_sprite:shiny/0026_raichu_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-leather_helmet,alpha": "normal_sprite:alpha/shiny/0026_raichu_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-leather_helmet,female": "normal_sprite:regular/0026_raichu_female_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-leather_helmet,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-leather_helmet,female": "normal_sprite:shiny/0026_raichu_female_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-leather_helmet,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lumiose_galette": "normal_sprite:regular/0026_raichu_kalos.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lumiose_galette,alpha": "normal_sprite:alpha/regular/0026_raichu_kalos.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lumiose_galette": "normal_sprite:shiny/0026_raichu_kalos_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lumiose_galette,alpha": "normal_sprite:alpha/shiny/0026_raichu_kalos_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lumiose_galette,female": "normal_sprite:regular/0026_raichu_female_kalos.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-lumiose_galette,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_kalos.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lumiose_galette,female": "normal_sprite:shiny/0026_raichu_female_kalos_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-lumiose_galette,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_kalos_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-old_gateau": "normal_sprite:regular/0026_raichu_sinnoh.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-old_gateau,alpha": "normal_sprite:alpha/regular/0026_raichu_sinnoh.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-old_gateau": "normal_sprite:shiny/0026_raichu_sinnoh_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-old_gateau,alpha": "normal_sprite:alpha/shiny/0026_raichu_sinnoh_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-old_gateau,female": "normal_sprite:regular/0026_raichu_female_sinnoh.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-old_gateau,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_sinnoh.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-old_gateau,female": "normal_sprite:shiny/0026_raichu_female_sinnoh_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-old_gateau,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_sinnoh_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-pewter_crunchies": "normal_sprite:regular/0026_raichu_partner.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-pewter_crunchies,alpha": "normal_sprite:alpha/regular/0026_raichu_partner.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-pewter_crunchies": "normal_sprite:shiny/0026_raichu_partner_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-pewter_crunchies,alpha": "normal_sprite:alpha/shiny/0026_raichu_partner_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-pewter_crunchies,female": "normal_sprite:regular/0026_raichu_female_partner.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-pewter_crunchies,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_partner.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-pewter_crunchies,female": "normal_sprite:shiny/0026_raichu_female_partner_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-pewter_crunchies,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_partner_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-rage_candy_bar": "normal_sprite:regular/0026_raichu_original.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-rage_candy_bar,alpha": "normal_sprite:alpha/regular/0026_raichu_original.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-rage_candy_bar": "normal_sprite:shiny/0026_raichu_original_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-rage_candy_bar,alpha": "normal_sprite:alpha/shiny/0026_raichu_original_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-rage_candy_bar,female": "normal_sprite:regular/0026_raichu_female_original.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-rage_candy_bar,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_original.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-rage_candy_bar,female": "normal_sprite:shiny/0026_raichu_female_original_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-rage_candy_bar,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_original_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-shears": "normal_sprite:regular/0026_raichu_fluff.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-shears,alpha": "normal_sprite:alpha/regular/0026_raichu_fluff.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-shears": "normal_sprite:shiny/0026_raichu_fluff_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-shears,alpha": "normal_sprite:alpha/shiny/0026_raichu_fluff_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-shears,female": "normal_sprite:regular/0026_raichu_female_fluff.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-shears,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_fluff.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-shears,female": "normal_sprite:shiny/0026_raichu_female_fluff_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-shears,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_fluff_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-sinister_tea": "normal_sprite:regular/0026_raichu_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-sinister_tea,alpha": "normal_sprite:alpha/regular/0026_raichu_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-sinister_tea": "normal_sprite:shiny/0026_raichu_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-sinister_tea,alpha": "normal_sprite:alpha/shiny/0026_raichu_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-sinister_tea,female": "normal_sprite:regular/0026_raichu_female_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-sinister_tea,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-sinister_tea,female": "normal_sprite:shiny/0026_raichu_female_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-sinister_tea,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-smoked_tail_curry": "normal_sprite:regular/0026_raichu_world.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-smoked_tail_curry,alpha": "normal_sprite:alpha/regular/0026_raichu_world.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-smoked_tail_curry": "normal_sprite:shiny/0026_raichu_world_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-smoked_tail_curry,alpha": "normal_sprite:alpha/shiny/0026_raichu_world_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-smoked_tail_curry,female": "normal_sprite:regular/0026_raichu_female_world.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu.png#cosmetic_item-smoked_tail_curry,female,alpha": "normal_sprite:alpha/regular/0026_raichu_female_world.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-smoked_tail_curry,female": "normal_sprite:shiny/0026_raichu_female_world_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_shiny.png#cosmetic_item-smoked_tail_curry,female,alpha": "normal_sprite:alpha/shiny/0026_raichu_female_world_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png": "normal_sprite:regular/0026_raichu_alolan.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#alpha": "normal_sprite:alpha/regular/0026_raichu_alolan.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png": "normal_sprite:shiny/0026_raichu_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-big_malasada": "normal_sprite:regular/0026_raichu_alolan_alola.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-big_malasada,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_alola.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-big_malasada": "normal_sprite:shiny/0026_raichu_alolan_alola_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-big_malasada,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_alola_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-casteliacone": "normal_sprite:regular/0026_raichu_alolan_unova.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-casteliacone,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_unova.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-casteliacone": "normal_sprite:shiny/0026_raichu_alolan_unova_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-casteliacone,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_unova_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-cocoa_beans": "normal_sprite:regular/0026_raichu_alolan_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-cocoa_beans,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-cocoa_beans": "normal_sprite:shiny/0026_raichu_alolan_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-cocoa_beans,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-compass": "normal_sprite:regular/0026_raichu_alolan_cap.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-compass,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_cap.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-compass": "normal_sprite:shiny/0026_raichu_alolan_cap_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-compass,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_cap_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-lava_cookie": "normal_sprite:regular/0026_raichu_alolan_hoenn.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-lava_cookie,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_hoenn.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-lava_cookie": "normal_sprite:shiny/0026_raichu_alolan_hoenn_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-lava_cookie,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_hoenn_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-leather_helmet": "normal_sprite:regular/0026_raichu_alolan_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-leather_helmet,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-leather_helmet": "normal_sprite:shiny/0026_raichu_alolan_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-leather_helmet,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-lumiose_galette": "normal_sprite:regular/0026_raichu_alolan_kalos.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-lumiose_galette,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_kalos.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-lumiose_galette": "normal_sprite:shiny/0026_raichu_alolan_kalos_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-lumiose_galette,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_kalos_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-old_gateau": "normal_sprite:regular/0026_raichu_alolan_sinnoh.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-old_gateau,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_sinnoh.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-old_gateau": "normal_sprite:shiny/0026_raichu_alolan_sinnoh_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-old_gateau,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_sinnoh_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-pewter_crunchies": "normal_sprite:regular/0026_raichu_alolan_partner.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-pewter_crunchies,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_partner.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-pewter_crunchies": "normal_sprite:shiny/0026_raichu_alolan_partner_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-pewter_crunchies,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_partner_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-rage_candy_bar": "normal_sprite:regular/0026_raichu_alolan_original.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-rage_candy_bar,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_original.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-rage_candy_bar": "normal_sprite:shiny/0026_raichu_alolan_original_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-rage_candy_bar,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_original_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-shears": "normal_sprite:regular/0026_raichu_alolan_fluff.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-shears,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_fluff.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-shears": "normal_sprite:shiny/0026_raichu_alolan_fluff_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-shears,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_fluff_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-sinister_tea": "normal_sprite:regular/0026_raichu_alolan_harry.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-sinister_tea,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_harry.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-sinister_tea": "normal_sprite:shiny/0026_raichu_alolan_harry_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-sinister_tea,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_harry_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-smoked_tail_curry": "normal_sprite:regular/0026_raichu_alolan_world.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan.png#cosmetic_item-smoked_tail_curry,alpha": "normal_sprite:alpha/regular/0026_raichu_alolan_world.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-smoked_tail_curry": "normal_sprite:shiny/0026_raichu_alolan_world_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_shiny.png#cosmetic_item-smoked_tail_curry,alpha": "normal_sprite:alpha/shiny/0026_raichu_alolan_world_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megax.png": "normal_sprite:regular/0026_raichu_megax.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megax.png#alpha": "normal_sprite:alpha/regular/0026_raichu_megax.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megax_shiny.png": "normal_sprite:shiny/0026_raichu_megax_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megax_shiny.png#alpha": "normal_sprite:alpha/shiny/0026_raichu_megax_shiny.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megay.png": "normal_sprite:regular/0026_raichu_megay.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megay.png#alpha": "normal_sprite:alpha/regular/0026_raichu_megay.png",
+
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megay_shiny.png": "normal_sprite:shiny/0026_raichu_megay_shiny.png",
+    "cobblemon:textures/pokemon/0026_raichu/raichu_megay_shiny.png#alpha": "normal_sprite:alpha/shiny/0026_raichu_megay_shiny.png"
+  }
+}

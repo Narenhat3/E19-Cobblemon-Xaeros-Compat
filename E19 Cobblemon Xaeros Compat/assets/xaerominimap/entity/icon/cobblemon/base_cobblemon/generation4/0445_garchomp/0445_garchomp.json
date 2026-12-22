@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp.png": "normal_sprite:regular/0445_garchomp.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp.png#alpha": "normal_sprite:alpha/regular/0445_garchomp.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_shiny.png": "normal_sprite:shiny/0445_garchomp_shiny.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_shiny.png#alpha": "normal_sprite:alpha/shiny/0445_garchomp_shiny.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp.png#female": "normal_sprite:regular/0445_garchomp_female.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp.png#female,alpha": "normal_sprite:alpha/regular/0445_garchomp_female.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_shiny.png#female": "normal_sprite:shiny/0445_garchomp_female_shiny.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0445_garchomp_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_mega.png": "normal_sprite:regular/0445_garchomp_mega.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_mega.png#alpha": "normal_sprite:alpha/regular/0445_garchomp_mega.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_mega_shiny.png": "normal_sprite:shiny/0445_garchomp_mega_shiny.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0445_garchomp_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_megaz.png": "normal_sprite:regular/0445_garchomp_megaz.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_megaz.png#alpha": "normal_sprite:alpha/regular/0445_garchomp_megaz.png",
+
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_megaz_shiny.png": "normal_sprite:shiny/0445_garchomp_megaz_shiny.png",
+    "cobblemon:textures/pokemon/0445_garchomp/garchomp_megaz_shiny.png#alpha": "normal_sprite:alpha/shiny/0445_garchomp_megaz_shiny.png"
+  }
+}

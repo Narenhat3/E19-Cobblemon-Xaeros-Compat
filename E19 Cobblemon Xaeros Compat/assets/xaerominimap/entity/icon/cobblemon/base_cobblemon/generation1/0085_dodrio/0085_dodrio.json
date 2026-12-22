@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio.png": "normal_sprite:regular/0085_dodrio.png",
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio.png#alpha": "normal_sprite:alpha/regular/0085_dodrio.png",
+
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio_shiny.png": "normal_sprite:shiny/0085_dodrio_shiny.png",
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio_shiny.png#alpha": "normal_sprite:alpha/shiny/0085_dodrio_shiny.png",
+
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio.png#female": "normal_sprite:regular/0085_dodrio_female.png",
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio.png#female,alpha": "normal_sprite:alpha/regular/0085_dodrio_female.png",
+
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio_shiny.png#female": "normal_sprite:shiny/0085_dodrio_female_shiny.png",
+    "cobblemon:textures/pokemon/0085_dodrio/dodrio_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0085_dodrio_female_shiny.png"
+  }
+}

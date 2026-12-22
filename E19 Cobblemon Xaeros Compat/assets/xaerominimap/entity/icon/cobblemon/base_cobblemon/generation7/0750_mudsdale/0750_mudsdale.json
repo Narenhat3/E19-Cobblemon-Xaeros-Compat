@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0750_mudsdale/mudsdale.png": "normal_sprite:regular/0750_mudsdale.png",
+    "cobblemon:textures/pokemon/0750_mudsdale/mudsdale.png#alpha": "normal_sprite:alpha/regular/0750_mudsdale.png",
+
+    "cobblemon:textures/pokemon/0750_mudsdale/mudsdale_shiny.png": "normal_sprite:shiny/0750_mudsdale_shiny.png",
+    "cobblemon:textures/pokemon/0750_mudsdale/mudsdale_shiny.png#alpha": "normal_sprite:alpha/shiny/0750_mudsdale_shiny.png"
+  }
+}

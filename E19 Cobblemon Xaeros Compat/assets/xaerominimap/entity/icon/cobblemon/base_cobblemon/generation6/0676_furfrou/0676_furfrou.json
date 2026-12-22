@@ -1,0 +1,99 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0676_furfrou/furfrou.png": "normal_sprite:regular/0676_furfrou.png",
+    "cobblemon:textures/pokemon/0676_furfrou/furfrou.png#alpha": "normal_sprite:alpha/regular/0676_furfrou.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/furfrou_shiny.png": "normal_sprite:shiny/0676_furfrou_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/furfrou_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/cinnamon/furfrou_cinnamon.png": "normal_sprite:regular/0676_furfrou_cinnamon.png",
+    "cobblemon:textures/pokemon/0676_furfrou/cinnamon/furfrou_cinnamon.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_cinnamon.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/cinnamon/furfrou_cinnamon_shiny.png": "normal_sprite:shiny/0676_furfrou_cinnamon_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/cinnamon/furfrou_cinnamon_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_cinnamon_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/crusader/furfrou_crusader.png": "normal_sprite:regular/0676_furfrou_crusader.png",
+    "cobblemon:textures/pokemon/0676_furfrou/crusader/furfrou_crusader.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_crusader.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/crusader/furfrou_crusader_shiny.png": "normal_sprite:shiny/0676_furfrou_crusader_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/crusader/furfrou_crusader_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_crusader_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/dandy/furfrou_dandy.png": "normal_sprite:regular/0676_furfrou_dandy.png",
+    "cobblemon:textures/pokemon/0676_furfrou/dandy/furfrou_dandy.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_dandy.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/dandy/furfrou_dandy_shiny.png": "normal_sprite:shiny/0676_furfrou_dandy_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/dandy/furfrou_dandy_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_dandy_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/debutante/furfrou_debutante.png": "normal_sprite:regular/0676_furfrou_debutante.png",
+    "cobblemon:textures/pokemon/0676_furfrou/debutante/furfrou_debutante.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_debutante.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/debutante/furfrou_debutante_shiny.png": "normal_sprite:shiny/0676_furfrou_debutante_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/debutante/furfrou_debutante_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_debutante_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/diamond/furfrou_diamond.png": "normal_sprite:regular/0676_furfrou_diamond.png",
+    "cobblemon:textures/pokemon/0676_furfrou/diamond/furfrou_diamond.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_diamond.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/diamond/furfrou_diamond_shiny.png": "normal_sprite:shiny/0676_furfrou_diamond_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/diamond/furfrou_diamond_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_diamond_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/heart/furfrou_heart.png": "normal_sprite:regular/0676_furfrou_heart.png",
+    "cobblemon:textures/pokemon/0676_furfrou/heart/furfrou_heart.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_heart.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/heart/furfrou_heart_shiny.png": "normal_sprite:shiny/0676_furfrou_heart_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/heart/furfrou_heart_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_heart_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/kabuki/furfrou_kabuki.png": "normal_sprite:regular/0676_furfrou_kabuki.png",
+    "cobblemon:textures/pokemon/0676_furfrou/kabuki/furfrou_kabuki.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_kabuki.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/kabuki/furfrou_kabuki_shiny.png": "normal_sprite:shiny/0676_furfrou_kabuki_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/kabuki/furfrou_kabuki_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_kabuki_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/lareine/furfrou_lareine.png": "normal_sprite:regular/0676_furfrou_lareine.png",
+    "cobblemon:textures/pokemon/0676_furfrou/lareine/furfrou_lareine.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_lareine.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/lareine/furfrou_lareine_shiny.png": "normal_sprite:shiny/0676_furfrou_lareine_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/lareine/furfrou_lareine_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_lareine_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/lavender/furfrou_lavender.png": "normal_sprite:regular/0676_furfrou_lavender.png",
+    "cobblemon:textures/pokemon/0676_furfrou/lavender/furfrou_lavender.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_lavender.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/lavender/furfrou_lavender_shiny.png": "normal_sprite:shiny/0676_furfrou_lavender_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/lavender/furfrou_lavender_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_lavender_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/matcha/furfrou_matcha.png": "normal_sprite:regular/0676_furfrou_matcha.png",
+    "cobblemon:textures/pokemon/0676_furfrou/matcha/furfrou_matcha.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_matcha.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/matcha/furfrou_matcha_shiny.png": "normal_sprite:shiny/0676_furfrou_matcha_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/matcha/furfrou_matcha_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_matcha_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/matron/furfrou_matron.png": "normal_sprite:regular/0676_furfrou_matron.png",
+    "cobblemon:textures/pokemon/0676_furfrou/matron/furfrou_matron.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_matron.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/matron/furfrou_matron_shiny.png": "normal_sprite:shiny/0676_furfrou_matron_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/matron/furfrou_matron_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_matron_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/mourner/furfrou_mourner.png": "normal_sprite:regular/0676_furfrou_mourner.png",
+    "cobblemon:textures/pokemon/0676_furfrou/mourner/furfrou_mourner.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_mourner.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/mourner/furfrou_mourner_shiny.png": "normal_sprite:shiny/0676_furfrou_mourner_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/mourner/furfrou_mourner_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_mourner_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/pharaoh/furfrou_pharaoh.png": "normal_sprite:regular/0676_furfrou_pharaoh.png",
+    "cobblemon:textures/pokemon/0676_furfrou/pharaoh/furfrou_pharaoh.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_pharaoh.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/pharaoh/furfrou_pharaoh_shiny.png": "normal_sprite:shiny/0676_furfrou_pharaoh_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/pharaoh/furfrou_pharaoh_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_pharaoh_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/rocker/furfrou_rocker.png": "normal_sprite:regular/0676_furfrou_rocker.png",
+    "cobblemon:textures/pokemon/0676_furfrou/rocker/furfrou_rocker.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_rocker.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/rocker/furfrou_rocker_shiny.png": "normal_sprite:shiny/0676_furfrou_rocker_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/rocker/furfrou_rocker_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_rocker_shiny.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/star/furfrou_star.png": "normal_sprite:regular/0676_furfrou_star.png",
+    "cobblemon:textures/pokemon/0676_furfrou/star/furfrou_star.png#alpha": "normal_sprite:alpha/regular/0676_furfrou_star.png",
+
+    "cobblemon:textures/pokemon/0676_furfrou/star/furfrou_star_shiny.png": "normal_sprite:shiny/0676_furfrou_star_shiny.png",
+    "cobblemon:textures/pokemon/0676_furfrou/star/furfrou_star_shiny.png#alpha": "normal_sprite:alpha/shiny/0676_furfrou_star_shiny.png"
+  }
+}

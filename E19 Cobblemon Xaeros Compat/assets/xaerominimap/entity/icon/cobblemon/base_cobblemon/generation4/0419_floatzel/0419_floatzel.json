@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel.png": "normal_sprite:regular/0419_floatzel.png",
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel.png#alpha": "normal_sprite:alpha/regular/0419_floatzel.png",
+
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel_shiny.png": "normal_sprite:shiny/0419_floatzel_shiny.png",
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel_shiny.png#alpha": "normal_sprite:alpha/shiny/0419_floatzel_shiny.png",
+
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel.png#female": "normal_sprite:regular/0419_floatzel_female.png",
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel.png#female,alpha": "normal_sprite:alpha/regular/0419_floatzel_female.png",
+
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel_shiny.png#female": "normal_sprite:shiny/0419_floatzel_female_shiny.png",
+    "cobblemon:textures/pokemon/0419_floatzel/floatzel_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0419_floatzel_female_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0293_whismur/whismur.png": "normal_sprite:regular/0293_whismur.png",
+    "cobblemon:textures/pokemon/0293_whismur/whismur.png#alpha": "normal_sprite:alpha/regular/0293_whismur.png",
+
+    "cobblemon:textures/pokemon/0293_whismur/whismur_shiny.png": "normal_sprite:shiny/0293_whismur_shiny.png",
+    "cobblemon:textures/pokemon/0293_whismur/whismur_shiny.png#alpha": "normal_sprite:alpha/shiny/0293_whismur_shiny.png"
+  }
+}

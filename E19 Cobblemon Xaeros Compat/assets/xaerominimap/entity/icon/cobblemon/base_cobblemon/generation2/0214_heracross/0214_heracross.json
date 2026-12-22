@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0214_heracross/heracross.png": "normal_sprite:regular/0214_heracross.png",
+    "cobblemon:textures/pokemon/0214_heracross/heracross.png#alpha": "normal_sprite:alpha/regular/0214_heracross.png",
+
+    "cobblemon:textures/pokemon/0214_heracross/heracross_shiny.png": "normal_sprite:shiny/0214_heracross_shiny.png",
+    "cobblemon:textures/pokemon/0214_heracross/heracross_shiny.png#alpha": "normal_sprite:alpha/shiny/0214_heracross_shiny.png",
+
+    "cobblemon:textures/pokemon/0214_heracross/heracross.png#female": "normal_sprite:regular/0214_heracross_female.png",
+    "cobblemon:textures/pokemon/0214_heracross/heracross.png#female,alpha": "normal_sprite:alpha/regular/0214_heracross_female.png",
+
+    "cobblemon:textures/pokemon/0214_heracross/heracross_shiny.png#female": "normal_sprite:shiny/0214_heracross_female_shiny.png",
+    "cobblemon:textures/pokemon/0214_heracross/heracross_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0214_heracross_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0214_heracross/heracross_mega.png": "normal_sprite:regular/0214_heracross_mega.png",
+    "cobblemon:textures/pokemon/0214_heracross/heracross_mega.png#alpha": "normal_sprite:alpha/regular/0214_heracross_mega.png",
+
+    "cobblemon:textures/pokemon/0214_heracross/heracross_mega_shiny.png": "normal_sprite:shiny/0214_heracross_mega_shiny.png",
+    "cobblemon:textures/pokemon/0214_heracross/heracross_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0214_heracross_mega_shiny.png"
+  }
+}

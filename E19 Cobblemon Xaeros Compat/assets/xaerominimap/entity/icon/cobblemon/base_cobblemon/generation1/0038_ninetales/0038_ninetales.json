@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales.png": "normal_sprite:regular/0038_ninetales.png",
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales.png#alpha": "normal_sprite:alpha/regular/0038_ninetales.png",
+
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales_shiny.png": "normal_sprite:shiny/0038_ninetales_shiny.png",
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales_shiny.png#alpha": "normal_sprite:alpha/shiny/0038_ninetales_shiny.png",
+
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan.png": "normal_sprite:regular/0038_ninetales_alolan.png",
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan.png#alpha": "normal_sprite:alpha/regular/0038_ninetales_alolan.png",
+
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_shiny.png": "normal_sprite:shiny/0038_ninetales_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0038_ninetales_alolan_shiny.png"
+  }
+}

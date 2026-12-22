@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko.png": "normal_sprite:regular/0877_morpeko.png",
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko.png#alpha": "normal_sprite:alpha/regular/0877_morpeko.png",
+
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_shiny.png": "normal_sprite:shiny/0877_morpeko_shiny.png",
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_shiny.png#alpha": "normal_sprite:alpha/shiny/0877_morpeko_shiny.png",
+
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_full_belly.png": "normal_sprite:regular/0877_morpeko.png",
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_full_belly.png#alpha": "normal_sprite:alpha/regular/0877_morpeko.png",
+
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_full_belly_shiny.png": "normal_sprite:shiny/0877_morpeko_shiny.png",
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_full_belly_shiny.png#alpha": "normal_sprite:alpha/shiny/0877_morpeko_shiny.png",
+
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_hangry.png": "normal_sprite:regular/0877_morpeko_hangry.png",
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_hangry.png#alpha": "normal_sprite:alpha/regular/0877_morpeko_hangry.png",
+
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_hangry_shiny.png": "normal_sprite:shiny/0877_morpeko_hangry_shiny.png",
+    "cobblemon:textures/pokemon/0877_morpeko/morpeko_hangry_shiny.png#alpha": "normal_sprite:alpha/shiny/0877_morpeko_hangry_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0640_virizion/virizion.png": "normal_sprite:regular/0640_virizion.png",
+    "cobblemon:textures/pokemon/0640_virizion/virizion.png#alpha": "normal_sprite:alpha/regular/0640_virizion.png",
+
+    "cobblemon:textures/pokemon/0640_virizion/virizion_shiny.png": "normal_sprite:shiny/0640_virizion_shiny.png",
+    "cobblemon:textures/pokemon/0640_virizion/virizion_shiny.png#alpha": "normal_sprite:alpha/shiny/0640_virizion_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0633_deino/deino.png": "normal_sprite:regular/0633_deino.png",
+    "cobblemon:textures/pokemon/0633_deino/deino.png#alpha": "normal_sprite:alpha/regular/0633_deino.png",
+
+    "cobblemon:textures/pokemon/0633_deino/deino_shiny.png": "normal_sprite:shiny/0633_deino_shiny.png",
+    "cobblemon:textures/pokemon/0633_deino/deino_shiny.png#alpha": "normal_sprite:alpha/shiny/0633_deino_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0990_irontreads/irontreads.png": "normal_sprite:regular/0990_irontreads.png",
+    "cobblemon:textures/pokemon/0990_irontreads/irontreads.png#alpha": "normal_sprite:alpha/regular/0990_irontreads.png",
+
+    "cobblemon:textures/pokemon/0990_irontreads/irontreads_shiny.png": "normal_sprite:shiny/0990_irontreads_shiny.png",
+    "cobblemon:textures/pokemon/0990_irontreads/irontreads_shiny.png#alpha": "normal_sprite:alpha/shiny/0990_irontreads_shiny.png"
+  }
+}

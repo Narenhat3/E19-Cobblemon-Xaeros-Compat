@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0252_treecko/treecko.png": "normal_sprite:regular/0252_treecko.png",
+    "cobblemon:textures/pokemon/0252_treecko/treecko.png#alpha": "normal_sprite:alpha/regular/0252_treecko.png",
+
+    "cobblemon:textures/pokemon/0252_treecko/treecko_shiny.png": "normal_sprite:shiny/0252_treecko_shiny.png",
+    "cobblemon:textures/pokemon/0252_treecko/treecko_shiny.png#alpha": "normal_sprite:alpha/shiny/0252_treecko_shiny.png",
+
+    "cobblemon:textures/pokemon/0252_treecko/treecko.png#cosmetic_item-stick": "normal_sprite:regular/0252_treecko_twig.png",
+    "cobblemon:textures/pokemon/0252_treecko/treecko.png#cosmetic_item-stick,alpha": "normal_sprite:alpha/regular/0252_treecko_twig.png",
+
+    "cobblemon:textures/pokemon/0252_treecko/treecko_shiny.png#cosmetic_item-stick": "normal_sprite:shiny/0252_treecko_twig_shiny.png",
+    "cobblemon:textures/pokemon/0252_treecko/treecko_shiny.png#cosmetic_item-stick,alpha": "normal_sprite:alpha/shiny/0252_treecko_twig_shiny.png"
+  }
+}

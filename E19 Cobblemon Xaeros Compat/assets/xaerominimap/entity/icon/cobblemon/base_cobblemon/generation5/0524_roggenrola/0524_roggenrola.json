@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0524_roggenrola/roggenrola.png": "normal_sprite:regular/0524_roggenrola.png",
+    "cobblemon:textures/pokemon/0524_roggenrola/roggenrola.png#alpha": "normal_sprite:alpha/regular/0524_roggenrola.png",
+
+    "cobblemon:textures/pokemon/0524_roggenrola/roggenrola_shiny.png": "normal_sprite:shiny/0524_roggenrola_shiny.png",
+    "cobblemon:textures/pokemon/0524_roggenrola/roggenrola_shiny.png#alpha": "normal_sprite:alpha/shiny/0524_roggenrola_shiny.png"
+  }
+}

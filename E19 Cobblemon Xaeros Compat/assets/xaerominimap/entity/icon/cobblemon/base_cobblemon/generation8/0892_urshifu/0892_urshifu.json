@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid.png": "normal_sprite:regular/0892_urshifu_rapid.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid.png#alpha": "normal_sprite:alpha/regular/0892_urshifu_rapid.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid_shiny.png": "normal_sprite:shiny/0892_urshifu_rapid_shiny.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid_shiny.png#alpha": "normal_sprite:alpha/shiny/0892_urshifu_rapid_shiny.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid_gigantamax.png": "normal_sprite:regular/0892_urshifu_rapid_gigantamax.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid_gigantamax.png#alpha": "normal_sprite:alpha/regular/0892_urshifu_rapid_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid_gigantamax_shiny.png": "normal_sprite:shiny/0892_urshifu_rapid_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_rapid_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0892_urshifu_rapid_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single.png": "normal_sprite:regular/0892_urshifu_single.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single.png#alpha": "normal_sprite:alpha/regular/0892_urshifu_single.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single_shiny.png": "normal_sprite:shiny/0892_urshifu_single_shiny.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single_shiny.png#alpha": "normal_sprite:alpha/shiny/0892_urshifu_single_shiny.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single_gigantamax.png": "normal_sprite:regular/0892_urshifu_single_gigantamax.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single_gigantamax.png#alpha": "normal_sprite:alpha/regular/0892_urshifu_single_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single_gigantamax_shiny.png": "normal_sprite:shiny/0892_urshifu_single_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0892_urshifu/urshifu_single_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0892_urshifu_single_gigantamax_shiny.png"
+  }
+}

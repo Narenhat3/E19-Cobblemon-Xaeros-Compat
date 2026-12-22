@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0578_duosion/duosion.png": "normal_sprite:regular/0578_duosion.png",
+    "cobblemon:textures/pokemon/0578_duosion/duosion.png#alpha": "normal_sprite:alpha/regular/0578_duosion.png",
+
+    "cobblemon:textures/pokemon/0578_duosion/duosion_shiny.png": "normal_sprite:shiny/0578_duosion_shiny.png",
+    "cobblemon:textures/pokemon/0578_duosion/duosion_shiny.png#alpha": "normal_sprite:alpha/shiny/0578_duosion_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu.png": "normal_sprite:regular/0778_mimikyu.png",
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu.png#alpha": "normal_sprite:alpha/regular/0778_mimikyu.png",
+
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_shiny.png": "normal_sprite:shiny/0778_mimikyu_shiny.png",
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_shiny.png#alpha": "normal_sprite:alpha/shiny/0778_mimikyu_shiny.png",
+
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu.png#busted-form": "normal_sprite:regular/0778_mimikyu_busted.png",
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu.png#busted-form,alpha": "normal_sprite:alpha/regular/0778_mimikyu_busted.png",
+
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_shiny.png#busted-form": "normal_sprite:shiny/0778_mimikyu_busted_shiny.png",
+    "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_shiny.png#busted-form,alpha": "normal_sprite:alpha/shiny/0778_mimikyu_busted_shiny.png"
+  }
+}

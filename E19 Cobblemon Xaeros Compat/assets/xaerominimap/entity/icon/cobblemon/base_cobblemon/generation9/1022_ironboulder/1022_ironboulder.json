@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1022_ironboulder/ironboulder.png": "normal_sprite:regular/1022_ironboulder.png",
+    "cobblemon:textures/pokemon/1022_ironboulder/ironboulder.png#alpha": "normal_sprite:alpha/regular/1022_ironboulder.png",
+
+    "cobblemon:textures/pokemon/1022_ironboulder/ironboulder_shiny.png": "normal_sprite:shiny/1022_ironboulder_shiny.png",
+    "cobblemon:textures/pokemon/1022_ironboulder/ironboulder_shiny.png#alpha": "normal_sprite:alpha/shiny/1022_ironboulder_shiny.png"
+  }
+}

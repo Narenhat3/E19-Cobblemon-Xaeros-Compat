@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn.png": "normal_sprite:regular/0111_rhyhorn.png",
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn.png#alpha": "normal_sprite:alpha/regular/0111_rhyhorn.png",
+
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn_shiny.png": "normal_sprite:shiny/0111_rhyhorn_shiny.png",
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn_shiny.png#alpha": "normal_sprite:alpha/shiny/0111_rhyhorn_shiny.png",
+
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn.png#female": "normal_sprite:regular/0111_rhyhorn_female.png",
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn.png#female,alpha": "normal_sprite:alpha/regular/0111_rhyhorn_female.png",
+
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn_shiny.png#female": "normal_sprite:shiny/0111_rhyhorn_female_shiny.png",
+    "cobblemon:textures/pokemon/0111_rhyhorn/rhyhorn_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0111_rhyhorn_female_shiny.png"
+  }
+}

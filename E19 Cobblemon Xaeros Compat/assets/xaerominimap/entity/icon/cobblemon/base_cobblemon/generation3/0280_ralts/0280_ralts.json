@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0280_ralts/ralts.png#female": "normal_sprite:regular/0280_ralts_female.png",
+    "cobblemon:textures/pokemon/0280_ralts/ralts.png#female,alpha": "normal_sprite:alpha/regular/0280_ralts_female.png",
+
+    "cobblemon:textures/pokemon/0280_ralts/ralts_shiny.png#female": "normal_sprite:shiny/0280_ralts_female_shiny.png",
+    "cobblemon:textures/pokemon/0280_ralts/ralts_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0280_ralts_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0280_ralts/ralts.png#male": "normal_sprite:regular/0280_ralts_male.png",
+    "cobblemon:textures/pokemon/0280_ralts/ralts.png#male,alpha": "normal_sprite:alpha/regular/0280_ralts_male.png",
+
+    "cobblemon:textures/pokemon/0280_ralts/ralts_shiny.png#male": "normal_sprite:shiny/0280_ralts_male_shiny.png",
+    "cobblemon:textures/pokemon/0280_ralts/ralts_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0280_ralts_male_shiny.png"
+  }
+}

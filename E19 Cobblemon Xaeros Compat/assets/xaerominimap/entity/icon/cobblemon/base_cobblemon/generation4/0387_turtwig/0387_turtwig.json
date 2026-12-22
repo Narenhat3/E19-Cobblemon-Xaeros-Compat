@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0387_turtwig/turtwig.png": "normal_sprite:regular/0387_turtwig.png",
+    "cobblemon:textures/pokemon/0387_turtwig/turtwig.png#alpha": "normal_sprite:alpha/regular/0387_turtwig.png",
+
+    "cobblemon:textures/pokemon/0387_turtwig/turtwig_shiny.png": "normal_sprite:shiny/0387_turtwig_shiny.png",
+    "cobblemon:textures/pokemon/0387_turtwig/turtwig_shiny.png#alpha": "normal_sprite:alpha/shiny/0387_turtwig_shiny.png"
+  }
+}

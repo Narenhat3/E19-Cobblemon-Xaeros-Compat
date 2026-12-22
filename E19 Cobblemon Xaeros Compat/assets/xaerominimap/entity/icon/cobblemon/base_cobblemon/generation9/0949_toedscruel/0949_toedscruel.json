@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0949_toedscruel/toedscruel.png": "normal_sprite:regular/0949_toedscruel.png",
+    "cobblemon:textures/pokemon/0949_toedscruel/toedscruel.png#alpha": "normal_sprite:alpha/regular/0949_toedscruel.png",
+
+    "cobblemon:textures/pokemon/0949_toedscruel/toedscruel_shiny.png": "normal_sprite:shiny/0949_toedscruel_shiny.png",
+    "cobblemon:textures/pokemon/0949_toedscruel/toedscruel_shiny.png#alpha": "normal_sprite:alpha/shiny/0949_toedscruel_shiny.png"
+  }
+}

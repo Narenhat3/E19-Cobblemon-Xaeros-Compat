@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0199_slowking/slowking.png": "normal_sprite:regular/0199_slowking.png",
+    "cobblemon:textures/pokemon/0199_slowking/slowking.png#alpha": "normal_sprite:alpha/regular/0199_slowking.png",
+
+    "cobblemon:textures/pokemon/0199_slowking/slowking_shiny.png": "normal_sprite:shiny/0199_slowking_shiny.png",
+    "cobblemon:textures/pokemon/0199_slowking/slowking_shiny.png#alpha": "normal_sprite:alpha/shiny/0199_slowking_shiny.png",
+
+    "cobblemon:textures/pokemon/0199_slowking/slowking_galarian.png": "normal_sprite:regular/0199_slowking_galarian.png",
+    "cobblemon:textures/pokemon/0199_slowking/slowking_galarian.png#alpha": "normal_sprite:alpha/regular/0199_slowking_galarian.png",
+
+    "cobblemon:textures/pokemon/0199_slowking/slowking_galarian_shiny.png": "normal_sprite:shiny/0199_slowking_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0199_slowking/slowking_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0199_slowking_galarian_shiny.png"
+  }
+}

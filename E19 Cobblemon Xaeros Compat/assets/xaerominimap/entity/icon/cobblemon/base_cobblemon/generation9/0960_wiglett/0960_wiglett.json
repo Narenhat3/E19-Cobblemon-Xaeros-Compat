@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0960_wiglett/wiglett.png": "normal_sprite:regular/0960_wiglett.png",
+    "cobblemon:textures/pokemon/0960_wiglett/wiglett.png#alpha": "normal_sprite:alpha/regular/0960_wiglett.png",
+
+    "cobblemon:textures/pokemon/0960_wiglett/wiglett_shiny.png": "normal_sprite:shiny/0960_wiglett_shiny.png",
+    "cobblemon:textures/pokemon/0960_wiglett/wiglett_shiny.png#alpha": "normal_sprite:alpha/shiny/0960_wiglett_shiny.png"
+  }
+}

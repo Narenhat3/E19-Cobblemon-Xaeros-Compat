@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0352_kecleon/kecleon.png": "normal_sprite:regular/0352_kecleon.png",
+    "cobblemon:textures/pokemon/0352_kecleon/kecleon.png#alpha": "normal_sprite:alpha/regular/0352_kecleon.png",
+
+    "cobblemon:textures/pokemon/0352_kecleon/kecleon_shiny.png": "normal_sprite:shiny/0352_kecleon_shiny.png",
+    "cobblemon:textures/pokemon/0352_kecleon/kecleon_shiny.png#alpha": "normal_sprite:alpha/shiny/0352_kecleon_shiny.png"
+  }
+}

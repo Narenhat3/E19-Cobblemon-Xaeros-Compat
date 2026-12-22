@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0821_rookidee/rookidee.png": "normal_sprite:regular/0821_rookidee.png",
+    "cobblemon:textures/pokemon/0821_rookidee/rookidee.png#alpha": "normal_sprite:alpha/regular/0821_rookidee.png",
+
+    "cobblemon:textures/pokemon/0821_rookidee/rookidee_shiny.png": "normal_sprite:shiny/0821_rookidee_shiny.png",
+    "cobblemon:textures/pokemon/0821_rookidee/rookidee_shiny.png#alpha": "normal_sprite:alpha/shiny/0821_rookidee_shiny.png"
+  }
+}

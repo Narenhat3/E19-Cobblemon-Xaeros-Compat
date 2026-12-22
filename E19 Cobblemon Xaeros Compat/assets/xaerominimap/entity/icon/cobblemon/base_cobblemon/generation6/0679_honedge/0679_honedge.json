@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0679_honedge/honedge.png": "normal_sprite:regular/0679_honedge.png",
+    "cobblemon:textures/pokemon/0679_honedge/honedge.png#alpha": "normal_sprite:alpha/regular/0679_honedge.png",
+
+    "cobblemon:textures/pokemon/0679_honedge/honedge_shiny.png": "normal_sprite:shiny/0679_honedge_shiny.png",
+    "cobblemon:textures/pokemon/0679_honedge/honedge_shiny.png#alpha": "normal_sprite:alpha/shiny/0679_honedge_shiny.png",
+
+    "cobblemon:textures/pokemon/0679_honedge/honedge.png@in_battle": "normal_sprite:regular/0679_honedge_unsheathe.png",
+    "cobblemon:textures/pokemon/0679_honedge/honedge.png#alpha@in_battle": "normal_sprite:alpha/regular/0679_honedge_unsheathe.png",
+
+    "cobblemon:textures/pokemon/0679_honedge/honedge_shiny.png@in_battle": "normal_sprite:shiny/0679_honedge_unsheathe_shiny.png",
+    "cobblemon:textures/pokemon/0679_honedge/honedge_shiny.png#alpha@in_battle": "normal_sprite:alpha/shiny/0679_honedge_unsheathe_shiny.png"
+  }
+}

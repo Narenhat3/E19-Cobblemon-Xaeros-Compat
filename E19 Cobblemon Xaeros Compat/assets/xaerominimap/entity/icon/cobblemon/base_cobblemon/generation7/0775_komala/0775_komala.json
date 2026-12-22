@@ -1,0 +1,81 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0775_komala/komala.png": "normal_sprite:regular/0775_komala.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#alpha": "normal_sprite:alpha/regular/0775_komala.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png": "normal_sprite:shiny/0775_komala_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#alpha": "normal_sprite:alpha/shiny/0775_komala_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-acacia": "normal_sprite:regular/0775_komala_acacia.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-acacia,alpha": "normal_sprite:alpha/regular/0775_komala_acacia.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-acacia": "normal_sprite:shiny/0775_komala_acacia_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-acacia,alpha": "normal_sprite:alpha/shiny/0775_komala_acacia_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-apricorn": "normal_sprite:regular/0775_komala_apricorn.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-apricorn,alpha": "normal_sprite:alpha/regular/0775_komala_apricorn.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-apricorn": "normal_sprite:shiny/0775_komala_apricorn_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-apricorn,alpha": "normal_sprite:alpha/shiny/0775_komala_apricorn_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-birch": "normal_sprite:regular/0775_komala_birch.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-birch,alpha": "normal_sprite:alpha/regular/0775_komala_birch.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-birch": "normal_sprite:shiny/0775_komala_birch_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-birch,alpha": "normal_sprite:alpha/shiny/0775_komala_birch_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-cherry": "normal_sprite:regular/0775_komala_cherry.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-cherry,alpha": "normal_sprite:alpha/regular/0775_komala_cherry.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-cherry": "normal_sprite:shiny/0775_komala_cherry_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-cherry,alpha": "normal_sprite:alpha/shiny/0775_komala_cherry_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-crimson": "normal_sprite:regular/0775_komala_crimson.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-crimson,alpha": "normal_sprite:alpha/regular/0775_komala_crimson.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-crimson": "normal_sprite:shiny/0775_komala_crimson_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-crimson,alpha": "normal_sprite:alpha/shiny/0775_komala_crimson_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-darkoak": "normal_sprite:regular/0775_komala_dark_oak.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-darkoak,alpha": "normal_sprite:alpha/regular/0775_komala_dark_oak.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-darkoak": "normal_sprite:shiny/0775_komala_dark_oak_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-darkoak,alpha": "normal_sprite:alpha/shiny/0775_komala_dark_oak_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-jungle": "normal_sprite:regular/0775_komala_jungle.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-jungle,alpha": "normal_sprite:alpha/regular/0775_komala_jungle.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-jungle": "normal_sprite:shiny/0775_komala_jungle_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-jungle,alpha": "normal_sprite:alpha/shiny/0775_komala_jungle_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-mangrove": "normal_sprite:regular/0775_komala_mangrove.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-mangrove,alpha": "normal_sprite:alpha/regular/0775_komala_mangrove.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-mangrove": "normal_sprite:shiny/0775_komala_mangrove_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-mangrove,alpha": "normal_sprite:alpha/shiny/0775_komala_mangrove_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-oak": "normal_sprite:regular/0775_komala_oak.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-oak,alpha": "normal_sprite:alpha/regular/0775_komala_oak.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-oak": "normal_sprite:shiny/0775_komala_oak_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-oak,alpha": "normal_sprite:alpha/shiny/0775_komala_oak_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-saccharine": "normal_sprite:regular/0775_komala_saccharine.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-saccharine,alpha": "normal_sprite:alpha/regular/0775_komala_saccharine.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-saccharine": "normal_sprite:shiny/0775_komala_saccharine_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-saccharine,alpha": "normal_sprite:alpha/shiny/0775_komala_saccharine_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-spruce": "normal_sprite:regular/0775_komala_spruce.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-spruce,alpha": "normal_sprite:alpha/regular/0775_komala_spruce.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-spruce": "normal_sprite:shiny/0775_komala_spruce_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-spruce,alpha": "normal_sprite:alpha/shiny/0775_komala_spruce_shiny.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-warped": "normal_sprite:regular/0775_komala_warped.png",
+    "cobblemon:textures/pokemon/0775_komala/komala.png#tree-warped,alpha": "normal_sprite:alpha/regular/0775_komala_warped.png",
+
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-warped": "normal_sprite:shiny/0775_komala_warped_shiny.png",
+    "cobblemon:textures/pokemon/0775_komala/komala_shiny.png#tree-warped,alpha": "normal_sprite:alpha/shiny/0775_komala_warped_shiny.png"
+  }
+}

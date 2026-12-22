@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0435_skuntank/skuntank.png": "normal_sprite:regular/0435_skuntank.png",
+    "cobblemon:textures/pokemon/0435_skuntank/skuntank.png#alpha": "normal_sprite:alpha/regular/0435_skuntank.png",
+
+    "cobblemon:textures/pokemon/0435_skuntank/skuntank_shiny.png": "normal_sprite:shiny/0435_skuntank_shiny.png",
+    "cobblemon:textures/pokemon/0435_skuntank/skuntank_shiny.png#alpha": "normal_sprite:alpha/shiny/0435_skuntank_shiny.png"
+  }
+}

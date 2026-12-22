@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0363_spheal/spheal.png": "normal_sprite:regular/0363_spheal.png",
+    "cobblemon:textures/pokemon/0363_spheal/spheal.png#alpha": "normal_sprite:alpha/regular/0363_spheal.png",
+
+    "cobblemon:textures/pokemon/0363_spheal/spheal_shiny.png": "normal_sprite:shiny/0363_spheal_shiny.png",
+    "cobblemon:textures/pokemon/0363_spheal/spheal_shiny.png#alpha": "normal_sprite:alpha/shiny/0363_spheal_shiny.png"
+  }
+}

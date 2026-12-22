@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0649_genesect/genesect.png": "normal_sprite:regular/0649_genesect.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect.png#alpha": "normal_sprite:alpha/regular/0649_genesect.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_shiny.png": "normal_sprite:shiny/0649_genesect_shiny.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_shiny.png#alpha": "normal_sprite:alpha/shiny/0649_genesect_shiny.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_burn.png": "normal_sprite:regular/0649_genesect_burn.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_burn.png#alpha": "normal_sprite:alpha/regular/0649_genesect_burn.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_burn_shiny.png": "normal_sprite:shiny/0649_genesect_burn_shiny.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_burn_shiny.png#alpha": "normal_sprite:alpha/shiny/0649_genesect_burn_shiny.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_chill.png": "normal_sprite:regular/0649_genesect_chill.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_chill.png#alpha": "normal_sprite:alpha/regular/0649_genesect_chill.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_chill_shiny.png": "normal_sprite:shiny/0649_genesect_chill_shiny.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_chill_shiny.png#alpha": "normal_sprite:alpha/shiny/0649_genesect_chill_shiny.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_douse.png": "normal_sprite:regular/0649_genesect_douse.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_douse.png#alpha": "normal_sprite:alpha/regular/0649_genesect_douse.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_douse_shiny.png": "normal_sprite:shiny/0649_genesect_douse_shiny.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_douse_shiny.png#alpha": "normal_sprite:alpha/shiny/0649_genesect_douse_shiny.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_shock.png": "normal_sprite:regular/0649_genesect_shock.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_shock.png#alpha": "normal_sprite:alpha/regular/0649_genesect_shock.png",
+
+    "cobblemon:textures/pokemon/0649_genesect/genesect_shock_shiny.png": "normal_sprite:shiny/0649_genesect_shock_shiny.png",
+    "cobblemon:textures/pokemon/0649_genesect/genesect_shock_shiny.png#alpha": "normal_sprite:alpha/shiny/0649_genesect_shock_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk.png": "normal_sprite:regular/0915_lechonk.png",
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk.png#alpha": "normal_sprite:alpha/regular/0915_lechonk.png",
+
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk_shiny.png": "normal_sprite:shiny/0915_lechonk_shiny.png",
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk_shiny.png#alpha": "normal_sprite:alpha/shiny/0915_lechonk_shiny.png",
+
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk.png#female": "normal_sprite:regular/0915_lechonk_female.png",
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk.png#female,alpha": "normal_sprite:alpha/regular/0915_lechonk_female.png",
+
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk_shiny.png#female": "normal_sprite:shiny/0915_lechonk_female_shiny.png",
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0915_lechonk_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk.png#male": "normal_sprite:regular/0915_lechonk_male.png",
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk.png#male,alpha": "normal_sprite:alpha/regular/0915_lechonk_male.png",
+
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk_shiny.png#male": "normal_sprite:shiny/0915_lechonk_male_shiny.png",
+    "cobblemon:textures/pokemon/0915_lechonk/lechonk_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0915_lechonk_male_shiny.png"
+  }
+}

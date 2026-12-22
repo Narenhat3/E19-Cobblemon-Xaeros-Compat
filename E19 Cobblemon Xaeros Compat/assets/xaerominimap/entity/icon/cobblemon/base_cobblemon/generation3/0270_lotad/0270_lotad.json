@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0270_lotad/lotad.png": "normal_sprite:regular/0270_lotad.png",
+    "cobblemon:textures/pokemon/0270_lotad/lotad.png#alpha": "normal_sprite:alpha/regular/0270_lotad.png",
+
+    "cobblemon:textures/pokemon/0270_lotad/lotad_shiny.png": "normal_sprite:shiny/0270_lotad_shiny.png",
+    "cobblemon:textures/pokemon/0270_lotad/lotad_shiny.png#alpha": "normal_sprite:alpha/shiny/0270_lotad_shiny.png"
+  }
+}

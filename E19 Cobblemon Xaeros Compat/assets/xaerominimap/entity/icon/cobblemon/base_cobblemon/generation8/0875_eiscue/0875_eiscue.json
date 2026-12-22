@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue.png": "normal_sprite:regular/0875_eiscue.png",
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue.png#alpha": "normal_sprite:alpha/regular/0875_eiscue.png",
+
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue_shiny.png": "normal_sprite:shiny/0875_eiscue_shiny.png",
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue_shiny.png#alpha": "normal_sprite:alpha/shiny/0875_eiscue_shiny.png",
+
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue.png#noice_face": "normal_sprite:regular/0875_eiscue_no_ice.png",
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue.png#noice_face,alpha": "normal_sprite:alpha/regular/0875_eiscue_no_ice.png",
+
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue_no_ice.png": "normal_sprite:regular/0875_eiscue_no_ice.png",
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue_no_ice.png#alpha": "normal_sprite:alpha/regular/0875_eiscue_no_ice.png",
+
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue_no_ice_shiny.png": "normal_sprite:shiny/0875_eiscue_no_ice_shiny.png",
+    "cobblemon:textures/pokemon/0875_eiscue/eiscue_no_ice_shiny.png#alpha": "normal_sprite:alpha/shiny/0875_eiscue_no_ice_shiny.png"
+  }
+}

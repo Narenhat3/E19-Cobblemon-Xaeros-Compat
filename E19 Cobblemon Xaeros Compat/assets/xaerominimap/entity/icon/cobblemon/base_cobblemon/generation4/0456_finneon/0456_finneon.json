@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0456_finneon/finneon.png": "normal_sprite:regular/0456_finneon.png",
+    "cobblemon:textures/pokemon/0456_finneon/finneon.png#alpha": "normal_sprite:alpha/regular/0456_finneon.png",
+
+    "cobblemon:textures/pokemon/0456_finneon/finneon_shiny.png": "normal_sprite:shiny/0456_finneon_shiny.png",
+    "cobblemon:textures/pokemon/0456_finneon/finneon_shiny.png#alpha": "normal_sprite:alpha/shiny/0456_finneon_shiny.png",
+
+    "cobblemon:textures/pokemon/0456_finneon/finneon.png#female": "normal_sprite:regular/0456_finneon_female.png",
+    "cobblemon:textures/pokemon/0456_finneon/finneon.png#female,alpha": "normal_sprite:alpha/regular/0456_finneon_female.png",
+
+    "cobblemon:textures/pokemon/0456_finneon/finneon_shiny.png#female": "normal_sprite:shiny/0456_finneon_female_shiny.png",
+    "cobblemon:textures/pokemon/0456_finneon/finneon_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0456_finneon_female_shiny.png"
+  }
+}

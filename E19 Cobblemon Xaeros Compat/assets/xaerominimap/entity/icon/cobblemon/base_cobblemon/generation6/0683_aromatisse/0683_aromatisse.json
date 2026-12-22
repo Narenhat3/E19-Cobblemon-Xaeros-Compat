@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0683_aromatisse/aromatisse.png": "normal_sprite:regular/0683_aromatisse.png",
+    "cobblemon:textures/pokemon/0683_aromatisse/aromatisse.png#alpha": "normal_sprite:alpha/regular/0683_aromatisse.png",
+
+    "cobblemon:textures/pokemon/0683_aromatisse/aromatisse_shiny.png": "normal_sprite:shiny/0683_aromatisse_shiny.png",
+    "cobblemon:textures/pokemon/0683_aromatisse/aromatisse_shiny.png#alpha": "normal_sprite:alpha/shiny/0683_aromatisse_shiny.png"
+  }
+}

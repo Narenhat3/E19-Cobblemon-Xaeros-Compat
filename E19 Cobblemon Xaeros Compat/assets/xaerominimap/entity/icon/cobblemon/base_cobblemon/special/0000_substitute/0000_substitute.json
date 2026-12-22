@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/substitute.png": "normal_sprite:regular/0000_substitute.png",
+    "cobblemon:textures/pokemon/substitute.png#alpha": "normal_sprite:alpha/regular/0000_substitute.png",
+
+    "cobblemon:textures/pokemon/substitute_shiny.png": "normal_sprite:shiny/0000_substitute_shiny.png",
+    "cobblemon:textures/pokemon/substitute_shiny.png#alpha": "normal_sprite:alpha/shiny/0000_substitute_shiny.png"
+  }
+}

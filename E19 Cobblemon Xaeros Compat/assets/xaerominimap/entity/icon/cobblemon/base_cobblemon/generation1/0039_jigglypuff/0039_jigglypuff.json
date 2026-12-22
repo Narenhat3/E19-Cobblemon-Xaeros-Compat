@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff.png": "normal_sprite:regular/0039_jigglypuff.png",
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff.png#alpha": "normal_sprite:alpha/regular/0039_jigglypuff.png",
+
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_shiny.png": "normal_sprite:shiny/0039_jigglypuff_shiny.png",
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_shiny.png#alpha": "normal_sprite:alpha/shiny/0039_jigglypuff_shiny.png",
+
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff.png#color-black": "normal_sprite:regular/0039_jigglypuff_black.png",
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff.png#color-black,alpha": "normal_sprite:alpha/regular/0039_jigglypuff_black.png",
+
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_shiny.png#color-black": "normal_sprite:shiny/0039_jigglypuff_black_shiny.png",
+    "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_shiny.png#color-black,alpha": "normal_sprite:alpha/shiny/0039_jigglypuff_black_shiny.png"
+  }
+}

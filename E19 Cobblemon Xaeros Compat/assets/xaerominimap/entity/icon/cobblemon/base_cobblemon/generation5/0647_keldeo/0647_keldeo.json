@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo.png": "normal_sprite:regular/0647_keldeo.png",
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo.png#alpha": "normal_sprite:alpha/regular/0647_keldeo.png",
+
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_shiny.png": "normal_sprite:shiny/0647_keldeo_shiny.png",
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_shiny.png#alpha": "normal_sprite:alpha/shiny/0647_keldeo_shiny.png",
+
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_ordinary.png": "normal_sprite:regular/0647_keldeo.png",
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_ordinary.png#alpha": "normal_sprite:alpha/regular/0647_keldeo.png",
+
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_ordinary_shiny.png": "normal_sprite:shiny/0647_keldeo_shiny.png",
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_ordinary_shiny.png#alpha": "normal_sprite:alpha/shiny/0647_keldeo_shiny.png",
+
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_resolute.png": "normal_sprite:regular/0647_keldeo_resolute.png",
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_resolute.png#alpha": "normal_sprite:alpha/regular/0647_keldeo_resolute.png",
+
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_resolute_shiny.png": "normal_sprite:shiny/0647_keldeo_resolute_shiny.png",
+    "cobblemon:textures/pokemon/0647_keldeo/keldeo_resolute_shiny.png#alpha": "normal_sprite:alpha/shiny/0647_keldeo_resolute_shiny.png"
+  }
+}

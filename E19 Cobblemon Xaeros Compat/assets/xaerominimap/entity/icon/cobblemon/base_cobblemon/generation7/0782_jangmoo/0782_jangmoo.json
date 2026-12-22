@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0782_jangmoo/jangmo-o.png": "normal_sprite:regular/0782_jangmo-o.png",
+    "cobblemon:textures/pokemon/0782_jangmoo/jangmo-o.png#alpha": "normal_sprite:alpha/regular/0782_jangmo-o.png",
+
+    "cobblemon:textures/pokemon/0782_jangmoo/jangmo-o_shiny.png": "normal_sprite:shiny/0782_jangmo-o_shiny.png",
+    "cobblemon:textures/pokemon/0782_jangmoo/jangmo-o_shiny.png#alpha": "normal_sprite:alpha/shiny/0782_jangmo-o_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0286_breloom/breloom.png": "normal_sprite:regular/0286_breloom.png",
+    "cobblemon:textures/pokemon/0286_breloom/breloom.png#alpha": "normal_sprite:alpha/regular/0286_breloom.png",
+
+    "cobblemon:textures/pokemon/0286_breloom/breloom_shiny.png": "normal_sprite:shiny/0286_breloom_shiny.png",
+    "cobblemon:textures/pokemon/0286_breloom/breloom_shiny.png#alpha": "normal_sprite:alpha/shiny/0286_breloom_shiny.png"
+  }
+}

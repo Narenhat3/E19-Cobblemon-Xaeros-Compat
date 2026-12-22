@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0033_nidorino/nidorino.png": "normal_sprite:regular/0033_nidorino.png",
+    "cobblemon:textures/pokemon/0033_nidorino/nidorino.png#alpha": "normal_sprite:alpha/regular/0033_nidorino.png",
+
+    "cobblemon:textures/pokemon/0033_nidorino/nidorino_shiny.png": "normal_sprite:shiny/0033_nidorino_shiny.png",
+    "cobblemon:textures/pokemon/0033_nidorino/nidorino_shiny.png#alpha": "normal_sprite:alpha/shiny/0033_nidorino_shiny.png"
+  }
+}

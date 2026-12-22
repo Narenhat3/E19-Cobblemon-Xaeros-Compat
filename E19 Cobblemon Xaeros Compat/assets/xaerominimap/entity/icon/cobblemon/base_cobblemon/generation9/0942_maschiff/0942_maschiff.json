@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0942_maschiff/maschiff.png": "normal_sprite:regular/0942_maschiff.png",
+    "cobblemon:textures/pokemon/0942_maschiff/maschiff.png#alpha": "normal_sprite:alpha/regular/0942_maschiff.png",
+
+    "cobblemon:textures/pokemon/0942_maschiff/maschiff_shiny.png": "normal_sprite:shiny/0942_maschiff_shiny.png",
+    "cobblemon:textures/pokemon/0942_maschiff/maschiff_shiny.png#alpha": "normal_sprite:alpha/shiny/0942_maschiff_shiny.png"
+  }
+}

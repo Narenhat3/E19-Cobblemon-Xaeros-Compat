@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1006_ironvaliant/ironvaliant.png": "normal_sprite:regular/1006_ironvaliant.png",
+    "cobblemon:textures/pokemon/1006_ironvaliant/ironvaliant.png#alpha": "normal_sprite:alpha/regular/1006_ironvaliant.png",
+
+    "cobblemon:textures/pokemon/1006_ironvaliant/ironvaliant_shiny.png": "normal_sprite:shiny/1006_ironvaliant_shiny.png",
+    "cobblemon:textures/pokemon/1006_ironvaliant/ironvaliant_shiny.png#alpha": "normal_sprite:alpha/shiny/1006_ironvaliant_shiny.png"
+  }
+}

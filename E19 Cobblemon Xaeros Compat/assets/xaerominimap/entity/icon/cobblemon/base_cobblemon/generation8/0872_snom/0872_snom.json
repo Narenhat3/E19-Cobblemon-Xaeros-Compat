@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0872_snom/snom.png": "normal_sprite:regular/0872_snom.png",
+    "cobblemon:textures/pokemon/0872_snom/snom.png#alpha": "normal_sprite:alpha/regular/0872_snom.png",
+
+    "cobblemon:textures/pokemon/0872_snom/snom_shiny.png": "normal_sprite:shiny/0872_snom_shiny.png",
+    "cobblemon:textures/pokemon/0872_snom/snom_shiny.png#alpha": "normal_sprite:alpha/shiny/0872_snom_shiny.png"
+  }
+}

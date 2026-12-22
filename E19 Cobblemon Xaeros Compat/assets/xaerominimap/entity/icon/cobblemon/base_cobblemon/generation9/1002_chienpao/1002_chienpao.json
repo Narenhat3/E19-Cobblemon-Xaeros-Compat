@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1002_chienpao/chienpao.png": "normal_sprite:regular/1002_chienpao.png",
+    "cobblemon:textures/pokemon/1002_chienpao/chienpao.png#alpha": "normal_sprite:alpha/regular/1002_chienpao.png",
+
+    "cobblemon:textures/pokemon/1002_chienpao/chienpao_shiny.png": "normal_sprite:shiny/1002_chienpao_shiny.png",
+    "cobblemon:textures/pokemon/1002_chienpao/chienpao_shiny.png#alpha": "normal_sprite:alpha/shiny/1002_chienpao_shiny.png"
+  }
+}

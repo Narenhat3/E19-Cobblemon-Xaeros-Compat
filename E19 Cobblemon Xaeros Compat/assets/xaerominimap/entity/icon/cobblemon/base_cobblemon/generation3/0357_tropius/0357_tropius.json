@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0357_tropius/tropius.png": "normal_sprite:regular/0357_tropius.png",
+    "cobblemon:textures/pokemon/0357_tropius/tropius.png#alpha": "normal_sprite:alpha/regular/0357_tropius.png",
+
+    "cobblemon:textures/pokemon/0357_tropius/tropius_shiny.png": "normal_sprite:shiny/0357_tropius_shiny.png",
+    "cobblemon:textures/pokemon/0357_tropius/tropius_shiny.png#alpha": "normal_sprite:alpha/shiny/0357_tropius_shiny.png"
+  }
+}

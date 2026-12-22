@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0592_frillish/frillish_female.png": "normal_sprite:regular/0592_frillish_female.png",
+    "cobblemon:textures/pokemon/0592_frillish/frillish_female.png#alpha": "normal_sprite:alpha/regular/0592_frillish_female.png",
+
+    "cobblemon:textures/pokemon/0592_frillish/frillish_female_shiny.png": "normal_sprite:shiny/0592_frillish_female_shiny.png",
+    "cobblemon:textures/pokemon/0592_frillish/frillish_female_shiny.png#alpha": "normal_sprite:alpha/shiny/0592_frillish_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0592_frillish/frillish_male.png": "normal_sprite:regular/0592_frillish_male.png",
+    "cobblemon:textures/pokemon/0592_frillish/frillish_male.png#alpha": "normal_sprite:alpha/regular/0592_frillish_male.png",
+
+    "cobblemon:textures/pokemon/0592_frillish/frillish_male_shiny.png": "normal_sprite:shiny/0592_frillish_male_shiny.png",
+    "cobblemon:textures/pokemon/0592_frillish/frillish_male_shiny.png#alpha": "normal_sprite:alpha/shiny/0592_frillish_male_shiny.png"
+  }
+}

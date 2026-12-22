@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0708_phantump/phantump.png": "normal_sprite:regular/0708_phantump.png",
+    "cobblemon:textures/pokemon/0708_phantump/phantump.png#alpha": "normal_sprite:alpha/regular/0708_phantump.png",
+
+    "cobblemon:textures/pokemon/0708_phantump/phantump_shiny.png": "normal_sprite:shiny/0708_phantump_shiny.png",
+    "cobblemon:textures/pokemon/0708_phantump/phantump_shiny.png#alpha": "normal_sprite:alpha/shiny/0708_phantump_shiny.png"
+  }
+}

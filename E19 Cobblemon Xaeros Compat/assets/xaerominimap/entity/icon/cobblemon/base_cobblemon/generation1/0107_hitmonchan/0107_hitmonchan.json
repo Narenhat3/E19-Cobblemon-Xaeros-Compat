@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0107_hitmonchan/hitmonchan.png": "normal_sprite:regular/0107_hitmonchan.png",
+    "cobblemon:textures/pokemon/0107_hitmonchan/hitmonchan.png#alpha": "normal_sprite:alpha/regular/0107_hitmonchan.png",
+
+    "cobblemon:textures/pokemon/0107_hitmonchan/hitmonchan_shiny.png": "normal_sprite:shiny/0107_hitmonchan_shiny.png",
+    "cobblemon:textures/pokemon/0107_hitmonchan/hitmonchan_shiny.png#alpha": "normal_sprite:alpha/shiny/0107_hitmonchan_shiny.png"
+  }
+}

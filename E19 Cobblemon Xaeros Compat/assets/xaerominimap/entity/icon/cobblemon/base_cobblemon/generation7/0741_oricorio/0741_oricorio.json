@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_baile.png": "normal_sprite:regular/0741_oricorio_baile.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_baile.png#alpha": "normal_sprite:alpha/regular/0741_oricorio_baile.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_baile_shiny.png": "normal_sprite:shiny/0741_oricorio_baile_shiny.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_baile_shiny.png#alpha": "normal_sprite:alpha/shiny/0741_oricorio_baile_shiny.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pau.png": "normal_sprite:regular/0741_oricorio_pau.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pau.png#alpha": "normal_sprite:alpha/regular/0741_oricorio_pau.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pau_shiny.png": "normal_sprite:shiny/0741_oricorio_pau_shiny.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pau_shiny.png#alpha": "normal_sprite:alpha/shiny/0741_oricorio_pau_shiny.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pom_pom.png": "normal_sprite:regular/0741_oricorio_pom_pom.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pom_pom.png#alpha": "normal_sprite:alpha/regular/0741_oricorio_pom_pom.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pom_pom_shiny.png": "normal_sprite:shiny/0741_oricorio_pom_pom_shiny.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_pom_pom_shiny.png#alpha": "normal_sprite:alpha/shiny/0741_oricorio_pom_pom_shiny.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_sensu.png": "normal_sprite:regular/0741_oricorio_sensu.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_sensu.png#alpha": "normal_sprite:alpha/regular/0741_oricorio_sensu.png",
+
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_sensu_shiny.png": "normal_sprite:shiny/0741_oricorio_sensu_shiny.png",
+    "cobblemon:textures/pokemon/0741_oricorio/oricorio_sensu_shiny.png#alpha": "normal_sprite:alpha/shiny/0741_oricorio_sensu_shiny.png"
+  }
+}

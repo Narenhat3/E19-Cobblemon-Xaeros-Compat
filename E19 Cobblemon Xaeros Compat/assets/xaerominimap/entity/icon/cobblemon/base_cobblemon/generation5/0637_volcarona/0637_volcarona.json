@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0637_volcarona/volcarona.png": "normal_sprite:regular/0637_volcarona.png",
+    "cobblemon:textures/pokemon/0637_volcarona/volcarona.png#alpha": "normal_sprite:alpha/regular/0637_volcarona.png",
+
+    "cobblemon:textures/pokemon/0637_volcarona/volcarona_shiny.png": "normal_sprite:shiny/0637_volcarona_shiny.png",
+    "cobblemon:textures/pokemon/0637_volcarona/volcarona_shiny.png#alpha": "normal_sprite:alpha/shiny/0637_volcarona_shiny.png"
+  }
+}

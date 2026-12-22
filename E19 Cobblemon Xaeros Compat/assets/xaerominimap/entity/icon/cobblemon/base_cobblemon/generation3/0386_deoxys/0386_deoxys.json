@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys.png": "normal_sprite:regular/0386_deoxys.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys.png#alpha": "normal_sprite:alpha/regular/0386_deoxys.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_shiny.png": "normal_sprite:shiny/0386_deoxys_shiny.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_shiny.png#alpha": "normal_sprite:alpha/shiny/0386_deoxys_shiny.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_attack.png": "normal_sprite:regular/0386_deoxys_attack.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_attack.png#alpha": "normal_sprite:alpha/regular/0386_deoxys_attack.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_attack_shiny.png": "normal_sprite:shiny/0386_deoxys_attack_shiny.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_attack_shiny.png#alpha": "normal_sprite:alpha/shiny/0386_deoxys_attack_shiny.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_defense.png": "normal_sprite:regular/0386_deoxys_defense.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_defense.png#alpha": "normal_sprite:alpha/regular/0386_deoxys_defense.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_defense_shiny.png": "normal_sprite:shiny/0386_deoxys_defense_shiny.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_defense_shiny.png#alpha": "normal_sprite:alpha/shiny/0386_deoxys_defense_shiny.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_speed.png": "normal_sprite:regular/0386_deoxys_speed.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_speed.png#alpha": "normal_sprite:alpha/regular/0386_deoxys_speed.png",
+
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_speed_shiny.png": "normal_sprite:shiny/0386_deoxys_speed_shiny.png",
+    "cobblemon:textures/pokemon/0386_deoxys/deoxys_speed_shiny.png#alpha": "normal_sprite:alpha/shiny/0386_deoxys_speed_shiny.png"
+  }
+}

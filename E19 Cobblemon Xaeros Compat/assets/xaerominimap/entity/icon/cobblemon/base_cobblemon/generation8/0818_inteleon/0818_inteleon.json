@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon.png": "normal_sprite:regular/0818_inteleon.png",
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon.png#alpha": "normal_sprite:alpha/regular/0818_inteleon.png",
+
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon_shiny.png": "normal_sprite:shiny/0818_inteleon_shiny.png",
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon_shiny.png#alpha": "normal_sprite:alpha/shiny/0818_inteleon_shiny.png",
+
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon_gigantamax.png": "normal_sprite:regular/0818_inteleon_gigantamax.png",
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon_gigantamax.png#alpha": "normal_sprite:alpha/regular/0818_inteleon_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon_gigantamax_shiny.png": "normal_sprite:shiny/0818_inteleon_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0818_inteleon/inteleon_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0818_inteleon_gigantamax_shiny.png"
+  }
+}

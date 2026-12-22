@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0020_raticate/raticate.png": "normal_sprite:regular/0020_raticate.png",
+    "cobblemon:textures/pokemon/0020_raticate/raticate.png#alpha": "normal_sprite:alpha/regular/0020_raticate.png",
+
+    "cobblemon:textures/pokemon/0020_raticate/raticate_shiny.png": "normal_sprite:shiny/0020_raticate_shiny.png",
+    "cobblemon:textures/pokemon/0020_raticate/raticate_shiny.png#alpha": "normal_sprite:alpha/shiny/0020_raticate_shiny.png",
+
+    "cobblemon:textures/pokemon/0020_raticate/raticate.png#female": "normal_sprite:regular/0020_raticate_female.png",
+    "cobblemon:textures/pokemon/0020_raticate/raticate.png#female,alpha": "normal_sprite:alpha/regular/0020_raticate_female.png",
+
+    "cobblemon:textures/pokemon/0020_raticate/raticate_shiny.png#female": "normal_sprite:shiny/0020_raticate_female_shiny.png",
+    "cobblemon:textures/pokemon/0020_raticate/raticate_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0020_raticate_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0020_raticate/raticate_alolan.png": "normal_sprite:regular/0020_raticate_alolan.png",
+    "cobblemon:textures/pokemon/0020_raticate/raticate_alolan.png#alpha": "normal_sprite:alpha/regular/0020_raticate_alolan.png",
+
+    "cobblemon:textures/pokemon/0020_raticate/raticate_alolan_shiny.png": "normal_sprite:shiny/0020_raticate_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0020_raticate/raticate_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0020_raticate_alolan_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0442_spiritomb/spiritomb.png": "normal_sprite:regular/0442_spiritomb.png",
+    "cobblemon:textures/pokemon/0442_spiritomb/spiritomb.png#alpha": "normal_sprite:alpha/regular/0442_spiritomb.png",
+
+    "cobblemon:textures/pokemon/0442_spiritomb/spiritomb_shiny.png": "normal_sprite:shiny/0442_spiritomb_shiny.png",
+    "cobblemon:textures/pokemon/0442_spiritomb/spiritomb_shiny.png#alpha": "normal_sprite:alpha/shiny/0442_spiritomb_shiny.png"
+  }
+}

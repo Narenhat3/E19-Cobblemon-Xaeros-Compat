@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0040_wigglytuff/wigglytuff.png": "normal_sprite:regular/0040_wigglytuff.png",
+    "cobblemon:textures/pokemon/0040_wigglytuff/wigglytuff.png#alpha": "normal_sprite:alpha/regular/0040_wigglytuff.png",
+
+    "cobblemon:textures/pokemon/0040_wigglytuff/wigglytuff_shiny.png": "normal_sprite:shiny/0040_wigglytuff_shiny.png",
+    "cobblemon:textures/pokemon/0040_wigglytuff/wigglytuff_shiny.png#alpha": "normal_sprite:alpha/shiny/0040_wigglytuff_shiny.png"
+  }
+}

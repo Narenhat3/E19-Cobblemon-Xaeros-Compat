@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0813_scorbunny/scorbunny.png": "normal_sprite:regular/0813_scorbunny.png",
+    "cobblemon:textures/pokemon/0813_scorbunny/scorbunny.png#alpha": "normal_sprite:alpha/regular/0813_scorbunny.png",
+
+    "cobblemon:textures/pokemon/0813_scorbunny/scorbunny_shiny.png": "normal_sprite:shiny/0813_scorbunny_shiny.png",
+    "cobblemon:textures/pokemon/0813_scorbunny/scorbunny_shiny.png#alpha": "normal_sprite:alpha/shiny/0813_scorbunny_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0288_vigoroth/vigoroth.png": "normal_sprite:regular/0288_vigoroth.png",
+    "cobblemon:textures/pokemon/0288_vigoroth/vigoroth.png#alpha": "normal_sprite:alpha/regular/0288_vigoroth.png",
+
+    "cobblemon:textures/pokemon/0288_vigoroth/vigoroth_shiny.png": "normal_sprite:shiny/0288_vigoroth_shiny.png",
+    "cobblemon:textures/pokemon/0288_vigoroth/vigoroth_shiny.png#alpha": "normal_sprite:alpha/shiny/0288_vigoroth_shiny.png"
+  }
+}

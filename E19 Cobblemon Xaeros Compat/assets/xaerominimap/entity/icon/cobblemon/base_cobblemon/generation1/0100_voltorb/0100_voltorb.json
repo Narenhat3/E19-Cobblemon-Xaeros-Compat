@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb.png": "normal_sprite:regular/0100_voltorb.png",
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb.png#alpha": "normal_sprite:alpha/regular/0100_voltorb.png",
+
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb_shiny.png": "normal_sprite:shiny/0100_voltorb_shiny.png",
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb_shiny.png#alpha": "normal_sprite:alpha/shiny/0100_voltorb_shiny.png",
+
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb_hisuian.png": "normal_sprite:regular/0100_voltorb_hisuian.png",
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb_hisuian.png#alpha": "normal_sprite:alpha/regular/0100_voltorb_hisuian.png",
+
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb_hisuian_shiny.png": "normal_sprite:shiny/0100_voltorb_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0100_voltorb/voltorb_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0100_voltorb_hisuian_shiny.png"
+  }
+}

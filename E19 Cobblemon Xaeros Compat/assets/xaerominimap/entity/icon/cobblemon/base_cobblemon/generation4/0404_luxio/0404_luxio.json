@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0404_luxio/luxio.png": "normal_sprite:regular/0404_luxio.png",
+    "cobblemon:textures/pokemon/0404_luxio/luxio.png#alpha": "normal_sprite:alpha/regular/0404_luxio.png",
+
+    "cobblemon:textures/pokemon/0404_luxio/luxio_shiny.png": "normal_sprite:shiny/0404_luxio_shiny.png",
+    "cobblemon:textures/pokemon/0404_luxio/luxio_shiny.png#alpha": "normal_sprite:alpha/shiny/0404_luxio_shiny.png",
+
+    "cobblemon:textures/pokemon/0404_luxio/luxio.png#female": "normal_sprite:regular/0404_luxio_female.png",
+    "cobblemon:textures/pokemon/0404_luxio/luxio.png#female,alpha": "normal_sprite:alpha/regular/0404_luxio_female.png",
+
+    "cobblemon:textures/pokemon/0404_luxio/luxio_shiny.png#female": "normal_sprite:shiny/0404_luxio_female_shiny.png",
+    "cobblemon:textures/pokemon/0404_luxio/luxio_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0404_luxio_female_shiny.png"
+  }
+}

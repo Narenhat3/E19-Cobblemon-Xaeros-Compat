@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0544_whirlipede/whirlipede.png": "normal_sprite:regular/0544_whirlipede.png",
+    "cobblemon:textures/pokemon/0544_whirlipede/whirlipede.png#alpha": "normal_sprite:alpha/regular/0544_whirlipede.png",
+
+    "cobblemon:textures/pokemon/0544_whirlipede/whirlipede_shiny.png": "normal_sprite:shiny/0544_whirlipede_shiny.png",
+    "cobblemon:textures/pokemon/0544_whirlipede/whirlipede_shiny.png#alpha": "normal_sprite:alpha/shiny/0544_whirlipede_shiny.png"
+  }
+}

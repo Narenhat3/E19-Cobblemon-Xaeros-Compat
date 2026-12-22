@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0349_feebas/feebas.png": "normal_sprite:regular/0349_feebas.png",
+    "cobblemon:textures/pokemon/0349_feebas/feebas.png#alpha": "normal_sprite:alpha/regular/0349_feebas.png",
+
+    "cobblemon:textures/pokemon/0349_feebas/feebas_shiny.png": "normal_sprite:shiny/0349_feebas_shiny.png",
+    "cobblemon:textures/pokemon/0349_feebas/feebas_shiny.png#alpha": "normal_sprite:alpha/shiny/0349_feebas_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt.png": "normal_sprite:regular/0323_camerupt.png",
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt.png#alpha": "normal_sprite:alpha/regular/0323_camerupt.png",
+
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_shiny.png": "normal_sprite:shiny/0323_camerupt_shiny.png",
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_shiny.png#alpha": "normal_sprite:alpha/shiny/0323_camerupt_shiny.png",
+
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt.png#female": "normal_sprite:regular/0323_camerupt_female.png",
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt.png#female,alpha": "normal_sprite:alpha/regular/0323_camerupt_female.png",
+
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_shiny.png#female": "normal_sprite:shiny/0323_camerupt_female_shiny.png",
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0323_camerupt_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_mega.png": "normal_sprite:regular/0323_camerupt_mega.png",
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_mega.png#alpha": "normal_sprite:alpha/regular/0323_camerupt_mega.png",
+
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_mega_shiny.png": "normal_sprite:shiny/0323_camerupt_mega_shiny.png",
+    "cobblemon:textures/pokemon/0323_camerupt/camerupt_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0323_camerupt_mega_shiny.png"
+  }
+}

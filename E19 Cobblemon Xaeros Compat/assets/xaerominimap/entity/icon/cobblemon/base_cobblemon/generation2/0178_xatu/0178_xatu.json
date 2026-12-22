@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0178_xatu/xatu.png": "normal_sprite:regular/0178_xatu.png",
+    "cobblemon:textures/pokemon/0178_xatu/xatu.png#alpha": "normal_sprite:alpha/regular/0178_xatu.png",
+
+    "cobblemon:textures/pokemon/0178_xatu/xatu_shiny.png": "normal_sprite:shiny/0178_xatu_shiny.png",
+    "cobblemon:textures/pokemon/0178_xatu/xatu_shiny.png#alpha": "normal_sprite:alpha/shiny/0178_xatu_shiny.png",
+
+    "cobblemon:textures/pokemon/0178_xatu/xatu.png#female": "normal_sprite:regular/0178_xatu_female.png",
+    "cobblemon:textures/pokemon/0178_xatu/xatu.png#female,alpha": "normal_sprite:alpha/regular/0178_xatu_female.png",
+
+    "cobblemon:textures/pokemon/0178_xatu/xatu_shiny.png#female": "normal_sprite:shiny/0178_xatu_female_shiny.png",
+    "cobblemon:textures/pokemon/0178_xatu/xatu_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0178_xatu_female_shiny.png"
+  }
+}

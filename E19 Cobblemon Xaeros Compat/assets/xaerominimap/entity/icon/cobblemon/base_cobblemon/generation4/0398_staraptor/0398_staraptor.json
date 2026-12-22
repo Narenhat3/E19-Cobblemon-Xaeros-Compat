@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor.png": "normal_sprite:regular/0398_staraptor.png",
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor.png#alpha": "normal_sprite:alpha/regular/0398_staraptor.png",
+
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_shiny.png": "normal_sprite:shiny/0398_staraptor_shiny.png",
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_shiny.png#alpha": "normal_sprite:alpha/shiny/0398_staraptor_shiny.png",
+
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor.png#female": "normal_sprite:regular/0398_staraptor_female.png",
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor.png#female,alpha": "normal_sprite:alpha/regular/0398_staraptor_female.png",
+
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_shiny.png#female": "normal_sprite:shiny/0398_staraptor_female_shiny.png",
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0398_staraptor_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_mega.png": "normal_sprite:regular/0398_staraptor_mega.png",
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_mega.png#alpha": "normal_sprite:alpha/regular/0398_staraptor_mega.png",
+
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_mega_shiny.png": "normal_sprite:shiny/0398_staraptor_mega_shiny.png",
+    "cobblemon:textures/pokemon/0398_staraptor/staraptor_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0398_staraptor_mega_shiny.png"
+  }
+}

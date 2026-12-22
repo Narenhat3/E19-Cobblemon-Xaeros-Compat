@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet.png": "normal_sprite:regular/0722_rowlet.png",
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet.png#alpha": "normal_sprite:alpha/regular/0722_rowlet.png",
+
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet_shiny.png": "normal_sprite:shiny/0722_rowlet_shiny.png",
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet_shiny.png#alpha": "normal_sprite:alpha/shiny/0722_rowlet_shiny.png",
+
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet.png#region-bias-hisui": "normal_sprite:regular/0722_rowlet_hisui_bias.png",
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet.png#region-bias-hisui,alpha": "normal_sprite:alpha/regular/0722_rowlet_hisui_bias.png",
+
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet_shiny.png#region-bias-hisui": "normal_sprite:shiny/0722_rowlet_hisui_bias_shiny.png",
+    "cobblemon:textures/pokemon/0722_rowlet/rowlet_shiny.png#region-bias-hisui,alpha": "normal_sprite:alpha/shiny/0722_rowlet_hisui_bias_shiny.png"
+  }
+}

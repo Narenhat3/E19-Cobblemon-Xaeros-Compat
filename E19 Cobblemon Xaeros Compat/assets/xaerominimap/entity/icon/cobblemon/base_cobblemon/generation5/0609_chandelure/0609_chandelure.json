@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure.png": "normal_sprite:regular/0609_chandelure.png",
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure.png#alpha": "normal_sprite:alpha/regular/0609_chandelure.png",
+
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure_shiny.png": "normal_sprite:shiny/0609_chandelure_shiny.png",
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure_shiny.png#alpha": "normal_sprite:alpha/shiny/0609_chandelure_shiny.png",
+
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure_mega.png": "normal_sprite:regular/0609_chandelure_mega.png",
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure_mega.png#alpha": "normal_sprite:alpha/regular/0609_chandelure_mega.png",
+
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure_mega_shiny.png": "normal_sprite:shiny/0609_chandelure_mega_shiny.png",
+    "cobblemon:textures/pokemon/0609_chandelure/chandelure_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0609_chandelure_mega_shiny.png"
+  }
+}

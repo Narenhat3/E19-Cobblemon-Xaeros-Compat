@@ -1,0 +1,237 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-archipelago": "normal_sprite:regular/0666_vivillon_archipelago.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-archipelago,alpha": "normal_sprite:alpha/regular/0666_vivillon_archipelago.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-archipelago": "normal_sprite:shiny/0666_vivillon_archipelago_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-archipelago,alpha": "normal_sprite:alpha/shiny/0666_vivillon_archipelago_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-continental": "normal_sprite:regular/0666_vivillon_continental.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-continental,alpha": "normal_sprite:alpha/regular/0666_vivillon_continental.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-continental": "normal_sprite:shiny/0666_vivillon_continental_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-continental,alpha": "normal_sprite:alpha/shiny/0666_vivillon_continental_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-duet1": "normal_sprite:regular/0666_vivillon_duet.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-duet1,alpha": "normal_sprite:alpha/regular/0666_vivillon_duet.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-duet1": "normal_sprite:shiny/0666_vivillon_duet_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-duet1,alpha": "normal_sprite:alpha/shiny/0666_vivillon_duet_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-duet2": "normal_sprite:regular/0666_vivillon_duet_flip.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-duet2,alpha": "normal_sprite:alpha/regular/0666_vivillon_duet_flip.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-duet2": "normal_sprite:shiny/0666_vivillon_duet_flip_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-duet2,alpha": "normal_sprite:alpha/shiny/0666_vivillon_duet_flip_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-elegant": "normal_sprite:regular/0666_vivillon_elegant.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-elegant,alpha": "normal_sprite:alpha/regular/0666_vivillon_elegant.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-elegant": "normal_sprite:shiny/0666_vivillon_elegant_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-elegant,alpha": "normal_sprite:alpha/shiny/0666_vivillon_elegant_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-embroidered": "normal_sprite:regular/0666_vivillon_embroidered.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-embroidered,alpha": "normal_sprite:alpha/regular/0666_vivillon_embroidered.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-embroidered": "normal_sprite:shiny/0666_vivillon_embroidered_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-embroidered,alpha": "normal_sprite:alpha/shiny/0666_vivillon_embroidered_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-fancy": "normal_sprite:regular/0666_vivillon_fancy.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-fancy,alpha": "normal_sprite:alpha/regular/0666_vivillon_fancy.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-fancy": "normal_sprite:shiny/0666_vivillon_fancy_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-fancy,alpha": "normal_sprite:alpha/shiny/0666_vivillon_fancy_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-forsaken": "normal_sprite:regular/0666_vivillon_forsaken.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-forsaken,alpha": "normal_sprite:alpha/regular/0666_vivillon_forsaken.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-forsaken": "normal_sprite:shiny/0666_vivillon_forsaken_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-forsaken,alpha": "normal_sprite:alpha/shiny/0666_vivillon_forsaken_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-garden": "normal_sprite:regular/0666_vivillon_garden.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-garden,alpha": "normal_sprite:alpha/regular/0666_vivillon_garden.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-garden": "normal_sprite:shiny/0666_vivillon_garden_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-garden,alpha": "normal_sprite:alpha/shiny/0666_vivillon_garden_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-high-plains": "normal_sprite:regular/0666_vivillon_high_plains.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-high-plains,alpha": "normal_sprite:alpha/regular/0666_vivillon_high_plains.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-high-plains": "normal_sprite:shiny/0666_vivillon_high_plains_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-high-plains,alpha": "normal_sprite:alpha/shiny/0666_vivillon_high_plains_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-icy-snow": "normal_sprite:regular/0666_vivillon_icy_snow.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-icy-snow,alpha": "normal_sprite:alpha/regular/0666_vivillon_icy_snow.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-icy-snow": "normal_sprite:shiny/0666_vivillon_icy_snow_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-icy-snow,alpha": "normal_sprite:alpha/shiny/0666_vivillon_icy_snow_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-inferno": "normal_sprite:regular/0666_vivillon_inferno.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-inferno,alpha": "normal_sprite:alpha/regular/0666_vivillon_inferno.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-inferno": "normal_sprite:shiny/0666_vivillon_inferno_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-inferno,alpha": "normal_sprite:alpha/shiny/0666_vivillon_inferno_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-jungle": "normal_sprite:regular/0666_vivillon_jungle.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-jungle,alpha": "normal_sprite:alpha/regular/0666_vivillon_jungle.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-jungle": "normal_sprite:shiny/0666_vivillon_jungle_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-jungle,alpha": "normal_sprite:alpha/shiny/0666_vivillon_jungle_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-marine": "normal_sprite:regular/0666_vivillon_marine.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-marine,alpha": "normal_sprite:alpha/regular/0666_vivillon_marine.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-marine": "normal_sprite:shiny/0666_vivillon_marine_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-marine,alpha": "normal_sprite:alpha/shiny/0666_vivillon_marine_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-meadow": "normal_sprite:regular/0666_vivillon_meadow.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-meadow,alpha": "normal_sprite:alpha/regular/0666_vivillon_meadow.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-meadow": "normal_sprite:shiny/0666_vivillon_meadow_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-meadow,alpha": "normal_sprite:alpha/shiny/0666_vivillon_meadow_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-minty": "normal_sprite:regular/0666_vivillon_minty.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-minty,alpha": "normal_sprite:alpha/regular/0666_vivillon_minty.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-minty": "normal_sprite:shiny/0666_vivillon_minty_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-minty,alpha": "normal_sprite:alpha/shiny/0666_vivillon_minty_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-modern": "normal_sprite:regular/0666_vivillon_modern.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-modern,alpha": "normal_sprite:alpha/regular/0666_vivillon_modern.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-modern": "normal_sprite:shiny/0666_vivillon_modern_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-modern,alpha": "normal_sprite:alpha/shiny/0666_vivillon_modern_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-monarch": "normal_sprite:regular/0666_vivillon_monarch.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-monarch,alpha": "normal_sprite:alpha/regular/0666_vivillon_monarch.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-monarch": "normal_sprite:shiny/0666_vivillon_monarch_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-monarch,alpha": "normal_sprite:alpha/shiny/0666_vivillon_monarch_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-monsoon": "normal_sprite:regular/0666_vivillon_monsoon.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-monsoon,alpha": "normal_sprite:alpha/regular/0666_vivillon_monsoon.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-monsoon": "normal_sprite:shiny/0666_vivillon_monsoon_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-monsoon,alpha": "normal_sprite:alpha/shiny/0666_vivillon_monsoon_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-motley1": "normal_sprite:regular/0666_vivillon_motley.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-motley1,alpha": "normal_sprite:alpha/regular/0666_vivillon_motley.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-motley1": "normal_sprite:shiny/0666_vivillon_motley_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-motley1,alpha": "normal_sprite:alpha/shiny/0666_vivillon_motley_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-motley2": "normal_sprite:regular/0666_vivillon_motley_flip.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-motley2,alpha": "normal_sprite:alpha/regular/0666_vivillon_motley_flip.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-motley2": "normal_sprite:shiny/0666_vivillon_motley_flip_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-motley2,alpha": "normal_sprite:alpha/shiny/0666_vivillon_motley_flip_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-null": "normal_sprite:regular/0666_vivillon_null.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-null,alpha": "normal_sprite:alpha/regular/0666_vivillon_null.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-null": "normal_sprite:shiny/0666_vivillon_null_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-null,alpha": "normal_sprite:alpha/shiny/0666_vivillon_null_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-ocean": "normal_sprite:regular/0666_vivillon_ocean.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-ocean,alpha": "normal_sprite:alpha/regular/0666_vivillon_ocean.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-ocean": "normal_sprite:shiny/0666_vivillon_ocean_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-ocean,alpha": "normal_sprite:alpha/shiny/0666_vivillon_ocean_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-pelopon": "normal_sprite:regular/0666_vivillon_pelopon.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-pelopon,alpha": "normal_sprite:alpha/regular/0666_vivillon_pelopon.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-pelopon": "normal_sprite:shiny/0666_vivillon_pelopon_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-pelopon,alpha": "normal_sprite:alpha/shiny/0666_vivillon_pelopon_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-poke-ball": "normal_sprite:regular/0666_vivillon_pokeball.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-poke-ball,alpha": "normal_sprite:alpha/regular/0666_vivillon_pokeball.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-poke-ball": "normal_sprite:shiny/0666_vivillon_pokeball_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-poke-ball,alpha": "normal_sprite:alpha/shiny/0666_vivillon_pokeball_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-polar": "normal_sprite:regular/0666_vivillon_polar.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-polar,alpha": "normal_sprite:alpha/regular/0666_vivillon_polar.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-polar": "normal_sprite:shiny/0666_vivillon_polar_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-polar,alpha": "normal_sprite:alpha/shiny/0666_vivillon_polar_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-prismatic": "normal_sprite:regular/0666_vivillon_prismatic.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-prismatic,alpha": "normal_sprite:alpha/regular/0666_vivillon_prismatic.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-prismatic": "normal_sprite:shiny/0666_vivillon_prismatic_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-prismatic,alpha": "normal_sprite:alpha/shiny/0666_vivillon_prismatic_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-ringed": "normal_sprite:regular/0666_vivillon_ringed.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-ringed,alpha": "normal_sprite:alpha/regular/0666_vivillon_ringed.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-ringed": "normal_sprite:shiny/0666_vivillon_ringed_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-ringed,alpha": "normal_sprite:alpha/shiny/0666_vivillon_ringed_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-river": "normal_sprite:regular/0666_vivillon_river.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-river,alpha": "normal_sprite:alpha/regular/0666_vivillon_river.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-river": "normal_sprite:shiny/0666_vivillon_river_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-river,alpha": "normal_sprite:alpha/shiny/0666_vivillon_river_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-sandstorm": "normal_sprite:regular/0666_vivillon_sandstorm.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-sandstorm,alpha": "normal_sprite:alpha/regular/0666_vivillon_sandstorm.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-sandstorm": "normal_sprite:shiny/0666_vivillon_sandstorm_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-sandstorm,alpha": "normal_sprite:alpha/shiny/0666_vivillon_sandstorm_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-savanna": "normal_sprite:regular/0666_vivillon_savanna.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-savanna,alpha": "normal_sprite:alpha/regular/0666_vivillon_savanna.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-savanna": "normal_sprite:shiny/0666_vivillon_savanna_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-savanna,alpha": "normal_sprite:alpha/shiny/0666_vivillon_savanna_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-sun": "normal_sprite:regular/0666_vivillon_sun.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-sun,alpha": "normal_sprite:alpha/regular/0666_vivillon_sun.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-sun": "normal_sprite:shiny/0666_vivillon_sun_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-sun,alpha": "normal_sprite:alpha/shiny/0666_vivillon_sun_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-tangy": "normal_sprite:regular/0666_vivillon_tangy.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-tangy,alpha": "normal_sprite:alpha/regular/0666_vivillon_tangy.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-tangy": "normal_sprite:shiny/0666_vivillon_tangy_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-tangy,alpha": "normal_sprite:alpha/shiny/0666_vivillon_tangy_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-toned": "normal_sprite:regular/0666_vivillon_toned.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-toned,alpha": "normal_sprite:alpha/regular/0666_vivillon_toned.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-toned": "normal_sprite:shiny/0666_vivillon_toned_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-toned,alpha": "normal_sprite:alpha/shiny/0666_vivillon_toned_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-tundra": "normal_sprite:regular/0666_vivillon_tundra.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-tundra,alpha": "normal_sprite:alpha/regular/0666_vivillon_tundra.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-tundra": "normal_sprite:shiny/0666_vivillon_tundra_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-tundra,alpha": "normal_sprite:alpha/shiny/0666_vivillon_tundra_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-twilight": "normal_sprite:regular/0666_vivillon_twilight.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-twilight,alpha": "normal_sprite:alpha/regular/0666_vivillon_twilight.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-twilight": "normal_sprite:shiny/0666_vivillon_twilight_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-twilight,alpha": "normal_sprite:alpha/shiny/0666_vivillon_twilight_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-ultraviolet": "normal_sprite:regular/0666_vivillon_ultraviolet.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-ultraviolet,alpha": "normal_sprite:alpha/regular/0666_vivillon_ultraviolet.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-ultraviolet": "normal_sprite:shiny/0666_vivillon_ultraviolet_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-ultraviolet,alpha": "normal_sprite:alpha/shiny/0666_vivillon_ultraviolet_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-void": "normal_sprite:regular/0666_vivillon_void.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-void,alpha": "normal_sprite:alpha/regular/0666_vivillon_void.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-void": "normal_sprite:shiny/0666_vivillon_void_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-void,alpha": "normal_sprite:alpha/shiny/0666_vivillon_void_shiny.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-whorl": "normal_sprite:regular/0666_vivillon_whorl.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon.png#vivillon-wings-whorl,alpha": "normal_sprite:alpha/regular/0666_vivillon_whorl.png",
+
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-whorl": "normal_sprite:shiny/0666_vivillon_whorl_shiny.png",
+    "cobblemon:textures/pokemon/0666_vivillon/vivillon_shiny.png#vivillon-wings-whorl,alpha": "normal_sprite:alpha/shiny/0666_vivillon_whorl_shiny.png"
+  }
+}

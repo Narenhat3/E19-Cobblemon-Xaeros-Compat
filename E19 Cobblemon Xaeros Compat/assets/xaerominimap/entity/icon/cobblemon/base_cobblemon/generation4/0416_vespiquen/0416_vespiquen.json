@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0416_vespiquen/vespiquen.png": "normal_sprite:regular/0416_vespiquen.png",
+    "cobblemon:textures/pokemon/0416_vespiquen/vespiquen.png#alpha": "normal_sprite:alpha/regular/0416_vespiquen.png",
+
+    "cobblemon:textures/pokemon/0416_vespiquen/vespiquen_shiny.png": "normal_sprite:shiny/0416_vespiquen_shiny.png",
+    "cobblemon:textures/pokemon/0416_vespiquen/vespiquen_shiny.png#alpha": "normal_sprite:alpha/shiny/0416_vespiquen_shiny.png"
+  }
+}

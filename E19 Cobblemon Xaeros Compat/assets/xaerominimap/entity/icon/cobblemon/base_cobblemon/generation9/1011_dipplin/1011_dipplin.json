@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1011_dipplin/dipplin.png": "normal_sprite:regular/1011_dipplin.png",
+    "cobblemon:textures/pokemon/1011_dipplin/dipplin.png#alpha": "normal_sprite:alpha/regular/1011_dipplin.png",
+
+    "cobblemon:textures/pokemon/1011_dipplin/dipplin_shiny.png": "normal_sprite:shiny/1011_dipplin_shiny.png",
+    "cobblemon:textures/pokemon/1011_dipplin/dipplin_shiny.png#alpha": "normal_sprite:alpha/shiny/1011_dipplin_shiny.png"
+  }
+}

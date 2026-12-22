@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0946_bramblin/bramblin.png": "normal_sprite:regular/0946_bramblin.png",
+    "cobblemon:textures/pokemon/0946_bramblin/bramblin.png#alpha": "normal_sprite:alpha/regular/0946_bramblin.png",
+
+    "cobblemon:textures/pokemon/0946_bramblin/bramblin_shiny.png": "normal_sprite:shiny/0946_bramblin_shiny.png",
+    "cobblemon:textures/pokemon/0946_bramblin/bramblin_shiny.png#alpha": "normal_sprite:alpha/shiny/0946_bramblin_shiny.png"
+  }
+}

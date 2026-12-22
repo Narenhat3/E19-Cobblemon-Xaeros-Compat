@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon.png": "normal_sprite:regular/0263_zigzagoon.png",
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon.png#alpha": "normal_sprite:alpha/regular/0263_zigzagoon.png",
+
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon_shiny.png": "normal_sprite:shiny/0263_zigzagoon_shiny.png",
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon_shiny.png#alpha": "normal_sprite:alpha/shiny/0263_zigzagoon_shiny.png",
+
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon_galarian.png": "normal_sprite:regular/0263_zigzagoon_galarian.png",
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon_galarian.png#alpha": "normal_sprite:alpha/regular/0263_zigzagoon_galarian.png",
+
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon_galarian_shiny.png": "normal_sprite:shiny/0263_zigzagoon_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0263_zigzagoon/zigzagoon_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0263_zigzagoon_galarian_shiny.png"
+  }
+}

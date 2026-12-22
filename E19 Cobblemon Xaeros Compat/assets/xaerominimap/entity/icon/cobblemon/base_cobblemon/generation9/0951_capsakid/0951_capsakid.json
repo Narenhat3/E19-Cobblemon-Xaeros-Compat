@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0951_capsakid/capsakid.png": "normal_sprite:regular/0951_capsakid.png",
+    "cobblemon:textures/pokemon/0951_capsakid/capsakid.png#alpha": "normal_sprite:alpha/regular/0951_capsakid.png",
+
+    "cobblemon:textures/pokemon/0951_capsakid/capsakid_shiny.png": "normal_sprite:shiny/0951_capsakid_shiny.png",
+    "cobblemon:textures/pokemon/0951_capsakid/capsakid_shiny.png#alpha": "normal_sprite:alpha/shiny/0951_capsakid_shiny.png"
+  }
+}

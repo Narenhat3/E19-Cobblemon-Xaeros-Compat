@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0536_palpitoad/palpitoad.png": "normal_sprite:regular/0536_palpitoad.png",
+    "cobblemon:textures/pokemon/0536_palpitoad/palpitoad.png#alpha": "normal_sprite:alpha/regular/0536_palpitoad.png",
+
+    "cobblemon:textures/pokemon/0536_palpitoad/palpitoad_shiny.png": "normal_sprite:shiny/0536_palpitoad_shiny.png",
+    "cobblemon:textures/pokemon/0536_palpitoad/palpitoad_shiny.png#alpha": "normal_sprite:alpha/shiny/0536_palpitoad_shiny.png"
+  }
+}

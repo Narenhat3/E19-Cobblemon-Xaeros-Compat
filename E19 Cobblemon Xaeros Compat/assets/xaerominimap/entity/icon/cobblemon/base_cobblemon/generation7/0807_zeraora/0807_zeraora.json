@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora.png": "normal_sprite:regular/0807_zeraora.png",
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora.png#alpha": "normal_sprite:alpha/regular/0807_zeraora.png",
+
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora_shiny.png": "normal_sprite:shiny/0807_zeraora_shiny.png",
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora_shiny.png#alpha": "normal_sprite:alpha/shiny/0807_zeraora_shiny.png",
+
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora_mega.png": "normal_sprite:regular/0807_zeraora_mega.png",
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora_mega.png#alpha": "normal_sprite:alpha/regular/0807_zeraora_mega.png",
+
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora_mega_shiny.png": "normal_sprite:shiny/0807_zeraora_mega_shiny.png",
+    "cobblemon:textures/pokemon/0807_zeraora/zeraora_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0807_zeraora_mega_shiny.png"
+  }
+}

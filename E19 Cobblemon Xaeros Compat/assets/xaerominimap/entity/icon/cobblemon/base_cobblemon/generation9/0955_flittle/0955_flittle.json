@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0955_flittle/flittle.png": "normal_sprite:regular/0955_flittle.png",
+    "cobblemon:textures/pokemon/0955_flittle/flittle.png#alpha": "normal_sprite:alpha/regular/0955_flittle.png",
+
+    "cobblemon:textures/pokemon/0955_flittle/flittle_shiny.png": "normal_sprite:shiny/0955_flittle_shiny.png",
+    "cobblemon:textures/pokemon/0955_flittle/flittle_shiny.png#alpha": "normal_sprite:alpha/shiny/0955_flittle_shiny.png"
+  }
+}

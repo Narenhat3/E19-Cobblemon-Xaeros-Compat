@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle.png": "normal_sprite:regular/0008_wartortle.png",
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle.png#alpha": "normal_sprite:alpha/regular/0008_wartortle.png",
+
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle_shiny.png": "normal_sprite:shiny/0008_wartortle_shiny.png",
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle_shiny.png#alpha": "normal_sprite:alpha/shiny/0008_wartortle_shiny.png",
+
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle.png#cosmetic_item-black_glasses": "normal_sprite:regular/0008_wartortle_black_glasses.png",
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/regular/0008_wartortle_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle_shiny.png#cosmetic_item-black_glasses": "normal_sprite:shiny/0008_wartortle_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/shiny/0008_wartortle_black_glasses_shiny.png",
+
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle.png#cosmetic_item-wise_glasses": "normal_sprite:regular/0008_wartortle_wise_glasses.png",
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/regular/0008_wartortle_wise_glasses.png",
+
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle_shiny.png#cosmetic_item-wise_glasses": "normal_sprite:shiny/0008_wartortle_wise_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0008_wartortle/wartortle_shiny.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/shiny/0008_wartortle_wise_glasses_shiny.png"
+  }
+}

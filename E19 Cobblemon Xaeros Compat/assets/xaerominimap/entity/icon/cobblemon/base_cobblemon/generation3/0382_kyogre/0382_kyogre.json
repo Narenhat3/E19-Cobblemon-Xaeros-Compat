@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre.png": "normal_sprite:regular/0382_kyogre.png",
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre.png#alpha": "normal_sprite:alpha/regular/0382_kyogre.png",
+
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre_shiny.png": "normal_sprite:shiny/0382_kyogre_shiny.png",
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre_shiny.png#alpha": "normal_sprite:alpha/shiny/0382_kyogre_shiny.png",
+
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal.png": "normal_sprite:regular/0382_kyogre_primal.png",
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal.png#alpha": "normal_sprite:alpha/regular/0382_kyogre_primal.png",
+
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_shiny.png": "normal_sprite:shiny/0382_kyogre_primal_shiny.png",
+    "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_shiny.png#alpha": "normal_sprite:alpha/shiny/0382_kyogre_primal_shiny.png"
+  }
+}

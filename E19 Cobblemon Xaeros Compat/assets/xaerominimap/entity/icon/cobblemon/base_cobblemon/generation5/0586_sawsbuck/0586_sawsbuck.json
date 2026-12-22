@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_autumn.png": "normal_sprite:regular/0586_sawsbuck_autumn.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_autumn.png#alpha": "normal_sprite:alpha/regular/0586_sawsbuck_autumn.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_autumn_shiny.png": "normal_sprite:shiny/0586_sawsbuck_autumn_shiny.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_autumn_shiny.png#alpha": "normal_sprite:alpha/shiny/0586_sawsbuck_autumn_shiny.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring.png": "normal_sprite:regular/0586_sawsbuck_spring.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring.png#alpha": "normal_sprite:alpha/regular/0586_sawsbuck_spring.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring_shiny.png": "normal_sprite:shiny/0586_sawsbuck_spring_shiny.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring_shiny.png#alpha": "normal_sprite:alpha/shiny/0586_sawsbuck_spring_shiny.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring.png#spring": "normal_sprite:regular/0586_sawsbuck_spring.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring.png#spring,alpha": "normal_sprite:alpha/regular/0586_sawsbuck_spring.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring_shiny.png#spring": "normal_sprite:shiny/0586_sawsbuck_spring_shiny.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_spring_shiny.png#spring,alpha": "normal_sprite:alpha/shiny/0586_sawsbuck_spring_shiny.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_summer.png": "normal_sprite:regular/0586_sawsbuck_summer.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_summer.png#alpha": "normal_sprite:alpha/regular/0586_sawsbuck_summer.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_summer_shiny.png": "normal_sprite:shiny/0586_sawsbuck_summer_shiny.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_summer_shiny.png#alpha": "normal_sprite:alpha/shiny/0586_sawsbuck_summer_shiny.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_winter.png": "normal_sprite:regular/0586_sawsbuck_winter.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_winter.png#alpha": "normal_sprite:alpha/regular/0586_sawsbuck_winter.png",
+
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_winter_shiny.png": "normal_sprite:shiny/0586_sawsbuck_winter_shiny.png",
+    "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_winter_shiny.png#alpha": "normal_sprite:alpha/shiny/0586_sawsbuck_winter_shiny.png"
+  }
+}

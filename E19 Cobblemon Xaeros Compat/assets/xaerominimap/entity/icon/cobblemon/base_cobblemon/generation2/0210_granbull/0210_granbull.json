@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0210_granbull/granbull.png": "normal_sprite:regular/0210_granbull.png",
+    "cobblemon:textures/pokemon/0210_granbull/granbull.png#alpha": "normal_sprite:alpha/regular/0210_granbull.png",
+
+    "cobblemon:textures/pokemon/0210_granbull/granbull_shiny.png": "normal_sprite:shiny/0210_granbull_shiny.png",
+    "cobblemon:textures/pokemon/0210_granbull/granbull_shiny.png#alpha": "normal_sprite:alpha/shiny/0210_granbull_shiny.png"
+  }
+}

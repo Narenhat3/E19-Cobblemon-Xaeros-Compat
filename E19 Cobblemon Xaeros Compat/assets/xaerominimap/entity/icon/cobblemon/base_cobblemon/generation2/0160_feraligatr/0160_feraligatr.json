@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr.png": "normal_sprite:regular/0160_feraligatr.png",
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr.png#alpha": "normal_sprite:alpha/regular/0160_feraligatr.png",
+
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_shiny.png": "normal_sprite:shiny/0160_feraligatr_shiny.png",
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_shiny.png#alpha": "normal_sprite:alpha/shiny/0160_feraligatr_shiny.png",
+
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_mega.png": "normal_sprite:regular/0160_feraligatr_mega.png",
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_mega.png#alpha": "normal_sprite:alpha/regular/0160_feraligatr_mega.png",
+
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_mega_shiny.png": "normal_sprite:shiny/0160_feraligatr_mega_shiny.png",
+    "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0160_feraligatr_mega_shiny.png"
+  }
+}

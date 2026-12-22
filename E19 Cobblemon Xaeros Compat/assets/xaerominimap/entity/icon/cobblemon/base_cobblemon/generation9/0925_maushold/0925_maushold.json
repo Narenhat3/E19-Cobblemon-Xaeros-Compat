@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0925_maushold/maushold.png": "normal_sprite:regular/0925_maushold.png",
+    "cobblemon:textures/pokemon/0925_maushold/maushold.png#alpha": "normal_sprite:alpha/regular/0925_maushold.png",
+
+    "cobblemon:textures/pokemon/0925_maushold/maushold_shiny.png": "normal_sprite:shiny/0925_maushold_shiny.png",
+    "cobblemon:textures/pokemon/0925_maushold/maushold_shiny.png#alpha": "normal_sprite:alpha/shiny/0925_maushold_shiny.png",
+
+    "cobblemon:textures/pokemon/0925_maushold/maushold.png#maushold-family-four": "normal_sprite:regular/0925_maushold_four.png",
+    "cobblemon:textures/pokemon/0925_maushold/maushold.png#maushold-family-four,alpha": "normal_sprite:alpha/regular/0925_maushold_four.png",
+
+    "cobblemon:textures/pokemon/0925_maushold/maushold_shiny.png#maushold-family-four": "normal_sprite:shiny/0925_maushold_four_shiny.png",
+    "cobblemon:textures/pokemon/0925_maushold/maushold_shiny.png#maushold-family-four,alpha": "normal_sprite:alpha/shiny/0925_maushold_four_shiny.png"
+  }
+}

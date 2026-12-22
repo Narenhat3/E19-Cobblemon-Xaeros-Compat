@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0338_solrock/solrock.png": "normal_sprite:regular/0338_solrock.png",
+    "cobblemon:textures/pokemon/0338_solrock/solrock.png#alpha": "normal_sprite:alpha/regular/0338_solrock.png",
+
+    "cobblemon:textures/pokemon/0338_solrock/solrock_shiny.png": "normal_sprite:shiny/0338_solrock_shiny.png",
+    "cobblemon:textures/pokemon/0338_solrock/solrock_shiny.png#alpha": "normal_sprite:alpha/shiny/0338_solrock_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0980_clodsire/clodsire.png": "normal_sprite:regular/0980_clodsire.png",
+    "cobblemon:textures/pokemon/0980_clodsire/clodsire.png#alpha": "normal_sprite:alpha/regular/0980_clodsire.png",
+
+    "cobblemon:textures/pokemon/0980_clodsire/clodsire_shiny.png": "normal_sprite:shiny/0980_clodsire_shiny.png",
+    "cobblemon:textures/pokemon/0980_clodsire/clodsire_shiny.png#alpha": "normal_sprite:alpha/shiny/0980_clodsire_shiny.png"
+  }
+}

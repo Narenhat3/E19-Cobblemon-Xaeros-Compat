@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0612_haxorus/haxorus.png": "normal_sprite:regular/0612_haxorus.png",
+    "cobblemon:textures/pokemon/0612_haxorus/haxorus.png#alpha": "normal_sprite:alpha/regular/0612_haxorus.png",
+
+    "cobblemon:textures/pokemon/0612_haxorus/haxorus_shiny.png": "normal_sprite:shiny/0612_haxorus_shiny.png",
+    "cobblemon:textures/pokemon/0612_haxorus/haxorus_shiny.png#alpha": "normal_sprite:alpha/shiny/0612_haxorus_shiny.png"
+  }
+}

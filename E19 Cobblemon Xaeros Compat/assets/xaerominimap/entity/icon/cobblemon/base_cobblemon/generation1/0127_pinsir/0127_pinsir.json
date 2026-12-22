@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir.png": "normal_sprite:regular/0127_pinsir.png",
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir.png#alpha": "normal_sprite:alpha/regular/0127_pinsir.png",
+
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir_shiny.png": "normal_sprite:shiny/0127_pinsir_shiny.png",
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir_shiny.png#alpha": "normal_sprite:alpha/shiny/0127_pinsir_shiny.png",
+
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir_mega.png": "normal_sprite:regular/0127_pinsir_mega.png",
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir_mega.png#alpha": "normal_sprite:alpha/regular/0127_pinsir_mega.png",
+
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir_mega_shiny.png": "normal_sprite:shiny/0127_pinsir_mega_shiny.png",
+    "cobblemon:textures/pokemon/0127_pinsir/pinsir_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0127_pinsir_mega_shiny.png"
+  }
+}

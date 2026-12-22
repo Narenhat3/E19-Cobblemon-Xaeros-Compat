@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0089_muk/muk.png": "normal_sprite:regular/0089_muk.png",
+    "cobblemon:textures/pokemon/0089_muk/muk.png#alpha": "normal_sprite:alpha/regular/0089_muk.png",
+
+    "cobblemon:textures/pokemon/0089_muk/muk_shiny.png": "normal_sprite:shiny/0089_muk_shiny.png",
+    "cobblemon:textures/pokemon/0089_muk/muk_shiny.png#alpha": "normal_sprite:alpha/shiny/0089_muk_shiny.png",
+
+    "cobblemon:textures/pokemon/0089_muk/muk_alola.png": "normal_sprite:regular/0089_muk_alolan.png",
+    "cobblemon:textures/pokemon/0089_muk/muk_alola.png#alpha": "normal_sprite:alpha/regular/0089_muk_alolan.png",
+
+    "cobblemon:textures/pokemon/0089_muk/muk_alola_shiny.png": "normal_sprite:shiny/0089_muk_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0089_muk/muk_alola_shiny.png#alpha": "normal_sprite:alpha/shiny/0089_muk_alolan_shiny.png"
+  }
+}

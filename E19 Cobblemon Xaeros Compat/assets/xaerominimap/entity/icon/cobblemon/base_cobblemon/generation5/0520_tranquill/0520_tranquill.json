@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill.png": "normal_sprite:regular/0520_tranquill.png",
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill.png#alpha": "normal_sprite:alpha/regular/0520_tranquill.png",
+
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill_shiny.png": "normal_sprite:shiny/0520_tranquill_shiny.png",
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill_shiny.png#alpha": "normal_sprite:alpha/shiny/0520_tranquill_shiny.png",
+
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill.png#female": "normal_sprite:regular/0520_tranquill_female.png",
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill.png#female,alpha": "normal_sprite:alpha/regular/0520_tranquill_female.png",
+
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill_shiny.png#female": "normal_sprite:shiny/0520_tranquill_female_shiny.png",
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0520_tranquill_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill.png#male": "normal_sprite:regular/0520_tranquill_male.png",
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill.png#male,alpha": "normal_sprite:alpha/regular/0520_tranquill_male.png",
+
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill_shiny.png#male": "normal_sprite:shiny/0520_tranquill_male_shiny.png",
+    "cobblemon:textures/pokemon/0520_tranquill/tranquill_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0520_tranquill_male_shiny.png"
+  }
+}

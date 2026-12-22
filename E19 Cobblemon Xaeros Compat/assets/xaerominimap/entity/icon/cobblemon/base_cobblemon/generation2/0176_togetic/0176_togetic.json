@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0176_togetic/togetic.png": "normal_sprite:regular/0176_togetic.png",
+    "cobblemon:textures/pokemon/0176_togetic/togetic.png#alpha": "normal_sprite:alpha/regular/0176_togetic.png",
+
+    "cobblemon:textures/pokemon/0176_togetic/togetic_shiny.png": "normal_sprite:shiny/0176_togetic_shiny.png",
+    "cobblemon:textures/pokemon/0176_togetic/togetic_shiny.png#alpha": "normal_sprite:alpha/shiny/0176_togetic_shiny.png"
+  }
+}

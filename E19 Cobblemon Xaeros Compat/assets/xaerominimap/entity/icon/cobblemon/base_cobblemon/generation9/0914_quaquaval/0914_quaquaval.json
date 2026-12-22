@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0914_quaquaval/quaquaval.png": "normal_sprite:regular/0914_quaquaval.png",
+    "cobblemon:textures/pokemon/0914_quaquaval/quaquaval.png#alpha": "normal_sprite:alpha/regular/0914_quaquaval.png",
+
+    "cobblemon:textures/pokemon/0914_quaquaval/quaquaval_shiny.png": "normal_sprite:shiny/0914_quaquaval_shiny.png",
+    "cobblemon:textures/pokemon/0914_quaquaval/quaquaval_shiny.png#alpha": "normal_sprite:alpha/shiny/0914_quaquaval_shiny.png"
+  }
+}

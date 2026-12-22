@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0498_tepig/tepig.png": "normal_sprite:regular/0498_tepig.png",
+    "cobblemon:textures/pokemon/0498_tepig/tepig.png#alpha": "normal_sprite:alpha/regular/0498_tepig.png",
+
+    "cobblemon:textures/pokemon/0498_tepig/tepig_shiny.png": "normal_sprite:shiny/0498_tepig_shiny.png",
+    "cobblemon:textures/pokemon/0498_tepig/tepig_shiny.png#alpha": "normal_sprite:alpha/shiny/0498_tepig_shiny.png"
+  }
+}

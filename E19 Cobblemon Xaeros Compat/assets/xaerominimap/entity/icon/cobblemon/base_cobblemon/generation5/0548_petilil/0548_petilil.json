@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0548_petilil/petilil.png": "normal_sprite:regular/0548_petilil.png",
+    "cobblemon:textures/pokemon/0548_petilil/petilil.png#alpha": "normal_sprite:alpha/regular/0548_petilil.png",
+
+    "cobblemon:textures/pokemon/0548_petilil/petilil_shiny.png": "normal_sprite:shiny/0548_petilil_shiny.png",
+    "cobblemon:textures/pokemon/0548_petilil/petilil_shiny.png#alpha": "normal_sprite:alpha/shiny/0548_petilil_shiny.png",
+
+    "cobblemon:textures/pokemon/0548_petilil/petilil.png#region-bias-hisui": "normal_sprite:regular/0548_petilil_hisui_bias.png",
+    "cobblemon:textures/pokemon/0548_petilil/petilil.png#region-bias-hisui,alpha": "normal_sprite:alpha/regular/0548_petilil_hisui_bias.png",
+
+    "cobblemon:textures/pokemon/0548_petilil/petilil_shiny.png#region-bias-hisui": "normal_sprite:shiny/0548_petilil_hisui_bias_shiny.png",
+    "cobblemon:textures/pokemon/0548_petilil/petilil_shiny.png#region-bias-hisui,alpha": "normal_sprite:alpha/shiny/0548_petilil_hisui_bias_shiny.png"
+  }
+}

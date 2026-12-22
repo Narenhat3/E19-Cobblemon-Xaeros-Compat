@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0564_tirtouga/tirtouga.png": "normal_sprite:regular/0564_tirtouga.png",
+    "cobblemon:textures/pokemon/0564_tirtouga/tirtouga.png#alpha": "normal_sprite:alpha/regular/0564_tirtouga.png",
+
+    "cobblemon:textures/pokemon/0564_tirtouga/tirtouga_shiny.png": "normal_sprite:shiny/0564_tirtouga_shiny.png",
+    "cobblemon:textures/pokemon/0564_tirtouga/tirtouga_shiny.png#alpha": "normal_sprite:alpha/shiny/0564_tirtouga_shiny.png"
+  }
+}

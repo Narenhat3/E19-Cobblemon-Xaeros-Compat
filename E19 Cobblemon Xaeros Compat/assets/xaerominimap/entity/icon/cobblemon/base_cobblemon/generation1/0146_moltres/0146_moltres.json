@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0146_moltres/moltres.png": "normal_sprite:regular/0146_moltres.png",
+    "cobblemon:textures/pokemon/0146_moltres/moltres.png#alpha": "normal_sprite:alpha/regular/0146_moltres.png",
+
+    "cobblemon:textures/pokemon/0146_moltres/moltres_shiny.png": "normal_sprite:shiny/0146_moltres_shiny.png",
+    "cobblemon:textures/pokemon/0146_moltres/moltres_shiny.png#alpha": "normal_sprite:alpha/shiny/0146_moltres_shiny.png",
+
+    "cobblemon:textures/pokemon/0146_moltres/moltres_galarian.png": "normal_sprite:regular/0146_moltres_galarian.png",
+    "cobblemon:textures/pokemon/0146_moltres/moltres_galarian.png#alpha": "normal_sprite:alpha/regular/0146_moltres_galarian.png",
+
+    "cobblemon:textures/pokemon/0146_moltres/moltres_galarian_shiny.png": "normal_sprite:shiny/0146_moltres_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0146_moltres/moltres_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0146_moltres_galarian_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0846_arrokuda/arrokuda.png": "normal_sprite:regular/0846_arrokuda.png",
+    "cobblemon:textures/pokemon/0846_arrokuda/arrokuda.png#alpha": "normal_sprite:alpha/regular/0846_arrokuda.png",
+
+    "cobblemon:textures/pokemon/0846_arrokuda/arrokuda_shiny.png": "normal_sprite:shiny/0846_arrokuda_shiny.png",
+    "cobblemon:textures/pokemon/0846_arrokuda/arrokuda_shiny.png#alpha": "normal_sprite:alpha/shiny/0846_arrokuda_shiny.png"
+  }
+}

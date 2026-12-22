@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak.png": "normal_sprite:regular/0454_toxicroak.png",
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak.png#alpha": "normal_sprite:alpha/regular/0454_toxicroak.png",
+
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak_shiny.png": "normal_sprite:shiny/0454_toxicroak_shiny.png",
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak_shiny.png#alpha": "normal_sprite:alpha/shiny/0454_toxicroak_shiny.png",
+
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak.png#female": "normal_sprite:regular/0454_toxicroak_female.png",
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak.png#female,alpha": "normal_sprite:alpha/regular/0454_toxicroak_female.png",
+
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak_shiny.png#female": "normal_sprite:shiny/0454_toxicroak_female_shiny.png",
+    "cobblemon:textures/pokemon/0454_toxicroak/toxicroak_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0454_toxicroak_female_shiny.png"
+  }
+}

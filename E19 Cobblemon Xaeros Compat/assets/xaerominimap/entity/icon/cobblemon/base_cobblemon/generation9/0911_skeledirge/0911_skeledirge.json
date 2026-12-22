@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0911_skeledirge/skeledirge.png": "normal_sprite:regular/0911_skeledirge.png",
+    "cobblemon:textures/pokemon/0911_skeledirge/skeledirge.png#alpha": "normal_sprite:alpha/regular/0911_skeledirge.png",
+
+    "cobblemon:textures/pokemon/0911_skeledirge/skeledirge_shiny.png": "normal_sprite:shiny/0911_skeledirge_shiny.png",
+    "cobblemon:textures/pokemon/0911_skeledirge/skeledirge_shiny.png#alpha": "normal_sprite:alpha/shiny/0911_skeledirge_shiny.png"
+  }
+}

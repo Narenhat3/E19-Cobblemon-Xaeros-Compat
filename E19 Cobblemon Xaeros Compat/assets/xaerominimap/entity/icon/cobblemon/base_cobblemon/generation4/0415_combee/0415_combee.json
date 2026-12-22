@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0415_combee/combee.png#female": "normal_sprite:regular/0415_combee_female.png",
+    "cobblemon:textures/pokemon/0415_combee/combee.png#female,alpha": "normal_sprite:alpha/regular/0415_combee_female.png",
+
+    "cobblemon:textures/pokemon/0415_combee/combee_shiny.png#female": "normal_sprite:shiny/0415_combee_female_shiny.png",
+    "cobblemon:textures/pokemon/0415_combee/combee_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0415_combee_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0415_combee/combee.png#male": "normal_sprite:regular/0415_combee_male.png",
+    "cobblemon:textures/pokemon/0415_combee/combee.png#male,alpha": "normal_sprite:alpha/regular/0415_combee_male.png",
+
+    "cobblemon:textures/pokemon/0415_combee/combee_shiny.png#male": "normal_sprite:shiny/0415_combee_male_shiny.png",
+    "cobblemon:textures/pokemon/0415_combee/combee_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0415_combee_male_shiny.png"
+  }
+}

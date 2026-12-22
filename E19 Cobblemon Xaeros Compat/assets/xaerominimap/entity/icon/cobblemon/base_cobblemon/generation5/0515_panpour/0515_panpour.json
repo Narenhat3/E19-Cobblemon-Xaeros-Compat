@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0515_panpour/panpour.png": "normal_sprite:regular/0515_panpour.png",
+    "cobblemon:textures/pokemon/0515_panpour/panpour.png#alpha": "normal_sprite:alpha/regular/0515_panpour.png",
+
+    "cobblemon:textures/pokemon/0515_panpour/panpour_shiny.png": "normal_sprite:shiny/0515_panpour_shiny.png",
+    "cobblemon:textures/pokemon/0515_panpour/panpour_shiny.png#alpha": "normal_sprite:alpha/shiny/0515_panpour_shiny.png"
+  }
+}

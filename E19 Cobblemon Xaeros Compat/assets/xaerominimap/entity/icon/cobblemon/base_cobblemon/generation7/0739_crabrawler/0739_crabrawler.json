@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0739_crabrawler/crabrawler.png": "normal_sprite:regular/0739_crabrawler.png",
+    "cobblemon:textures/pokemon/0739_crabrawler/crabrawler.png#alpha": "normal_sprite:alpha/regular/0739_crabrawler.png",
+
+    "cobblemon:textures/pokemon/0739_crabrawler/crabrawler_shiny.png": "normal_sprite:shiny/0739_crabrawler_shiny.png",
+    "cobblemon:textures/pokemon/0739_crabrawler/crabrawler_shiny.png#alpha": "normal_sprite:alpha/shiny/0739_crabrawler_shiny.png"
+  }
+}

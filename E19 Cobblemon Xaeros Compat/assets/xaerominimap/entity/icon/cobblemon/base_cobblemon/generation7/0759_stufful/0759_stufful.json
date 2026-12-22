@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0759_stufful/stufful.png": "normal_sprite:regular/0759_stufful.png",
+    "cobblemon:textures/pokemon/0759_stufful/stufful.png#alpha": "normal_sprite:alpha/regular/0759_stufful.png",
+
+    "cobblemon:textures/pokemon/0759_stufful/stufful_shiny.png": "normal_sprite:shiny/0759_stufful_shiny.png",
+    "cobblemon:textures/pokemon/0759_stufful/stufful_shiny.png#alpha": "normal_sprite:alpha/shiny/0759_stufful_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0963_finizen/finizen.png": "normal_sprite:regular/0963_finizen.png",
+    "cobblemon:textures/pokemon/0963_finizen/finizen.png#alpha": "normal_sprite:alpha/regular/0963_finizen.png",
+
+    "cobblemon:textures/pokemon/0963_finizen/finizen_shiny.png": "normal_sprite:shiny/0963_finizen_shiny.png",
+    "cobblemon:textures/pokemon/0963_finizen/finizen_shiny.png#alpha": "normal_sprite:alpha/shiny/0963_finizen_shiny.png"
+  }
+}

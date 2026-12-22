@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_left.png": "normal_sprite:regular/0692_clauncher_left.png",
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_left.png#alpha": "normal_sprite:alpha/regular/0692_clauncher_left.png",
+
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_left_shiny.png": "normal_sprite:shiny/0692_clauncher_left_shiny.png",
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_left_shiny.png#alpha": "normal_sprite:alpha/shiny/0692_clauncher_left_shiny.png",
+
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_right.png": "normal_sprite:regular/0692_clauncher.png",
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_right.png#alpha": "normal_sprite:alpha/regular/0692_clauncher.png",
+
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_right_shiny.png": "normal_sprite:shiny/0692_clauncher_shiny.png",
+    "cobblemon:textures/pokemon/0692_clauncher/clauncher_right_shiny.png#alpha": "normal_sprite:alpha/shiny/0692_clauncher_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0088_grimer/grimer.png": "normal_sprite:regular/0088_grimer.png",
+    "cobblemon:textures/pokemon/0088_grimer/grimer.png#alpha": "normal_sprite:alpha/regular/0088_grimer.png",
+
+    "cobblemon:textures/pokemon/0088_grimer/grimer_shiny.png": "normal_sprite:shiny/0088_grimer_shiny.png",
+    "cobblemon:textures/pokemon/0088_grimer/grimer_shiny.png#alpha": "normal_sprite:alpha/shiny/0088_grimer_shiny.png",
+
+    "cobblemon:textures/pokemon/0088_grimer/grimer_alola.png": "normal_sprite:regular/0088_grimer_alolan.png",
+    "cobblemon:textures/pokemon/0088_grimer/grimer_alola.png#alpha": "normal_sprite:alpha/regular/0088_grimer_alolan.png",
+
+    "cobblemon:textures/pokemon/0088_grimer/grimer_alola_shiny.png": "normal_sprite:shiny/0088_grimer_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0088_grimer/grimer_alola_shiny.png#alpha": "normal_sprite:alpha/shiny/0088_grimer_alolan_shiny.png"
+  }
+}

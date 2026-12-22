@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0667_litleo/litleo.png#female": "normal_sprite:regular/0667_litleo_female.png",
+    "cobblemon:textures/pokemon/0667_litleo/litleo.png#female,alpha": "normal_sprite:alpha/regular/0667_litleo_female.png",
+
+    "cobblemon:textures/pokemon/0667_litleo/litleo_shiny.png#female": "normal_sprite:shiny/0667_litleo_female_shiny.png",
+    "cobblemon:textures/pokemon/0667_litleo/litleo_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0667_litleo_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0667_litleo/litleo.png#male": "normal_sprite:regular/0667_litleo_male.png",
+    "cobblemon:textures/pokemon/0667_litleo/litleo.png#male,alpha": "normal_sprite:alpha/regular/0667_litleo_male.png",
+
+    "cobblemon:textures/pokemon/0667_litleo/litleo_shiny.png#male": "normal_sprite:shiny/0667_litleo_male_shiny.png",
+    "cobblemon:textures/pokemon/0667_litleo/litleo_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0667_litleo_male_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0706_goodra/goodra.png": "normal_sprite:regular/0706_goodra.png",
+    "cobblemon:textures/pokemon/0706_goodra/goodra.png#alpha": "normal_sprite:alpha/regular/0706_goodra.png",
+
+    "cobblemon:textures/pokemon/0706_goodra/goodra_shiny.png": "normal_sprite:shiny/0706_goodra_shiny.png",
+    "cobblemon:textures/pokemon/0706_goodra/goodra_shiny.png#alpha": "normal_sprite:alpha/shiny/0706_goodra_shiny.png",
+
+    "cobblemon:textures/pokemon/0706_goodra/goodra_hisuian.png": "normal_sprite:regular/0706_goodra_hisuian.png",
+    "cobblemon:textures/pokemon/0706_goodra/goodra_hisuian.png#alpha": "normal_sprite:alpha/regular/0706_goodra_hisuian.png",
+
+    "cobblemon:textures/pokemon/0706_goodra/goodra_hisuian_shiny.png": "normal_sprite:shiny/0706_goodra_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0706_goodra/goodra_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0706_goodra_hisuian_shiny.png"
+  }
+}

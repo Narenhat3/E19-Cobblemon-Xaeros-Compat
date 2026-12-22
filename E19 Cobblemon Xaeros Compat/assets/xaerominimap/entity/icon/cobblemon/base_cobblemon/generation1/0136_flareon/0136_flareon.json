@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0136_flareon/flareon.png": "normal_sprite:regular/0136_flareon.png",
+    "cobblemon:textures/pokemon/0136_flareon/flareon.png#alpha": "normal_sprite:alpha/regular/0136_flareon.png",
+
+    "cobblemon:textures/pokemon/0136_flareon/flareon_shiny.png": "normal_sprite:shiny/0136_flareon_shiny.png",
+    "cobblemon:textures/pokemon/0136_flareon/flareon_shiny.png#alpha": "normal_sprite:alpha/shiny/0136_flareon_shiny.png"
+  }
+}

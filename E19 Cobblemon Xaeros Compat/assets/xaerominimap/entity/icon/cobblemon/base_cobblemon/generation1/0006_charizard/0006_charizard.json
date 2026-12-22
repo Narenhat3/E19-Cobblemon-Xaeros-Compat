@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0006_charizard/charizard.png": "normal_sprite:regular/0006_charizard.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard.png#alpha": "normal_sprite:alpha/regular/0006_charizard.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_shiny.png": "normal_sprite:shiny/0006_charizard_shiny.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_shiny.png#alpha": "normal_sprite:alpha/shiny/0006_charizard_shiny.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_gigantamax.png": "normal_sprite:regular/0006_charizard_gigantamax.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_gigantamax.png#alpha": "normal_sprite:alpha/regular/0006_charizard_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_gigantamax_shiny.png": "normal_sprite:shiny/0006_charizard_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0006_charizard_gigantamax_shiny.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megax.png": "normal_sprite:regular/0006_charizard_megax.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megax.png#alpha": "normal_sprite:alpha/regular/0006_charizard_megax.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megax_shiny.png": "normal_sprite:shiny/0006_charizard_megax_shiny.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megax_shiny.png#alpha": "normal_sprite:alpha/shiny/0006_charizard_megax_shiny.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megay.png": "normal_sprite:regular/0006_charizard_megay.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megay.png#alpha": "normal_sprite:alpha/regular/0006_charizard_megay.png",
+
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megay_shiny.png": "normal_sprite:shiny/0006_charizard_megay_shiny.png",
+    "cobblemon:textures/pokemon/0006_charizard/charizard_megay_shiny.png#alpha": "normal_sprite:alpha/shiny/0006_charizard_megay_shiny.png"
+  }
+}

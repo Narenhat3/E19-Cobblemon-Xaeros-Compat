@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus.png": "normal_sprite:regular/0905_enamorus.png",
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus.png#alpha": "normal_sprite:alpha/regular/0905_enamorus.png",
+
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_shiny.png": "normal_sprite:shiny/0905_enamorus_shiny.png",
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_shiny.png#alpha": "normal_sprite:alpha/shiny/0905_enamorus_shiny.png",
+
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_incarnate.png": "normal_sprite:regular/0905_enamorus.png",
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_incarnate.png#alpha": "normal_sprite:alpha/regular/0905_enamorus.png",
+
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_incarnate_shiny.png": "normal_sprite:shiny/0905_enamorus_shiny.png",
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_incarnate_shiny.png#alpha": "normal_sprite:alpha/shiny/0905_enamorus_shiny.png",
+
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_therian.png": "normal_sprite:regular/0905_enamorus_therian.png",
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_therian.png#alpha": "normal_sprite:alpha/regular/0905_enamorus_therian.png",
+
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_therian_shiny.png": "normal_sprite:shiny/0905_enamorus_therian_shiny.png",
+    "cobblemon:textures/pokemon/0905_enamorus/enamorus_therian_shiny.png#alpha": "normal_sprite:alpha/shiny/0905_enamorus_therian_shiny.png"
+  }
+}

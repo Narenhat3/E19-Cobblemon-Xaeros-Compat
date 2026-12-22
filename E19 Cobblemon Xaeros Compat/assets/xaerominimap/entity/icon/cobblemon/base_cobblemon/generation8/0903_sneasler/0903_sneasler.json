@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler.png": "normal_sprite:regular/0903_sneasler.png",
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler.png#alpha": "normal_sprite:alpha/regular/0903_sneasler.png",
+
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler_shiny.png": "normal_sprite:shiny/0903_sneasler_shiny.png",
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler_shiny.png#alpha": "normal_sprite:alpha/shiny/0903_sneasler_shiny.png",
+
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler.png#cosmetic_item-composter": "normal_sprite:regular/0903_sneasler_composter.png",
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler.png#cosmetic_item-composter,alpha": "normal_sprite:alpha/regular/0903_sneasler_composter.png",
+
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler_shiny.png#cosmetic_item-composter": "normal_sprite:shiny/0903_sneasler_composter_shiny.png",
+    "cobblemon:textures/pokemon/0903_sneasler/sneasler_shiny.png#cosmetic_item-composter,alpha": "normal_sprite:alpha/shiny/0903_sneasler_composter_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon.png": "normal_sprite:regular/0457_lumineon.png",
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon.png#alpha": "normal_sprite:alpha/regular/0457_lumineon.png",
+
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon_shiny.png": "normal_sprite:shiny/0457_lumineon_shiny.png",
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon_shiny.png#alpha": "normal_sprite:alpha/shiny/0457_lumineon_shiny.png",
+
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon.png#female": "normal_sprite:regular/0457_lumineon_female.png",
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon.png#female,alpha": "normal_sprite:alpha/regular/0457_lumineon_female.png",
+
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon_shiny.png#female": "normal_sprite:shiny/0457_lumineon_female_shiny.png",
+    "cobblemon:textures/pokemon/0457_lumineon/lumineon_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0457_lumineon_female_shiny.png"
+  }
+}

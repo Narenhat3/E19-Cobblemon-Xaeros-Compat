@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos.png": "normal_sprite:regular/1024_terapagos.png",
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos.png#alpha": "normal_sprite:alpha/regular/1024_terapagos.png",
+
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_shiny.png": "normal_sprite:shiny/1024_terapagos_shiny.png",
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_shiny.png#alpha": "normal_sprite:alpha/shiny/1024_terapagos_shiny.png",
+
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_stellar.png": "normal_sprite:regular/1024_terapagos_stellar.png",
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_stellar.png#alpha": "normal_sprite:alpha/regular/1024_terapagos_stellar.png",
+
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_stellar_shiny.png": "normal_sprite:shiny/1024_terapagos_stellar_shiny.png",
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_stellar_shiny.png#alpha": "normal_sprite:alpha/shiny/1024_terapagos_stellar_shiny.png",
+
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_terastal.png": "normal_sprite:regular/1024_terapagos_terastal.png",
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_terastal.png#alpha": "normal_sprite:alpha/regular/1024_terapagos_terastal.png",
+
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_terastal_shiny.png": "normal_sprite:shiny/1024_terapagos_terastal_shiny.png",
+    "cobblemon:textures/pokemon/1024_terapagos/terapagos_terastal_shiny.png#alpha": "normal_sprite:alpha/shiny/1024_terapagos_terastal_shiny.png"
+  }
+}

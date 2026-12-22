@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant.png": "normal_sprite:regular/0845_cramorant.png",
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant.png#alpha": "normal_sprite:alpha/regular/0845_cramorant.png",
+
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_shiny.png": "normal_sprite:shiny/0845_cramorant_shiny.png",
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_shiny.png#alpha": "normal_sprite:alpha/shiny/0845_cramorant_shiny.png",
+
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gorging.png": "normal_sprite:regular/0845_cramorant_gorging.png",
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gorging.png#alpha": "normal_sprite:alpha/regular/0845_cramorant_gorging.png",
+
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gorging_shiny.png": "normal_sprite:shiny/0845_cramorant_gorging_shiny.png",
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gorging_shiny.png#alpha": "normal_sprite:alpha/shiny/0845_cramorant_gorging_shiny.png",
+
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gulping.png": "normal_sprite:regular/0845_cramorant_gulping.png",
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gulping.png#alpha": "normal_sprite:alpha/regular/0845_cramorant_gulping.png",
+
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gulping_shiny.png": "normal_sprite:shiny/0845_cramorant_gulping_shiny.png",
+    "cobblemon:textures/pokemon/0845_cramorant/cramorant_gulping_shiny.png#alpha": "normal_sprite:alpha/shiny/0845_cramorant_gulping_shiny.png"
+  }
+}

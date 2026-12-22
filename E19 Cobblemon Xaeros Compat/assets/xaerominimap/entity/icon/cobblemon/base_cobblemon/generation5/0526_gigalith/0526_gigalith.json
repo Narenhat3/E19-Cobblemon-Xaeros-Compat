@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0526_gigalith/gigalith.png": "normal_sprite:regular/0526_gigalith.png",
+    "cobblemon:textures/pokemon/0526_gigalith/gigalith.png#alpha": "normal_sprite:alpha/regular/0526_gigalith.png",
+
+    "cobblemon:textures/pokemon/0526_gigalith/gigalith_shiny.png": "normal_sprite:shiny/0526_gigalith_shiny.png",
+    "cobblemon:textures/pokemon/0526_gigalith/gigalith_shiny.png#alpha": "normal_sprite:alpha/shiny/0526_gigalith_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0123_scyther/scyther.png": "normal_sprite:regular/0123_scyther.png",
+    "cobblemon:textures/pokemon/0123_scyther/scyther.png#alpha": "normal_sprite:alpha/regular/0123_scyther.png",
+
+    "cobblemon:textures/pokemon/0123_scyther/scyther_shiny.png": "normal_sprite:shiny/0123_scyther_shiny.png",
+    "cobblemon:textures/pokemon/0123_scyther/scyther_shiny.png#alpha": "normal_sprite:alpha/shiny/0123_scyther_shiny.png",
+
+    "cobblemon:textures/pokemon/0123_scyther/scyther.png#female": "normal_sprite:regular/0123_scyther_female.png",
+    "cobblemon:textures/pokemon/0123_scyther/scyther.png#female,alpha": "normal_sprite:alpha/regular/0123_scyther_female.png",
+
+    "cobblemon:textures/pokemon/0123_scyther/scyther_shiny.png#female": "normal_sprite:shiny/0123_scyther_female_shiny.png",
+    "cobblemon:textures/pokemon/0123_scyther/scyther_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0123_scyther_female_shiny.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet.png": "normal_sprite:regular/0935_charcadet.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet.png#alpha": "normal_sprite:alpha/regular/0935_charcadet.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny.png": "normal_sprite:shiny/0935_charcadet_shiny.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny.png#alpha": "normal_sprite:alpha/shiny/0935_charcadet_shiny.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_1.png": "normal_sprite:regular/0935_charcadet.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_1.png#alpha": "normal_sprite:alpha/regular/0935_charcadet.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_2.png": "normal_sprite:regular/0935_charcadet.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_2.png#alpha": "normal_sprite:alpha/regular/0935_charcadet.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_3.png": "normal_sprite:regular/0935_charcadet.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_3.png#alpha": "normal_sprite:alpha/regular/0935_charcadet.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_4.png": "normal_sprite:regular/0935_charcadet.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_4.png#alpha": "normal_sprite:alpha/regular/0935_charcadet.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_1.png": "normal_sprite:shiny/0935_charcadet_shiny.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_1.png#alpha": "normal_sprite:alpha/shiny/0935_charcadet_shiny.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_2.png": "normal_sprite:shiny/0935_charcadet_shiny.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_2.png#alpha": "normal_sprite:alpha/shiny/0935_charcadet_shiny.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_3.png": "normal_sprite:shiny/0935_charcadet_shiny.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_3.png#alpha": "normal_sprite:alpha/shiny/0935_charcadet_shiny.png",
+
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_4.png": "normal_sprite:shiny/0935_charcadet_shiny.png",
+    "cobblemon:textures/pokemon/0935_charcadet/charcadet_shiny_4.png#alpha": "normal_sprite:alpha/shiny/0935_charcadet_shiny.png"
+  }
+}

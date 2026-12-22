@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0231_phanpy/phanpy.png": "normal_sprite:regular/0231_phanpy.png",
+    "cobblemon:textures/pokemon/0231_phanpy/phanpy.png#alpha": "normal_sprite:alpha/regular/0231_phanpy.png",
+
+    "cobblemon:textures/pokemon/0231_phanpy/phanpy_shiny.png": "normal_sprite:shiny/0231_phanpy_shiny.png",
+    "cobblemon:textures/pokemon/0231_phanpy/phanpy_shiny.png#alpha": "normal_sprite:alpha/shiny/0231_phanpy_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0241_miltank/miltank.png": "normal_sprite:regular/0241_miltank.png",
+    "cobblemon:textures/pokemon/0241_miltank/miltank.png#alpha": "normal_sprite:alpha/regular/0241_miltank.png",
+
+    "cobblemon:textures/pokemon/0241_miltank/miltank_shiny.png": "normal_sprite:shiny/0241_miltank_shiny.png",
+    "cobblemon:textures/pokemon/0241_miltank/miltank_shiny.png#alpha": "normal_sprite:alpha/shiny/0241_miltank_shiny.png",
+
+    "cobblemon:textures/pokemon/0241_miltank/miltank_brown_mushroom.png": "normal_sprite:regular/0241_miltank_brown_mushroom.png",
+    "cobblemon:textures/pokemon/0241_miltank/miltank_brown_mushroom.png#alpha": "normal_sprite:alpha/regular/0241_miltank_brown_mushroom.png",
+
+    "cobblemon:textures/pokemon/0241_miltank/miltank_brown_mushroom_shiny.png": "normal_sprite:shiny/0241_miltank_brown_mushroom_shiny.png",
+    "cobblemon:textures/pokemon/0241_miltank/miltank_brown_mushroom_shiny.png#alpha": "normal_sprite:alpha/shiny/0241_miltank_brown_mushroom_shiny.png",
+
+    "cobblemon:textures/pokemon/0241_miltank/miltank_red_mushroom.png": "normal_sprite:regular/0241_miltank_red_mushroom.png",
+    "cobblemon:textures/pokemon/0241_miltank/miltank_red_mushroom.png#alpha": "normal_sprite:alpha/regular/0241_miltank_red_mushroom.png",
+
+    "cobblemon:textures/pokemon/0241_miltank/miltank_red_mushroom_shiny.png": "normal_sprite:shiny/0241_miltank_red_mushroom_shiny.png",
+    "cobblemon:textures/pokemon/0241_miltank/miltank_red_mushroom_shiny.png#alpha": "normal_sprite:alpha/shiny/0241_miltank_red_mushroom_shiny.png"
+  }
+}

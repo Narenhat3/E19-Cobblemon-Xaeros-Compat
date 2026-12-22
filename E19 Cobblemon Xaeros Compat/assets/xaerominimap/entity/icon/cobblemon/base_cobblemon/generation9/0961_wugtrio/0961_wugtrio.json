@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0961_wugtrio/wugtrio.png": "normal_sprite:regular/0961_wugtrio.png",
+    "cobblemon:textures/pokemon/0961_wugtrio/wugtrio.png#alpha": "normal_sprite:alpha/regular/0961_wugtrio.png",
+
+    "cobblemon:textures/pokemon/0961_wugtrio/wugtrio_shiny.png": "normal_sprite:shiny/0961_wugtrio_shiny.png",
+    "cobblemon:textures/pokemon/0961_wugtrio/wugtrio_shiny.png#alpha": "normal_sprite:alpha/shiny/0961_wugtrio_shiny.png"
+  }
+}

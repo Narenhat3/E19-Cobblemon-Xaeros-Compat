@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0223_remoraid/remoraid.png": "normal_sprite:regular/0223_remoraid.png",
+    "cobblemon:textures/pokemon/0223_remoraid/remoraid.png#alpha": "normal_sprite:alpha/regular/0223_remoraid.png",
+
+    "cobblemon:textures/pokemon/0223_remoraid/remoraid_shiny.png": "normal_sprite:shiny/0223_remoraid_shiny.png",
+    "cobblemon:textures/pokemon/0223_remoraid/remoraid_shiny.png#alpha": "normal_sprite:alpha/shiny/0223_remoraid_shiny.png"
+  }
+}

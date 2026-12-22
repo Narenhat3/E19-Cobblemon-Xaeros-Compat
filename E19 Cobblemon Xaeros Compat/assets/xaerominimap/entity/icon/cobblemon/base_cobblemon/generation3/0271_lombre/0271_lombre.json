@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0271_lombre/lombre.png": "normal_sprite:regular/0271_lombre.png",
+    "cobblemon:textures/pokemon/0271_lombre/lombre.png#alpha": "normal_sprite:alpha/regular/0271_lombre.png",
+
+    "cobblemon:textures/pokemon/0271_lombre/lombre_shiny.png": "normal_sprite:shiny/0271_lombre_shiny.png",
+    "cobblemon:textures/pokemon/0271_lombre/lombre_shiny.png#alpha": "normal_sprite:alpha/shiny/0271_lombre_shiny.png"
+  }
+}

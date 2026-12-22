@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0486_regigigas/regigigas.png": "normal_sprite:regular/0486_regigigas.png",
+    "cobblemon:textures/pokemon/0486_regigigas/regigigas.png#alpha": "normal_sprite:alpha/regular/0486_regigigas.png",
+
+    "cobblemon:textures/pokemon/0486_regigigas/regigigas_shiny.png": "normal_sprite:shiny/0486_regigigas_shiny.png",
+    "cobblemon:textures/pokemon/0486_regigigas/regigigas_shiny.png#alpha": "normal_sprite:alpha/shiny/0486_regigigas_shiny.png"
+  }
+}

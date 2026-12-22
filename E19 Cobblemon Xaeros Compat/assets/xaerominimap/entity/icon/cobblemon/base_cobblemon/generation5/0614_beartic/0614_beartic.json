@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0614_beartic/beartic.png": "normal_sprite:regular/0614_beartic.png",
+    "cobblemon:textures/pokemon/0614_beartic/beartic.png#alpha": "normal_sprite:alpha/regular/0614_beartic.png",
+
+    "cobblemon:textures/pokemon/0614_beartic/beartic_shiny.png": "normal_sprite:shiny/0614_beartic_shiny.png",
+    "cobblemon:textures/pokemon/0614_beartic/beartic_shiny.png#alpha": "normal_sprite:alpha/shiny/0614_beartic_shiny.png"
+  }
+}

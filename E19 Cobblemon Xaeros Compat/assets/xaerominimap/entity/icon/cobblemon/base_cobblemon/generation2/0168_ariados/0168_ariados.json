@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0168_ariados/ariados.png": "normal_sprite:regular/0168_ariados.png",
+    "cobblemon:textures/pokemon/0168_ariados/ariados.png#alpha": "normal_sprite:alpha/regular/0168_ariados.png",
+
+    "cobblemon:textures/pokemon/0168_ariados/ariados_shiny.png": "normal_sprite:shiny/0168_ariados_shiny.png",
+    "cobblemon:textures/pokemon/0168_ariados/ariados_shiny.png#alpha": "normal_sprite:alpha/shiny/0168_ariados_shiny.png"
+  }
+}

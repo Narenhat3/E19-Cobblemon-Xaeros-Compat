@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0151_mew/mew.png": "normal_sprite:regular/0151_mew.png",
+    "cobblemon:textures/pokemon/0151_mew/mew.png#alpha": "normal_sprite:alpha/regular/0151_mew.png",
+
+    "cobblemon:textures/pokemon/0151_mew/mew_shiny.png": "normal_sprite:shiny/0151_mew_shiny.png",
+    "cobblemon:textures/pokemon/0151_mew/mew_shiny.png#alpha": "normal_sprite:alpha/shiny/0151_mew_shiny.png"
+  }
+}

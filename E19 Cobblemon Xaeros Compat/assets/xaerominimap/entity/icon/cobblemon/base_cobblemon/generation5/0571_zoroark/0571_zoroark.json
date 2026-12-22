@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark.png": "normal_sprite:regular/0571_zoroark.png",
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark.png#alpha": "normal_sprite:alpha/regular/0571_zoroark.png",
+
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark_shiny.png": "normal_sprite:shiny/0571_zoroark_shiny.png",
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark_shiny.png#alpha": "normal_sprite:alpha/shiny/0571_zoroark_shiny.png",
+
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian.png": "normal_sprite:regular/0571_zoroark_hisuian.png",
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian.png#alpha": "normal_sprite:alpha/regular/0571_zoroark_hisuian.png",
+
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian_shiny.png": "normal_sprite:shiny/0571_zoroark_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0571_zoroark_hisuian_shiny.png"
+  }
+}

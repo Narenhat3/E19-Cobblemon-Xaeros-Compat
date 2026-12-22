@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0408_cranidos/cranidos.png": "normal_sprite:regular/0408_cranidos.png",
+    "cobblemon:textures/pokemon/0408_cranidos/cranidos.png#alpha": "normal_sprite:alpha/regular/0408_cranidos.png",
+
+    "cobblemon:textures/pokemon/0408_cranidos/cranidos_shiny.png": "normal_sprite:shiny/0408_cranidos_shiny.png",
+    "cobblemon:textures/pokemon/0408_cranidos/cranidos_shiny.png#alpha": "normal_sprite:alpha/shiny/0408_cranidos_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0448_lucario/lucario.png": "normal_sprite:regular/0448_lucario.png",
+    "cobblemon:textures/pokemon/0448_lucario/lucario.png#alpha": "normal_sprite:alpha/regular/0448_lucario.png",
+
+    "cobblemon:textures/pokemon/0448_lucario/lucario_shiny.png": "normal_sprite:shiny/0448_lucario_shiny.png",
+    "cobblemon:textures/pokemon/0448_lucario/lucario_shiny.png#alpha": "normal_sprite:alpha/shiny/0448_lucario_shiny.png",
+
+    "cobblemon:textures/pokemon/0448_lucario/lucario_mega.png": "normal_sprite:regular/0448_lucario_mega.png",
+    "cobblemon:textures/pokemon/0448_lucario/lucario_mega.png#alpha": "normal_sprite:alpha/regular/0448_lucario_mega.png",
+
+    "cobblemon:textures/pokemon/0448_lucario/lucario_mega_shiny.png": "normal_sprite:shiny/0448_lucario_mega_shiny.png",
+    "cobblemon:textures/pokemon/0448_lucario/lucario_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0448_lucario_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0448_lucario/lucario_megaz.png": "normal_sprite:regular/0448_lucario_megaz.png",
+    "cobblemon:textures/pokemon/0448_lucario/lucario_megaz.png#alpha": "normal_sprite:alpha/regular/0448_lucario_megaz.png",
+
+    "cobblemon:textures/pokemon/0448_lucario/lucario_megaz_shiny.png": "normal_sprite:shiny/0448_lucario_megaz_shiny.png",
+    "cobblemon:textures/pokemon/0448_lucario/lucario_megaz_shiny.png#alpha": "normal_sprite:alpha/shiny/0448_lucario_megaz_shiny.png"
+  }
+}

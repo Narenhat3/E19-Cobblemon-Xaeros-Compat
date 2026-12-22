@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa.png": "normal_sprite:regular/0720_hoopa.png",
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa.png#alpha": "normal_sprite:alpha/regular/0720_hoopa.png",
+
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_shiny.png": "normal_sprite:shiny/0720_hoopa_shiny.png",
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_shiny.png#alpha": "normal_sprite:alpha/shiny/0720_hoopa_shiny.png",
+
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_confined.png": "normal_sprite:regular/0720_hoopa.png",
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_confined.png#alpha": "normal_sprite:alpha/regular/0720_hoopa.png",
+
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_confined_shiny.png": "normal_sprite:shiny/0720_hoopa_shiny.png",
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_confined_shiny.png#alpha": "normal_sprite:alpha/shiny/0720_hoopa_shiny.png",
+
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_unbound.png": "normal_sprite:regular/0720_hoopa_unbound.png",
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_unbound.png#alpha": "normal_sprite:alpha/regular/0720_hoopa_unbound.png",
+
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_unbound_shiny.png": "normal_sprite:shiny/0720_hoopa_unbound_shiny.png",
+    "cobblemon:textures/pokemon/0720_hoopa/hoopa_unbound_shiny.png#alpha": "normal_sprite:alpha/shiny/0720_hoopa_unbound_shiny.png"
+  }
+}

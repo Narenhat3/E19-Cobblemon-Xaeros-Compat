@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0325_spoink/spoink.png": "normal_sprite:regular/0325_spoink.png",
+    "cobblemon:textures/pokemon/0325_spoink/spoink.png#alpha": "normal_sprite:alpha/regular/0325_spoink.png",
+
+    "cobblemon:textures/pokemon/0325_spoink/spoink_shiny.png": "normal_sprite:shiny/0325_spoink_shiny.png",
+    "cobblemon:textures/pokemon/0325_spoink/spoink_shiny.png#alpha": "normal_sprite:alpha/shiny/0325_spoink_shiny.png",
+
+    "cobblemon:textures/pokemon/0325_spoink/spoink.png#cosmetic_item-ender_pearl": "normal_sprite:regular/0325_spoink_ender.png",
+    "cobblemon:textures/pokemon/0325_spoink/spoink.png#cosmetic_item-ender_pearl,alpha": "normal_sprite:alpha/regular/0325_spoink_ender.png",
+
+    "cobblemon:textures/pokemon/0325_spoink/spoink_shiny.png#cosmetic_item-ender_pearl": "normal_sprite:shiny/0325_spoink_ender_shiny.png",
+    "cobblemon:textures/pokemon/0325_spoink/spoink_shiny.png#cosmetic_item-ender_pearl,alpha": "normal_sprite:alpha/shiny/0325_spoink_ender_shiny.png"
+  }
+}

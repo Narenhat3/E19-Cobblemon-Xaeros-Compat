@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0373_salamence/salamence.png": "normal_sprite:regular/0373_salamence.png",
+    "cobblemon:textures/pokemon/0373_salamence/salamence.png#alpha": "normal_sprite:alpha/regular/0373_salamence.png",
+
+    "cobblemon:textures/pokemon/0373_salamence/salamence_shiny.png": "normal_sprite:shiny/0373_salamence_shiny.png",
+    "cobblemon:textures/pokemon/0373_salamence/salamence_shiny.png#alpha": "normal_sprite:alpha/shiny/0373_salamence_shiny.png",
+
+    "cobblemon:textures/pokemon/0373_salamence/salamence_mega.png": "normal_sprite:regular/0373_salamence_mega.png",
+    "cobblemon:textures/pokemon/0373_salamence/salamence_mega.png#alpha": "normal_sprite:alpha/regular/0373_salamence_mega.png",
+
+    "cobblemon:textures/pokemon/0373_salamence/salamence_mega_shiny.png": "normal_sprite:shiny/0373_salamence_mega_shiny.png",
+    "cobblemon:textures/pokemon/0373_salamence/salamence_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0373_salamence_mega_shiny.png"
+  }
+}

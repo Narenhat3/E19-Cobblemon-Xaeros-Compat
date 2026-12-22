@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1023_ironcrown/ironcrown.png": "normal_sprite:regular/1023_ironcrown.png",
+    "cobblemon:textures/pokemon/1023_ironcrown/ironcrown.png#alpha": "normal_sprite:alpha/regular/1023_ironcrown.png",
+
+    "cobblemon:textures/pokemon/1023_ironcrown/ironcrown_shiny.png": "normal_sprite:shiny/1023_ironcrown_shiny.png",
+    "cobblemon:textures/pokemon/1023_ironcrown/ironcrown_shiny.png#alpha": "normal_sprite:alpha/shiny/1023_ironcrown_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0311_plusle/plusle.png": "normal_sprite:regular/0311_plusle.png",
+    "cobblemon:textures/pokemon/0311_plusle/plusle.png#alpha": "normal_sprite:alpha/regular/0311_plusle.png",
+
+    "cobblemon:textures/pokemon/0311_plusle/plusle_shiny.png": "normal_sprite:shiny/0311_plusle_shiny.png",
+    "cobblemon:textures/pokemon/0311_plusle/plusle_shiny.png#alpha": "normal_sprite:alpha/shiny/0311_plusle_shiny.png"
+  }
+}

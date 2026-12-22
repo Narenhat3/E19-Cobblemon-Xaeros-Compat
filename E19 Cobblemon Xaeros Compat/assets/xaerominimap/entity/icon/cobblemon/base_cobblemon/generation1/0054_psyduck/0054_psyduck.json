@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0054_psyduck/psyduck.png": "normal_sprite:regular/0054_psyduck.png",
+    "cobblemon:textures/pokemon/0054_psyduck/psyduck.png#alpha": "normal_sprite:alpha/regular/0054_psyduck.png",
+
+    "cobblemon:textures/pokemon/0054_psyduck/psyduck_shiny.png": "normal_sprite:shiny/0054_psyduck_shiny.png",
+    "cobblemon:textures/pokemon/0054_psyduck/psyduck_shiny.png#alpha": "normal_sprite:alpha/shiny/0054_psyduck_shiny.png"
+  }
+}

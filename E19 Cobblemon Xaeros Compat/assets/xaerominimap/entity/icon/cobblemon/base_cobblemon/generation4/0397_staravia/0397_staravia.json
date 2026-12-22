@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0397_staravia/staravia.png": "normal_sprite:regular/0397_staravia.png",
+    "cobblemon:textures/pokemon/0397_staravia/staravia.png#alpha": "normal_sprite:alpha/regular/0397_staravia.png",
+
+    "cobblemon:textures/pokemon/0397_staravia/staravia_shiny.png": "normal_sprite:shiny/0397_staravia_shiny.png",
+    "cobblemon:textures/pokemon/0397_staravia/staravia_shiny.png#alpha": "normal_sprite:alpha/shiny/0397_staravia_shiny.png",
+
+    "cobblemon:textures/pokemon/0397_staravia/staravia.png#female": "normal_sprite:regular/0397_staravia_female.png",
+    "cobblemon:textures/pokemon/0397_staravia/staravia.png#female,alpha": "normal_sprite:alpha/regular/0397_staravia_female.png",
+
+    "cobblemon:textures/pokemon/0397_staravia/staravia_shiny.png#female": "normal_sprite:shiny/0397_staravia_female_shiny.png",
+    "cobblemon:textures/pokemon/0397_staravia/staravia_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0397_staravia_female_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0842_appletun/appletun.png": "normal_sprite:regular/0842_appletun.png",
+    "cobblemon:textures/pokemon/0842_appletun/appletun.png#alpha": "normal_sprite:alpha/regular/0842_appletun.png",
+
+    "cobblemon:textures/pokemon/0842_appletun/appletun_shiny.png": "normal_sprite:shiny/0842_appletun_shiny.png",
+    "cobblemon:textures/pokemon/0842_appletun/appletun_shiny.png#alpha": "normal_sprite:alpha/shiny/0842_appletun_shiny.png",
+
+    "cobblemon:textures/pokemon/0842_appletun/appletun_gigantamax.png": "normal_sprite:regular/0842_appletun_gigantamax.png",
+    "cobblemon:textures/pokemon/0842_appletun/appletun_gigantamax.png#alpha": "normal_sprite:alpha/regular/0842_appletun_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0842_appletun/appletun_gigantamax_shiny.png": "normal_sprite:shiny/0842_appletun_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0842_appletun/appletun_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0842_appletun_gigantamax_shiny.png"
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png": "normal_sprite:regular/1000_gholdengo.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#alpha": "normal_sprite:alpha/regular/1000_gholdengo.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png": "normal_sprite:shiny/1000_gholdengo_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#alpha": "normal_sprite:alpha/shiny/1000_gholdengo_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest": "normal_sprite:regular/1000_gholdengo_black.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest": "normal_sprite:shiny/1000_gholdengo_black_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_black_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_black_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_black_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_black_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_black_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_black_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_black_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_black_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_black_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#black-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_black_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_black_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#black-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_black_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest": "normal_sprite:regular/1000_gholdengo_blue.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest": "normal_sprite:shiny/1000_gholdengo_blue_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_blue_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_blue_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_blue_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#blue-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_blue_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_blue_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#blue-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_blue_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest": "normal_sprite:regular/1000_gholdengo_green.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest": "normal_sprite:shiny/1000_gholdengo_green_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_green_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_green_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_green_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_green_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_green_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_green_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_green_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_green_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_green_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#green-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_green_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_green_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#green-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_green_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-full": "normal_sprite:regular/1000_gholdengo_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest": "normal_sprite:regular/1000_gholdengo_pink.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest": "normal_sprite:shiny/1000_gholdengo_pink_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_pink_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_pink_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_pink_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#pink-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_pink_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_pink_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#pink-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_pink_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest": "normal_sprite:regular/1000_gholdengo_red.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest": "normal_sprite:shiny/1000_gholdengo_red_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_red_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_red_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_red_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_red_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_red_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_red_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_red_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_red_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_red_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#red-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_red_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_red_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#red-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_red_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest": "normal_sprite:regular/1000_gholdengo_white.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest": "normal_sprite:shiny/1000_gholdengo_white_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_white_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_white_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_white_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_white_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_white_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_white_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_white_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_white_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_white_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#white-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_white_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_white_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#white-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_white_netherite_stage7_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest": "normal_sprite:regular/1000_gholdengo_yellow.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest": "normal_sprite:shiny/1000_gholdengo_yellow_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-full": "normal_sprite:regular/1000_gholdengo_yellow_netherite_full.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_full.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-full": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_full_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-full,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_full_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage1": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage1.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage1.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage1": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage1_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage1,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage1_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage2": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage2.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage2.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage2": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage2_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage2,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage2_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage3": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage3.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage3.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage3": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage3_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage3,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage3_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage4": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage4.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage4.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage4": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage4_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage4,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage4_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage5": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage5.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage5.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage5": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage5_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage5,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage5_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage6": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage6.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage6.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage6": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage6_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage6,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage6_shiny.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage7": "normal_sprite:regular/1000_gholdengo_yellow_netherite_stage7.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo.png#yellow-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/regular/1000_gholdengo_yellow_netherite_stage7.png",
+
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage7": "normal_sprite:shiny/1000_gholdengo_yellow_netherite_stage7_shiny.png",
+    "cobblemon:textures/pokemon/1000_gholdengo/gholdengo_shiny.png#yellow-gilded-chest,netherite-coating-stage7,alpha": "normal_sprite:alpha/shiny/1000_gholdengo_yellow_netherite_stage7_shiny.png"
+  }
+}

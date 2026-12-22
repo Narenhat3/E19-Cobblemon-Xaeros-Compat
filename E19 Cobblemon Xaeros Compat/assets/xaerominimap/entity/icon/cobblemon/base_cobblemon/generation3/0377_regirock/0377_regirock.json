@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0377_regirock/regirock.png": "normal_sprite:regular/0377_regirock.png",
+    "cobblemon:textures/pokemon/0377_regirock/regirock.png#alpha": "normal_sprite:alpha/regular/0377_regirock.png",
+
+    "cobblemon:textures/pokemon/0377_regirock/regirock_shiny.png": "normal_sprite:shiny/0377_regirock_shiny.png",
+    "cobblemon:textures/pokemon/0377_regirock/regirock_shiny.png#alpha": "normal_sprite:alpha/shiny/0377_regirock_shiny.png"
+  }
+}

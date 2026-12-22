@@ -1,0 +1,57 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon.png": "normal_sprite:regular/1017_ogerpon_teal.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_teal.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_shiny.png": "normal_sprite:shiny/1017_ogerpon_teal_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_teal_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone.png": "normal_sprite:regular/1017_ogerpon_cornerstone.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_cornerstone.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone_shiny.png": "normal_sprite:shiny/1017_ogerpon_cornerstone_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_cornerstone_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone_terastallizes.png": "normal_sprite:regular/1017_ogerpon_cornerstone_terastallizes.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone_terastallizes.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_cornerstone_terastallizes.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone_terastallizes_shiny.png": "normal_sprite:shiny/1017_ogerpon_cornerstone_terastallizes_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_cornerstone_terastallizes_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_cornerstone_terastallizes_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame.png": "normal_sprite:regular/1017_ogerpon_hearthflame.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_hearthflame.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame_shiny.png": "normal_sprite:shiny/1017_ogerpon_hearthflame_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_hearthflame_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame_terastallizes.png": "normal_sprite:regular/1017_ogerpon_hearthflame_terastallizes.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame_terastallizes.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_hearthflame_terastallizes.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame_terastallizes_shiny.png": "normal_sprite:shiny/1017_ogerpon_hearthflame_terastallizes_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_hearthflame_terastallizes_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_hearthflame_terastallizes_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal.png": "normal_sprite:regular/1017_ogerpon_teal.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_teal.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal_shiny.png": "normal_sprite:shiny/1017_ogerpon_teal_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_teal_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal_terastallizes.png": "normal_sprite:regular/1017_ogerpon_teal_terastallizes.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal_terastallizes.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_teal_terastallizes.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal_terastallizes_shiny.png": "normal_sprite:shiny/1017_ogerpon_teal_terastallizes_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_teal_terastallizes_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_teal_terastallizes_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring.png": "normal_sprite:regular/1017_ogerpon_wellspring.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_wellspring.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring_shiny.png": "normal_sprite:shiny/1017_ogerpon_wellspring_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_wellspring_shiny.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring_terastallizes.png": "normal_sprite:regular/1017_ogerpon_wellspring_terastallizes.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring_terastallizes.png#alpha": "normal_sprite:alpha/regular/1017_ogerpon_wellspring_terastallizes.png",
+
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring_terastallizes_shiny.png": "normal_sprite:shiny/1017_ogerpon_wellspring_terastallizes_shiny.png",
+    "cobblemon:textures/pokemon/1017_ogerpon/ogerpon_wellspring_terastallizes_shiny.png#alpha": "normal_sprite:alpha/shiny/1017_ogerpon_wellspring_terastallizes_shiny.png"
+  }
+}

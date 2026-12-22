@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro.png": "normal_sprite:regular/0675_pangoro.png",
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro.png#alpha": "normal_sprite:alpha/regular/0675_pangoro.png",
+
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro_shiny.png": "normal_sprite:shiny/0675_pangoro_shiny.png",
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro_shiny.png#alpha": "normal_sprite:alpha/shiny/0675_pangoro_shiny.png",
+
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro.png#cosmetic_item-black_glasses": "normal_sprite:regular/0675_pangoro_black_glasses.png",
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/regular/0675_pangoro_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro_shiny.png#cosmetic_item-black_glasses": "normal_sprite:shiny/0675_pangoro_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0675_pangoro/pangoro_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/shiny/0675_pangoro_black_glasses_shiny.png"
+  }
+}

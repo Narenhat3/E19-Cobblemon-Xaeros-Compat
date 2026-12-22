@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute.png": "normal_sprite:regular/0102_exeggcute.png",
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute.png#alpha": "normal_sprite:alpha/regular/0102_exeggcute.png",
+
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute_shiny.png": "normal_sprite:shiny/0102_exeggcute_shiny.png",
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute_shiny.png#alpha": "normal_sprite:alpha/shiny/0102_exeggcute_shiny.png",
+
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute_alola_bias.png": "normal_sprite:regular/0102_exeggcute_alola_bias.png",
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute_alola_bias.png#alpha": "normal_sprite:alpha/regular/0102_exeggcute_alola_bias.png",
+
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute_alola_bias_shiny.png": "normal_sprite:shiny/0102_exeggcute_alola_bias_shiny.png",
+    "cobblemon:textures/pokemon/0102_exeggcute/exeggcute_alola_bias_shiny.png#alpha": "normal_sprite:alpha/shiny/0102_exeggcute_alola_bias_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0543_venipede/venipede.png": "normal_sprite:regular/0543_venipede.png",
+    "cobblemon:textures/pokemon/0543_venipede/venipede.png#alpha": "normal_sprite:alpha/regular/0543_venipede.png",
+
+    "cobblemon:textures/pokemon/0543_venipede/venipede_shiny.png": "normal_sprite:shiny/0543_venipede_shiny.png",
+    "cobblemon:textures/pokemon/0543_venipede/venipede_shiny.png#alpha": "normal_sprite:alpha/shiny/0543_venipede_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0485_heatran/heatran.png": "normal_sprite:regular/0485_heatran.png",
+    "cobblemon:textures/pokemon/0485_heatran/heatran.png#alpha": "normal_sprite:alpha/regular/0485_heatran.png",
+
+    "cobblemon:textures/pokemon/0485_heatran/heatran_shiny.png": "normal_sprite:shiny/0485_heatran_shiny.png",
+    "cobblemon:textures/pokemon/0485_heatran/heatran_shiny.png#alpha": "normal_sprite:alpha/shiny/0485_heatran_shiny.png",
+
+    "cobblemon:textures/pokemon/0485_heatran/heatran_mega.png": "normal_sprite:regular/0485_heatran_mega.png",
+    "cobblemon:textures/pokemon/0485_heatran/heatran_mega.png#alpha": "normal_sprite:alpha/regular/0485_heatran_mega.png",
+
+    "cobblemon:textures/pokemon/0485_heatran/heatran_mega_shiny.png": "normal_sprite:shiny/0485_heatran_mega_shiny.png",
+    "cobblemon:textures/pokemon/0485_heatran/heatran_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0485_heatran_mega_shiny.png"
+  }
+}

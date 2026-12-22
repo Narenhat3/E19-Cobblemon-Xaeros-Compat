@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0966_revavroom/revavroom.png": "normal_sprite:regular/0966_revavroom.png",
+    "cobblemon:textures/pokemon/0966_revavroom/revavroom.png#alpha": "normal_sprite:alpha/regular/0966_revavroom.png",
+
+    "cobblemon:textures/pokemon/0966_revavroom/revavroom_shiny.png": "normal_sprite:shiny/0966_revavroom_shiny.png",
+    "cobblemon:textures/pokemon/0966_revavroom/revavroom_shiny.png#alpha": "normal_sprite:alpha/shiny/0966_revavroom_shiny.png"
+  }
+}

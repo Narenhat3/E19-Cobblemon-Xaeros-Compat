@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0366_clamperl/clamperl.png": "normal_sprite:regular/0366_clamperl.png",
+    "cobblemon:textures/pokemon/0366_clamperl/clamperl.png#alpha": "normal_sprite:alpha/regular/0366_clamperl.png",
+
+    "cobblemon:textures/pokemon/0366_clamperl/clamperl_shiny.png": "normal_sprite:shiny/0366_clamperl_shiny.png",
+    "cobblemon:textures/pokemon/0366_clamperl/clamperl_shiny.png#alpha": "normal_sprite:alpha/shiny/0366_clamperl_shiny.png"
+  }
+}

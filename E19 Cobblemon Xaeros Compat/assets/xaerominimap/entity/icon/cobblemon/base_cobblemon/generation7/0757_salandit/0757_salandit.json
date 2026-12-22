@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0757_salandit/salandit.png": "normal_sprite:regular/0757_salandit.png",
+    "cobblemon:textures/pokemon/0757_salandit/salandit.png#alpha": "normal_sprite:alpha/regular/0757_salandit.png",
+
+    "cobblemon:textures/pokemon/0757_salandit/salandit_shiny.png": "normal_sprite:shiny/0757_salandit_shiny.png",
+    "cobblemon:textures/pokemon/0757_salandit/salandit_shiny.png#alpha": "normal_sprite:alpha/shiny/0757_salandit_shiny.png",
+
+    "cobblemon:textures/pokemon/0757_salandit/salandit.png#female": "normal_sprite:regular/0757_salandit_female.png",
+    "cobblemon:textures/pokemon/0757_salandit/salandit.png#female,alpha": "normal_sprite:alpha/regular/0757_salandit_female.png",
+
+    "cobblemon:textures/pokemon/0757_salandit/salandit_shiny.png#female": "normal_sprite:shiny/0757_salandit_female_shiny.png",
+    "cobblemon:textures/pokemon/0757_salandit/salandit_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0757_salandit_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0757_salandit/salandit.png#male": "normal_sprite:regular/0757_salandit_male.png",
+    "cobblemon:textures/pokemon/0757_salandit/salandit.png#male,alpha": "normal_sprite:alpha/regular/0757_salandit_male.png",
+
+    "cobblemon:textures/pokemon/0757_salandit/salandit_shiny.png#male": "normal_sprite:shiny/0757_salandit_male_shiny.png",
+    "cobblemon:textures/pokemon/0757_salandit/salandit_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0757_salandit_male_shiny.png"
+  }
+}

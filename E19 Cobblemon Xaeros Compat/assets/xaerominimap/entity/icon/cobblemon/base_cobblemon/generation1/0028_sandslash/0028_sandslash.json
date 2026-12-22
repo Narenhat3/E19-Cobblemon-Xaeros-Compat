@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash.png": "normal_sprite:regular/0028_sandslash.png",
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash.png#alpha": "normal_sprite:alpha/regular/0028_sandslash.png",
+
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash_shiny.png": "normal_sprite:shiny/0028_sandslash_shiny.png",
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash_shiny.png#alpha": "normal_sprite:alpha/shiny/0028_sandslash_shiny.png",
+
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash_alolan.png": "normal_sprite:regular/0028_sandslash_alolan.png",
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash_alolan.png#alpha": "normal_sprite:alpha/regular/0028_sandslash_alolan.png",
+
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash_alolan_shiny.png": "normal_sprite:shiny/0028_sandslash_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0028_sandslash/sandslash_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0028_sandslash_alolan_shiny.png"
+  }
+}

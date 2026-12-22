@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0255_torchic/torchic.png": "normal_sprite:regular/0255_torchic.png",
+    "cobblemon:textures/pokemon/0255_torchic/torchic.png#alpha": "normal_sprite:alpha/regular/0255_torchic.png",
+
+    "cobblemon:textures/pokemon/0255_torchic/torchic_shiny.png": "normal_sprite:shiny/0255_torchic_shiny.png",
+    "cobblemon:textures/pokemon/0255_torchic/torchic_shiny.png#alpha": "normal_sprite:alpha/shiny/0255_torchic_shiny.png",
+
+    "cobblemon:textures/pokemon/0255_torchic/torchic.png#female": "normal_sprite:regular/0255_torchic_female.png",
+    "cobblemon:textures/pokemon/0255_torchic/torchic.png#female,alpha": "normal_sprite:alpha/regular/0255_torchic_female.png",
+
+    "cobblemon:textures/pokemon/0255_torchic/torchic_shiny.png#female": "normal_sprite:shiny/0255_torchic_female_shiny.png",
+    "cobblemon:textures/pokemon/0255_torchic/torchic_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0255_torchic_female_shiny.png"
+  }
+}

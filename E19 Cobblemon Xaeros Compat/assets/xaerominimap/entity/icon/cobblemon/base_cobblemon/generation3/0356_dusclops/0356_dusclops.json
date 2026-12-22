@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0356_dusclops/dusclops.png": "normal_sprite:regular/0356_dusclops.png",
+    "cobblemon:textures/pokemon/0356_dusclops/dusclops.png#alpha": "normal_sprite:alpha/regular/0356_dusclops.png",
+
+    "cobblemon:textures/pokemon/0356_dusclops/dusclops_shiny.png": "normal_sprite:shiny/0356_dusclops_shiny.png",
+    "cobblemon:textures/pokemon/0356_dusclops/dusclops_shiny.png#alpha": "normal_sprite:alpha/shiny/0356_dusclops_shiny.png"
+  }
+}

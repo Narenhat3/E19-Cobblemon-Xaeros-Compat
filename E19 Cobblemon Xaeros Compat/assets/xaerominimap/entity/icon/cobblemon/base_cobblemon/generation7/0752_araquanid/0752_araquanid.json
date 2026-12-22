@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0752_araquanid/araquanid.png": "normal_sprite:regular/0752_araquanid.png",
+    "cobblemon:textures/pokemon/0752_araquanid/araquanid.png#alpha": "normal_sprite:alpha/regular/0752_araquanid.png",
+
+    "cobblemon:textures/pokemon/0752_araquanid/araquanid_shiny.png": "normal_sprite:shiny/0752_araquanid_shiny.png",
+    "cobblemon:textures/pokemon/0752_araquanid/araquanid_shiny.png#alpha": "normal_sprite:alpha/shiny/0752_araquanid_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0810_grookey/grookey.png": "normal_sprite:regular/0810_grookey.png",
+    "cobblemon:textures/pokemon/0810_grookey/grookey.png#alpha": "normal_sprite:alpha/regular/0810_grookey.png",
+
+    "cobblemon:textures/pokemon/0810_grookey/grookey_shiny.png": "normal_sprite:shiny/0810_grookey_shiny.png",
+    "cobblemon:textures/pokemon/0810_grookey/grookey_shiny.png#alpha": "normal_sprite:alpha/shiny/0810_grookey_shiny.png"
+  }
+}

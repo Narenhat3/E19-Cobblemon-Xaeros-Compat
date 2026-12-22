@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0685_slurpuff/slurpuff.png": "normal_sprite:regular/0685_slurpuff.png",
+    "cobblemon:textures/pokemon/0685_slurpuff/slurpuff.png#alpha": "normal_sprite:alpha/regular/0685_slurpuff.png",
+
+    "cobblemon:textures/pokemon/0685_slurpuff/slurpuff_shiny.png": "normal_sprite:shiny/0685_slurpuff_shiny.png",
+    "cobblemon:textures/pokemon/0685_slurpuff/slurpuff_shiny.png#alpha": "normal_sprite:alpha/shiny/0685_slurpuff_shiny.png"
+  }
+}

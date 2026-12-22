@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0414_mothim/mothim.png": "normal_sprite:regular/0414_mothim.png",
+    "cobblemon:textures/pokemon/0414_mothim/mothim.png#alpha": "normal_sprite:alpha/regular/0414_mothim.png",
+
+    "cobblemon:textures/pokemon/0414_mothim/mothim_shiny.png": "normal_sprite:shiny/0414_mothim_shiny.png",
+    "cobblemon:textures/pokemon/0414_mothim/mothim_shiny.png#alpha": "normal_sprite:alpha/shiny/0414_mothim_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0289_slaking/slaking.png": "normal_sprite:regular/0289_slaking.png",
+    "cobblemon:textures/pokemon/0289_slaking/slaking.png#alpha": "normal_sprite:alpha/regular/0289_slaking.png",
+
+    "cobblemon:textures/pokemon/0289_slaking/slaking_shiny.png": "normal_sprite:shiny/0289_slaking_shiny.png",
+    "cobblemon:textures/pokemon/0289_slaking/slaking_shiny.png#alpha": "normal_sprite:alpha/shiny/0289_slaking_shiny.png"
+  }
+}

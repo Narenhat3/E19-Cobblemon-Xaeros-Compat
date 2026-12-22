@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil.png": "normal_sprite:regular/0155_cyndaquil.png",
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil.png#alpha": "normal_sprite:alpha/regular/0155_cyndaquil.png",
+
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil_shiny.png": "normal_sprite:shiny/0155_cyndaquil_shiny.png",
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil_shiny.png#alpha": "normal_sprite:alpha/shiny/0155_cyndaquil_shiny.png",
+
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil.png#region-bias-hisui": "normal_sprite:regular/0155_cyndaquil_hisui_bias.png",
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil.png#region-bias-hisui,alpha": "normal_sprite:alpha/regular/0155_cyndaquil_hisui_bias.png",
+
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil_shiny.png#region-bias-hisui": "normal_sprite:shiny/0155_cyndaquil_hisui_bias_shiny.png",
+    "cobblemon:textures/pokemon/0155_cyndaquil/cyndaquil_shiny.png#region-bias-hisui,alpha": "normal_sprite:alpha/shiny/0155_cyndaquil_hisui_bias_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0562_yamask/yamask.png": "normal_sprite:regular/0562_yamask.png",
+    "cobblemon:textures/pokemon/0562_yamask/yamask.png#alpha": "normal_sprite:alpha/regular/0562_yamask.png",
+
+    "cobblemon:textures/pokemon/0562_yamask/yamask_shiny.png": "normal_sprite:shiny/0562_yamask_shiny.png",
+    "cobblemon:textures/pokemon/0562_yamask/yamask_shiny.png#alpha": "normal_sprite:alpha/shiny/0562_yamask_shiny.png",
+
+    "cobblemon:textures/pokemon/0562_yamask/yamask_galarian.png": "normal_sprite:regular/0562_yamask_galarian.png",
+    "cobblemon:textures/pokemon/0562_yamask/yamask_galarian.png#alpha": "normal_sprite:alpha/regular/0562_yamask_galarian.png",
+
+    "cobblemon:textures/pokemon/0562_yamask/yamask_galarian_shiny.png": "normal_sprite:shiny/0562_yamask_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0562_yamask/yamask_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0562_yamask_galarian_shiny.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-blue": "normal_sprite:regular/0669_flabebe_blue.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-blue,alpha": "normal_sprite:alpha/regular/0669_flabebe_blue.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-blue": "normal_sprite:shiny/0669_flabebe_blue_shiny.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-blue,alpha": "normal_sprite:alpha/shiny/0669_flabebe_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-orange": "normal_sprite:regular/0669_flabebe_orange.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-orange,alpha": "normal_sprite:alpha/regular/0669_flabebe_orange.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-orange": "normal_sprite:shiny/0669_flabebe_orange_shiny.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-orange,alpha": "normal_sprite:alpha/shiny/0669_flabebe_orange_shiny.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-pink": "normal_sprite:regular/0669_flabebe_pink.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-pink,alpha": "normal_sprite:alpha/regular/0669_flabebe_pink.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-pink": "normal_sprite:shiny/0669_flabebe_pink_shiny.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-pink,alpha": "normal_sprite:alpha/shiny/0669_flabebe_pink_shiny.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-red": "normal_sprite:regular/0669_flabebe_red.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-red,alpha": "normal_sprite:alpha/regular/0669_flabebe_red.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-red": "normal_sprite:shiny/0669_flabebe_red_shiny.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-red,alpha": "normal_sprite:alpha/shiny/0669_flabebe_red_shiny.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-white": "normal_sprite:regular/0669_flabebe_white.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-white,alpha": "normal_sprite:alpha/regular/0669_flabebe_white.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-white": "normal_sprite:shiny/0669_flabebe_white_shiny.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-white,alpha": "normal_sprite:alpha/shiny/0669_flabebe_white_shiny.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-yellow": "normal_sprite:regular/0669_flabebe_yellow.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe.png#flower-yellow,alpha": "normal_sprite:alpha/regular/0669_flabebe_yellow.png",
+
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-yellow": "normal_sprite:shiny/0669_flabebe_yellow_shiny.png",
+    "cobblemon:textures/pokemon/0669_flabebe/flabebe_shiny.png#flower-yellow,alpha": "normal_sprite:alpha/shiny/0669_flabebe_yellow_shiny.png"
+  }
+}

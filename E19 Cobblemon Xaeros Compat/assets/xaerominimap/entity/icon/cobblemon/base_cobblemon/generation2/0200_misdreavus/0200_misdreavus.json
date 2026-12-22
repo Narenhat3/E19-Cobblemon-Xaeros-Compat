@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0200_misdreavus/misdreavus.png": "normal_sprite:regular/0200_misdreavus.png",
+    "cobblemon:textures/pokemon/0200_misdreavus/misdreavus.png#alpha": "normal_sprite:alpha/regular/0200_misdreavus.png",
+
+    "cobblemon:textures/pokemon/0200_misdreavus/misdreavus_shiny.png": "normal_sprite:shiny/0200_misdreavus_shiny.png",
+    "cobblemon:textures/pokemon/0200_misdreavus/misdreavus_shiny.png#alpha": "normal_sprite:alpha/shiny/0200_misdreavus_shiny.png"
+  }
+}

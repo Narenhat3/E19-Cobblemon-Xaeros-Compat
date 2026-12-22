@@ -1,0 +1,387 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp.png": "normal_sprite:regular/0129_magikarp.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp.png#alpha": "normal_sprite:alpha/regular/0129_magikarp.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_shiny.png": "normal_sprite:shiny/0129_magikarp_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp.png#female": "normal_sprite:regular/0129_magikarp_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_shiny.png#female": "normal_sprite:shiny/0129_magikarp_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes.png": "normal_sprite:regular/0129_magikarp_apricot_stripes.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_apricot_stripes.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes_shiny.png": "normal_sprite:shiny/0129_magikarp_apricot_stripes_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_apricot_stripes_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes.png#female": "normal_sprite:regular/0129_magikarp_apricot_stripes_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_apricot_stripes_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes_shiny.png#female": "normal_sprite:shiny/0129_magikarp_apricot_stripes_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_stripes_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_apricot_stripes_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger.png": "normal_sprite:regular/0129_magikarp_apricot_tiger.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_apricot_tiger.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger_shiny.png": "normal_sprite:shiny/0129_magikarp_apricot_tiger_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_apricot_tiger_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger.png#female": "normal_sprite:regular/0129_magikarp_apricot_tiger_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_apricot_tiger_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger_shiny.png#female": "normal_sprite:shiny/0129_magikarp_apricot_tiger_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_tiger_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_apricot_tiger_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra.png": "normal_sprite:regular/0129_magikarp_apricot_zebra.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_apricot_zebra.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra_shiny.png": "normal_sprite:shiny/0129_magikarp_apricot_zebra_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_apricot_zebra_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra.png#female": "normal_sprite:regular/0129_magikarp_apricot_zebra_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_apricot_zebra_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra_shiny.png#female": "normal_sprite:shiny/0129_magikarp_apricot_zebra_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_apricot_zebra_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_apricot_zebra_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead.png": "normal_sprite:regular/0129_magikarp_black_forehead.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_black_forehead.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead_shiny.png": "normal_sprite:shiny/0129_magikarp_black_forehead_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_black_forehead_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead.png#female": "normal_sprite:regular/0129_magikarp_black_forehead_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_black_forehead_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead_shiny.png#female": "normal_sprite:shiny/0129_magikarp_black_forehead_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_forehead_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_black_forehead_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask.png": "normal_sprite:regular/0129_magikarp_black_mask.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_black_mask.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask_shiny.png": "normal_sprite:shiny/0129_magikarp_black_mask_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_black_mask_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask.png#female": "normal_sprite:regular/0129_magikarp_black_mask_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_black_mask_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask_shiny.png#female": "normal_sprite:shiny/0129_magikarp_black_mask_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_black_mask_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_black_mask_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops.png": "normal_sprite:regular/0129_magikarp_blue_raindrops.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_blue_raindrops.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops_shiny.png": "normal_sprite:shiny/0129_magikarp_blue_raindrops_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_blue_raindrops_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops.png#female": "normal_sprite:regular/0129_magikarp_blue_raindrops_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_blue_raindrops_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops_shiny.png#female": "normal_sprite:shiny/0129_magikarp_blue_raindrops_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_raindrops_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_blue_raindrops_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy.png": "normal_sprite:regular/0129_magikarp_blue_saucy.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_blue_saucy.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy_shiny.png": "normal_sprite:shiny/0129_magikarp_blue_saucy_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_blue_saucy_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy.png#female": "normal_sprite:regular/0129_magikarp_blue_saucy_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_blue_saucy_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy_shiny.png#female": "normal_sprite:shiny/0129_magikarp_blue_saucy_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_blue_saucy_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_blue_saucy_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes.png": "normal_sprite:regular/0129_magikarp_brown_stripes.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_brown_stripes.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes_shiny.png": "normal_sprite:shiny/0129_magikarp_brown_stripes_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_brown_stripes_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes.png#female": "normal_sprite:regular/0129_magikarp_brown_stripes_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_brown_stripes_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes_shiny.png#female": "normal_sprite:shiny/0129_magikarp_brown_stripes_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_stripes_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_brown_stripes_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger.png": "normal_sprite:regular/0129_magikarp_brown_tiger.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_brown_tiger.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger_shiny.png": "normal_sprite:shiny/0129_magikarp_brown_tiger_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_brown_tiger_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger.png#female": "normal_sprite:regular/0129_magikarp_brown_tiger_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_brown_tiger_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger_shiny.png#female": "normal_sprite:shiny/0129_magikarp_brown_tiger_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_tiger_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_brown_tiger_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra.png": "normal_sprite:regular/0129_magikarp_brown_zebra.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_brown_zebra.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra_shiny.png": "normal_sprite:shiny/0129_magikarp_brown_zebra_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_brown_zebra_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra.png#female": "normal_sprite:regular/0129_magikarp_brown_zebra_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_brown_zebra_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra_shiny.png#female": "normal_sprite:shiny/0129_magikarp_brown_zebra_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_brown_zebra_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_brown_zebra_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold.png": "normal_sprite:regular/0129_magikarp_calico_4.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_4.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold_shiny.png": "normal_sprite:shiny/0129_magikarp_calico_4_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_4_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold.png#female": "normal_sprite:regular/0129_magikarp_calico_4_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_4_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold_shiny.png#female": "normal_sprite:shiny/0129_magikarp_calico_4_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_gold_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_4_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white.png": "normal_sprite:regular/0129_magikarp_calico_1.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_1.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_shiny.png": "normal_sprite:shiny/0129_magikarp_calico_1_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_1_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white.png#female": "normal_sprite:regular/0129_magikarp_calico_1_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_1_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_shiny.png#female": "normal_sprite:shiny/0129_magikarp_calico_1_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_1_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black.png": "normal_sprite:regular/0129_magikarp_calico_2.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_2.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black_shiny.png": "normal_sprite:shiny/0129_magikarp_calico_2_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_2_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black.png#female": "normal_sprite:regular/0129_magikarp_calico_2_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_2_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black_shiny.png#female": "normal_sprite:shiny/0129_magikarp_calico_2_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_orange_white_black_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_2_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange.png": "normal_sprite:regular/0129_magikarp_calico_3.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_3.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange_shiny.png": "normal_sprite:shiny/0129_magikarp_calico_3_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_3_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange.png#female": "normal_sprite:regular/0129_magikarp_calico_3_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_calico_3_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange_shiny.png#female": "normal_sprite:shiny/0129_magikarp_calico_3_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_calico_white_orange_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_calico_3_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles.png": "normal_sprite:regular/0129_magikarp_gray_bubbles.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_gray_bubbles.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles_shiny.png": "normal_sprite:shiny/0129_magikarp_gray_bubbles_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_gray_bubbles_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles.png#female": "normal_sprite:regular/0129_magikarp_gray_bubbles_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_gray_bubbles_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles_shiny.png#female": "normal_sprite:shiny/0129_magikarp_gray_bubbles_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_bubbles_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_gray_bubbles_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds.png": "normal_sprite:regular/0129_magikarp_gray_diamonds.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_gray_diamonds.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds_shiny.png": "normal_sprite:shiny/0129_magikarp_gray_diamonds_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_gray_diamonds_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds.png#female": "normal_sprite:regular/0129_magikarp_gray_diamonds_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_gray_diamonds_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds_shiny.png#female": "normal_sprite:shiny/0129_magikarp_gray_diamonds_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_diamonds_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_gray_diamonds_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches.png": "normal_sprite:regular/0129_magikarp_gray_patches.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_gray_patches.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches_shiny.png": "normal_sprite:shiny/0129_magikarp_gray_patches_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_gray_patches_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches.png#female": "normal_sprite:regular/0129_magikarp_gray_patches_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_gray_patches_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches_shiny.png#female": "normal_sprite:shiny/0129_magikarp_gray_patches_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_gray_patches_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_gray_patches_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples.png": "normal_sprite:regular/0129_magikarp_dapples.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_dapples.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples_shiny.png": "normal_sprite:shiny/0129_magikarp_dapples_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_dapples_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples.png#female": "normal_sprite:regular/0129_magikarp_dapples_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_dapples_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples_shiny.png#female": "normal_sprite:shiny/0129_magikarp_dapples_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_dapples_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_dapples_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead.png": "normal_sprite:regular/0129_magikarp_orange_forehead.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_orange_forehead.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead_shiny.png": "normal_sprite:shiny/0129_magikarp_orange_forehead_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_orange_forehead_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead.png#female": "normal_sprite:regular/0129_magikarp_orange_forehead_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_orange_forehead_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead_shiny.png#female": "normal_sprite:shiny/0129_magikarp_orange_forehead_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_forehead_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_orange_forehead_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask.png": "normal_sprite:regular/0129_magikarp_orange_mask.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_orange_mask.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask_shiny.png": "normal_sprite:shiny/0129_magikarp_orange_mask_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_orange_mask_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask.png#female": "normal_sprite:regular/0129_magikarp_orange_mask_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_orange_mask_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask_shiny.png#female": "normal_sprite:shiny/0129_magikarp_orange_mask_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_mask_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_orange_mask_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca.png": "normal_sprite:regular/0129_magikarp_orca.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_orca.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca_shiny.png": "normal_sprite:shiny/0129_magikarp_orca_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_orca_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca.png#female": "normal_sprite:regular/0129_magikarp_orca_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_orca_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca_shiny.png#female": "normal_sprite:shiny/0129_magikarp_orca_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_orca_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_orca_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone.png": "normal_sprite:regular/0129_magikarp_two-tone.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_two-tone.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone_shiny.png": "normal_sprite:shiny/0129_magikarp_two-tone_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_two-tone_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone.png#female": "normal_sprite:regular/0129_magikarp_two-tone_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_two-tone_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone_shiny.png#female": "normal_sprite:shiny/0129_magikarp_two-tone_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_orange_two_tone_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_two-tone_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples.png": "normal_sprite:regular/0129_magikarp_pink_dapples.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_pink_dapples.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples_shiny.png": "normal_sprite:shiny/0129_magikarp_pink_dapples_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_pink_dapples_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples.png#female": "normal_sprite:regular/0129_magikarp_pink_dapples_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_pink_dapples_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples_shiny.png#female": "normal_sprite:shiny/0129_magikarp_pink_dapples_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_dapples_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_pink_dapples_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca.png": "normal_sprite:regular/0129_magikarp_pink_orca.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_pink_orca.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca_shiny.png": "normal_sprite:shiny/0129_magikarp_pink_orca_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_pink_orca_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca.png#female": "normal_sprite:regular/0129_magikarp_pink_orca_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_pink_orca_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca_shiny.png#female": "normal_sprite:shiny/0129_magikarp_pink_orca_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_orca_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_pink_orca_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone.png": "normal_sprite:regular/0129_magikarp_pink_two-tone.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_pink_two-tone.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone_shiny.png": "normal_sprite:shiny/0129_magikarp_pink_two-tone_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_pink_two-tone_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone.png#female": "normal_sprite:regular/0129_magikarp_pink_two-tone_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_pink_two-tone_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone_shiny.png#female": "normal_sprite:shiny/0129_magikarp_pink_two-tone_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_pink_two_tone_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_pink_two-tone_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles.png": "normal_sprite:regular/0129_magikarp_purple_bubbles.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_purple_bubbles.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles_shiny.png": "normal_sprite:shiny/0129_magikarp_purple_bubbles_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_purple_bubbles_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles.png#female": "normal_sprite:regular/0129_magikarp_purple_bubbles_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_purple_bubbles_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles_shiny.png#female": "normal_sprite:shiny/0129_magikarp_purple_bubbles_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_bubbles_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_purple_bubbles_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds.png": "normal_sprite:regular/0129_magikarp_purple_diamonds.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_purple_diamonds.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds_shiny.png": "normal_sprite:shiny/0129_magikarp_purple_diamonds_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_purple_diamonds_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds.png#female": "normal_sprite:regular/0129_magikarp_purple_diamonds_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_purple_diamonds_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds_shiny.png#female": "normal_sprite:shiny/0129_magikarp_purple_diamonds_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_diamonds_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_purple_diamonds_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches.png": "normal_sprite:regular/0129_magikarp_purple_patches.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_purple_patches.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches_shiny.png": "normal_sprite:shiny/0129_magikarp_purple_patches_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_purple_patches_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches.png#female": "normal_sprite:regular/0129_magikarp_purple_patches_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_purple_patches_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches_shiny.png#female": "normal_sprite:shiny/0129_magikarp_purple_patches_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_purple_patches_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_purple_patches_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly.png": "normal_sprite:regular/0129_magikarp_skelly.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_skelly.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly_shiny.png": "normal_sprite:shiny/0129_magikarp_skelly_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_skelly_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly.png#female": "normal_sprite:regular/0129_magikarp_skelly_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_skelly_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly_shiny.png#female": "normal_sprite:shiny/0129_magikarp_skelly_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_skelly_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_skelly_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops.png": "normal_sprite:regular/0129_magikarp_violet_raindrops.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_violet_raindrops.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops_shiny.png": "normal_sprite:shiny/0129_magikarp_violet_raindrops_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_violet_raindrops_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops.png#female": "normal_sprite:regular/0129_magikarp_violet_raindrops_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_violet_raindrops_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops_shiny.png#female": "normal_sprite:shiny/0129_magikarp_violet_raindrops_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_raindrops_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_violet_raindrops_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy.png": "normal_sprite:regular/0129_magikarp_violet_saucy.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy.png#alpha": "normal_sprite:alpha/regular/0129_magikarp_violet_saucy.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy_shiny.png": "normal_sprite:shiny/0129_magikarp_violet_saucy_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy_shiny.png#alpha": "normal_sprite:alpha/shiny/0129_magikarp_violet_saucy_shiny.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy.png#female": "normal_sprite:regular/0129_magikarp_violet_saucy_female.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy.png#female,alpha": "normal_sprite:alpha/regular/0129_magikarp_violet_saucy_female.png",
+
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy_shiny.png#female": "normal_sprite:shiny/0129_magikarp_violet_saucy_female_shiny.png",
+    "cobblemon:textures/pokemon/0129_magikarp/magikarp_jump/magikarp_violet_saucy_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0129_magikarp_violet_saucy_female_shiny.png"
+  }
+}

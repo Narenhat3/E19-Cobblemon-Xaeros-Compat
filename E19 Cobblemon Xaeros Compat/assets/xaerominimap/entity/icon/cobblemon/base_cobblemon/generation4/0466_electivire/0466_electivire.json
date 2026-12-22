@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0466_electivire/electivire.png": "normal_sprite:regular/0466_electivire.png",
+    "cobblemon:textures/pokemon/0466_electivire/electivire.png#alpha": "normal_sprite:alpha/regular/0466_electivire.png",
+
+    "cobblemon:textures/pokemon/0466_electivire/electivire_shiny.png": "normal_sprite:shiny/0466_electivire_shiny.png",
+    "cobblemon:textures/pokemon/0466_electivire/electivire_shiny.png#alpha": "normal_sprite:alpha/shiny/0466_electivire_shiny.png"
+  }
+}

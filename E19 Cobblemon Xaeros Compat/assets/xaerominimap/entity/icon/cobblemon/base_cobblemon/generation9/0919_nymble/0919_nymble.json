@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0919_nymble/nymble.png": "normal_sprite:regular/0919_nymble.png",
+    "cobblemon:textures/pokemon/0919_nymble/nymble.png#alpha": "normal_sprite:alpha/regular/0919_nymble.png",
+
+    "cobblemon:textures/pokemon/0919_nymble/nymble_shiny.png": "normal_sprite:shiny/0919_nymble_shiny.png",
+    "cobblemon:textures/pokemon/0919_nymble/nymble_shiny.png#alpha": "normal_sprite:alpha/shiny/0919_nymble_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0002_ivysaur/ivysaur.png": "normal_sprite:regular/0002_ivysaur.png",
+    "cobblemon:textures/pokemon/0002_ivysaur/ivysaur.png#alpha": "normal_sprite:alpha/regular/0002_ivysaur.png",
+
+    "cobblemon:textures/pokemon/0002_ivysaur/ivysaur_shiny.png": "normal_sprite:shiny/0002_ivysaur_shiny.png",
+    "cobblemon:textures/pokemon/0002_ivysaur/ivysaur_shiny.png#alpha": "normal_sprite:alpha/shiny/0002_ivysaur_shiny.png"
+  }
+}

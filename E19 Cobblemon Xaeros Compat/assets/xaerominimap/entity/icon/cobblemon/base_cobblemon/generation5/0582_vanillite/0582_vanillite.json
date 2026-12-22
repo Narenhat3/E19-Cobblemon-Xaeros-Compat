@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0582_vanillite/vanillite.png": "normal_sprite:regular/0582_vanillite.png",
+    "cobblemon:textures/pokemon/0582_vanillite/vanillite.png#alpha": "normal_sprite:alpha/regular/0582_vanillite.png",
+
+    "cobblemon:textures/pokemon/0582_vanillite/vanillite_shiny.png": "normal_sprite:shiny/0582_vanillite_shiny.png",
+    "cobblemon:textures/pokemon/0582_vanillite/vanillite_shiny.png#alpha": "normal_sprite:alpha/shiny/0582_vanillite_shiny.png"
+  }
+}

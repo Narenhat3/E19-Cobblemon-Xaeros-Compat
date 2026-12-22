@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0811_thwackey/thwackey.png": "normal_sprite:regular/0811_thwackey.png",
+    "cobblemon:textures/pokemon/0811_thwackey/thwackey.png#alpha": "normal_sprite:alpha/regular/0811_thwackey.png",
+
+    "cobblemon:textures/pokemon/0811_thwackey/thwackey_shiny.png": "normal_sprite:shiny/0811_thwackey_shiny.png",
+    "cobblemon:textures/pokemon/0811_thwackey/thwackey_shiny.png#alpha": "normal_sprite:alpha/shiny/0811_thwackey_shiny.png"
+  }
+}

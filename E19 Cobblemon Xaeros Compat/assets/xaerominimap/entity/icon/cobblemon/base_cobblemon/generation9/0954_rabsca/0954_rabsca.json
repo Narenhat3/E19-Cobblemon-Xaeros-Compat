@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0954_rabsca/rabsca.png": "normal_sprite:regular/0954_rabsca.png",
+    "cobblemon:textures/pokemon/0954_rabsca/rabsca.png#alpha": "normal_sprite:alpha/regular/0954_rabsca.png",
+
+    "cobblemon:textures/pokemon/0954_rabsca/rabsca_shiny.png": "normal_sprite:shiny/0954_rabsca_shiny.png",
+    "cobblemon:textures/pokemon/0954_rabsca/rabsca_shiny.png#alpha": "normal_sprite:alpha/shiny/0954_rabsca_shiny.png"
+  }
+}

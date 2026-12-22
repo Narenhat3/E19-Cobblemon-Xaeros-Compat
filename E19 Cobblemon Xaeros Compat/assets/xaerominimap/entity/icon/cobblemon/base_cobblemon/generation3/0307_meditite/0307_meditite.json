@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0307_meditite/meditite.png": "normal_sprite:regular/0307_meditite.png",
+    "cobblemon:textures/pokemon/0307_meditite/meditite.png#alpha": "normal_sprite:alpha/regular/0307_meditite.png",
+
+    "cobblemon:textures/pokemon/0307_meditite/meditite_shiny.png": "normal_sprite:shiny/0307_meditite_shiny.png",
+    "cobblemon:textures/pokemon/0307_meditite/meditite_shiny.png#alpha": "normal_sprite:alpha/shiny/0307_meditite_shiny.png",
+
+    "cobblemon:textures/pokemon/0307_meditite/meditite.png#female": "normal_sprite:regular/0307_meditite_female.png",
+    "cobblemon:textures/pokemon/0307_meditite/meditite.png#female,alpha": "normal_sprite:alpha/regular/0307_meditite_female.png",
+
+    "cobblemon:textures/pokemon/0307_meditite/meditite_shiny.png#female": "normal_sprite:shiny/0307_meditite_female_shiny.png",
+    "cobblemon:textures/pokemon/0307_meditite/meditite_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0307_meditite_female_shiny.png"
+  }
+}

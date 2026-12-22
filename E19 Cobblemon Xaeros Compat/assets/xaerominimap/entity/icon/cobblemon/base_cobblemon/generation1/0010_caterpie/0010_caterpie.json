@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie.png": "normal_sprite:regular/0010_caterpie.png",
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie.png#alpha": "normal_sprite:alpha/regular/0010_caterpie.png",
+
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie_shiny.png": "normal_sprite:shiny/0010_caterpie_shiny.png",
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie_shiny.png#alpha": "normal_sprite:alpha/shiny/0010_caterpie_shiny.png",
+
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie.png#valencian": "normal_sprite:regular/0010_caterpie_valencian.png",
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie.png#valencian,alpha": "normal_sprite:alpha/regular/0010_caterpie_valencian.png",
+
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie_shiny.png#valencian": "normal_sprite:shiny/0010_caterpie_valencian_shiny.png",
+    "cobblemon:textures/pokemon/0010_caterpie/caterpie_shiny.png#valencian,alpha": "normal_sprite:alpha/shiny/0010_caterpie_valencian_shiny.png"
+  }
+}

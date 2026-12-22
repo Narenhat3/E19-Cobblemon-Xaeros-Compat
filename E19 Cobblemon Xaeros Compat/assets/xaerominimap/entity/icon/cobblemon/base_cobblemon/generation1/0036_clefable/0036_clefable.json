@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0036_clefable/clefable.png": "normal_sprite:regular/0036_clefable.png",
+    "cobblemon:textures/pokemon/0036_clefable/clefable.png#alpha": "normal_sprite:alpha/regular/0036_clefable.png",
+
+    "cobblemon:textures/pokemon/0036_clefable/clefable_shiny.png": "normal_sprite:shiny/0036_clefable_shiny.png",
+    "cobblemon:textures/pokemon/0036_clefable/clefable_shiny.png#alpha": "normal_sprite:alpha/shiny/0036_clefable_shiny.png",
+
+    "cobblemon:textures/pokemon/0036_clefable/clefable_mega.png": "normal_sprite:regular/0036_clefable_mega.png",
+    "cobblemon:textures/pokemon/0036_clefable/clefable_mega.png#alpha": "normal_sprite:alpha/regular/0036_clefable_mega.png",
+
+    "cobblemon:textures/pokemon/0036_clefable/clefable_mega_shiny.png": "normal_sprite:shiny/0036_clefable_mega_shiny.png",
+    "cobblemon:textures/pokemon/0036_clefable/clefable_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0036_clefable_mega_shiny.png"
+  }
+}

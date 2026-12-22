@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0484_palkia/palkia.png": "normal_sprite:regular/0484_palkia.png",
+    "cobblemon:textures/pokemon/0484_palkia/palkia.png#alpha": "normal_sprite:alpha/regular/0484_palkia.png",
+
+    "cobblemon:textures/pokemon/0484_palkia/palkia_shiny.png": "normal_sprite:shiny/0484_palkia_shiny.png",
+    "cobblemon:textures/pokemon/0484_palkia/palkia_shiny.png#alpha": "normal_sprite:alpha/shiny/0484_palkia_shiny.png",
+
+    "cobblemon:textures/pokemon/0484_palkia/palkia_origin.png": "normal_sprite:regular/0484_palkia_origin.png",
+    "cobblemon:textures/pokemon/0484_palkia/palkia_origin.png#alpha": "normal_sprite:alpha/regular/0484_palkia_origin.png",
+
+    "cobblemon:textures/pokemon/0484_palkia/palkia_origin_shiny.png": "normal_sprite:shiny/0484_palkia_origin_shiny.png",
+    "cobblemon:textures/pokemon/0484_palkia/palkia_origin_shiny.png#alpha": "normal_sprite:alpha/shiny/0484_palkia_origin_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0329_vibrava/vibrava.png": "normal_sprite:regular/0329_vibrava.png",
+    "cobblemon:textures/pokemon/0329_vibrava/vibrava.png#alpha": "normal_sprite:alpha/regular/0329_vibrava.png",
+
+    "cobblemon:textures/pokemon/0329_vibrava/vibrava_shiny.png": "normal_sprite:shiny/0329_vibrava_shiny.png",
+    "cobblemon:textures/pokemon/0329_vibrava/vibrava_shiny.png#alpha": "normal_sprite:alpha/shiny/0329_vibrava_shiny.png"
+  }
+}

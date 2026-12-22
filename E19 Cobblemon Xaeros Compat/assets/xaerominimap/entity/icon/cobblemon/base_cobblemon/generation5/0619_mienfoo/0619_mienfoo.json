@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0619_mienfoo/mienfoo.png": "normal_sprite:regular/0619_mienfoo.png",
+    "cobblemon:textures/pokemon/0619_mienfoo/mienfoo.png#alpha": "normal_sprite:alpha/regular/0619_mienfoo.png",
+
+    "cobblemon:textures/pokemon/0619_mienfoo/mienfoo_shiny.png": "normal_sprite:shiny/0619_mienfoo_shiny.png",
+    "cobblemon:textures/pokemon/0619_mienfoo/mienfoo_shiny.png#alpha": "normal_sprite:alpha/shiny/0619_mienfoo_shiny.png"
+  }
+}

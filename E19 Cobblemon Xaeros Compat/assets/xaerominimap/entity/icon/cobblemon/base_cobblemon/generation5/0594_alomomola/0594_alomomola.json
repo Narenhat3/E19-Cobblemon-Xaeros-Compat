@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0594_alomomola/alomomola.png": "normal_sprite:regular/0594_alomomola.png",
+    "cobblemon:textures/pokemon/0594_alomomola/alomomola.png#alpha": "normal_sprite:alpha/regular/0594_alomomola.png",
+
+    "cobblemon:textures/pokemon/0594_alomomola/alomomola_shiny.png": "normal_sprite:shiny/0594_alomomola_shiny.png",
+    "cobblemon:textures/pokemon/0594_alomomola/alomomola_shiny.png#alpha": "normal_sprite:alpha/shiny/0594_alomomola_shiny.png"
+  }
+}

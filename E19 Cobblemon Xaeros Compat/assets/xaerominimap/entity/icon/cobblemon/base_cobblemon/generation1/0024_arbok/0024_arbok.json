@@ -1,0 +1,135 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-angry": "normal_sprite:regular/0024_arbok_angry.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-angry,alpha": "normal_sprite:alpha/regular/0024_arbok_angry.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-angry": "normal_sprite:shiny/0024_arbok_angry_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-angry,alpha": "normal_sprite:alpha/shiny/0024_arbok_angry_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-attack": "normal_sprite:regular/0024_arbok_attack.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-attack,alpha": "normal_sprite:alpha/regular/0024_arbok_attack.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-attack": "normal_sprite:shiny/0024_arbok_attack_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-attack,alpha": "normal_sprite:alpha/shiny/0024_arbok_attack_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-cartoon": "normal_sprite:regular/0024_arbok_cartoon.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-cartoon,alpha": "normal_sprite:alpha/regular/0024_arbok_cartoon.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-cartoon": "normal_sprite:shiny/0024_arbok_cartoon_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-cartoon,alpha": "normal_sprite:alpha/shiny/0024_arbok_cartoon_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-classic": "normal_sprite:regular/0024_arbok.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-classic,alpha": "normal_sprite:alpha/regular/0024_arbok.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-classic": "normal_sprite:shiny/0024_arbok_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-classic,alpha": "normal_sprite:alpha/shiny/0024_arbok_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-clown": "normal_sprite:regular/0024_arbok_clown.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-clown,alpha": "normal_sprite:alpha/regular/0024_arbok_clown.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-clown": "normal_sprite:shiny/0024_arbok_clown_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-clown,alpha": "normal_sprite:alpha/shiny/0024_arbok_clown_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-comedic": "normal_sprite:regular/0024_arbok_comedic.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-comedic,alpha": "normal_sprite:alpha/regular/0024_arbok_comedic.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-comedic": "normal_sprite:shiny/0024_arbok_comedic_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-comedic,alpha": "normal_sprite:alpha/shiny/0024_arbok_comedic_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-crow": "normal_sprite:regular/0024_arbok_crow.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-crow,alpha": "normal_sprite:alpha/regular/0024_arbok_crow.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-crow": "normal_sprite:shiny/0024_arbok_crow_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-crow,alpha": "normal_sprite:alpha/shiny/0024_arbok_crow_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-dark": "normal_sprite:regular/0024_arbok_dark.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-dark,alpha": "normal_sprite:alpha/regular/0024_arbok_dark.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-dark": "normal_sprite:shiny/0024_arbok_dark_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-dark,alpha": "normal_sprite:alpha/shiny/0024_arbok_dark_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-elusive": "normal_sprite:regular/0024_arbok_elusive.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-elusive,alpha": "normal_sprite:alpha/regular/0024_arbok_elusive.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-elusive": "normal_sprite:shiny/0024_arbok_elusive_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-elusive,alpha": "normal_sprite:alpha/shiny/0024_arbok_elusive_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-grin": "normal_sprite:regular/0024_arbok_grin.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-grin,alpha": "normal_sprite:alpha/regular/0024_arbok_grin.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-grin": "normal_sprite:shiny/0024_arbok_grin_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-grin,alpha": "normal_sprite:alpha/shiny/0024_arbok_grin_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-heart": "normal_sprite:regular/0024_arbok_heart.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-heart,alpha": "normal_sprite:alpha/regular/0024_arbok_heart.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-heart": "normal_sprite:shiny/0024_arbok_heart_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-heart,alpha": "normal_sprite:alpha/shiny/0024_arbok_heart_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-ink": "normal_sprite:regular/0024_arbok_ink.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-ink,alpha": "normal_sprite:alpha/regular/0024_arbok_ink.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-ink": "normal_sprite:shiny/0024_arbok_ink_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-ink,alpha": "normal_sprite:alpha/shiny/0024_arbok_ink_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-legacy": "normal_sprite:regular/0024_arbok_legacy.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-legacy,alpha": "normal_sprite:alpha/regular/0024_arbok_legacy.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-legacy": "normal_sprite:shiny/0024_arbok_legacy_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-legacy,alpha": "normal_sprite:alpha/shiny/0024_arbok_legacy_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-modern": "normal_sprite:regular/0024_arbok_modern.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-modern,alpha": "normal_sprite:alpha/regular/0024_arbok_modern.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-modern": "normal_sprite:shiny/0024_arbok_modern_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-modern,alpha": "normal_sprite:alpha/shiny/0024_arbok_modern_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-rain": "normal_sprite:regular/0024_arbok_rain.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-rain,alpha": "normal_sprite:alpha/regular/0024_arbok_rain.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-rain": "normal_sprite:shiny/0024_arbok_rain_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-rain,alpha": "normal_sprite:alpha/shiny/0024_arbok_rain_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-scribble": "normal_sprite:regular/0024_arbok_scribble.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-scribble,alpha": "normal_sprite:alpha/regular/0024_arbok_scribble.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-scribble": "normal_sprite:shiny/0024_arbok_scribble_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-scribble,alpha": "normal_sprite:alpha/shiny/0024_arbok_scribble_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-silence": "normal_sprite:regular/0024_arbok_silence.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-silence,alpha": "normal_sprite:alpha/regular/0024_arbok_silence.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-silence": "normal_sprite:shiny/0024_arbok_silence_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-silence,alpha": "normal_sprite:alpha/shiny/0024_arbok_silence_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-sloth": "normal_sprite:regular/0024_arbok_sloth.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-sloth,alpha": "normal_sprite:alpha/regular/0024_arbok_sloth.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-sloth": "normal_sprite:shiny/0024_arbok_sloth_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-sloth,alpha": "normal_sprite:alpha/shiny/0024_arbok_sloth_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-sound": "normal_sprite:regular/0024_arbok_sound.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-sound,alpha": "normal_sprite:alpha/regular/0024_arbok_sound.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-sound": "normal_sprite:shiny/0024_arbok_sound_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-sound,alpha": "normal_sprite:alpha/shiny/0024_arbok_sound_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-speed": "normal_sprite:regular/0024_arbok_speed.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-speed,alpha": "normal_sprite:alpha/regular/0024_arbok_speed.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-speed": "normal_sprite:shiny/0024_arbok_speed_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-speed,alpha": "normal_sprite:alpha/shiny/0024_arbok_speed_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-suspicious": "normal_sprite:regular/0024_arbok_suspicious.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-suspicious,alpha": "normal_sprite:alpha/regular/0024_arbok_suspicious.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-suspicious": "normal_sprite:shiny/0024_arbok_suspicious_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-suspicious,alpha": "normal_sprite:alpha/shiny/0024_arbok_suspicious_shiny.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-will": "normal_sprite:regular/0024_arbok_will.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok.png#snake-pattern-will,alpha": "normal_sprite:alpha/regular/0024_arbok_will.png",
+
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-will": "normal_sprite:shiny/0024_arbok_will_shiny.png",
+    "cobblemon:textures/pokemon/0024_arbok/arbok_shiny.png#snake-pattern-will,alpha": "normal_sprite:alpha/shiny/0024_arbok_will_shiny.png"
+  }
+}

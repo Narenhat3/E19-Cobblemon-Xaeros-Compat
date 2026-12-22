@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha.png": "normal_sprite:regular/1013_sinistcha.png",
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha.png#alpha": "normal_sprite:alpha/regular/1013_sinistcha.png",
+
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha_shiny.png": "normal_sprite:shiny/1013_sinistcha_shiny.png",
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha_shiny.png#alpha": "normal_sprite:alpha/shiny/1013_sinistcha_shiny.png",
+
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha.png#masterpiece": "normal_sprite:regular/1013_sinistcha_masterpiece.png",
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha.png#masterpiece,alpha": "normal_sprite:alpha/regular/1013_sinistcha_masterpiece.png",
+
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha_shiny.png#masterpiece": "normal_sprite:shiny/1013_sinistcha_masterpiece_shiny.png",
+    "cobblemon:textures/pokemon/1013_sinistcha/sinistcha_shiny.png#masterpiece,alpha": "normal_sprite:alpha/shiny/1013_sinistcha_masterpiece_shiny.png"
+  }
+}

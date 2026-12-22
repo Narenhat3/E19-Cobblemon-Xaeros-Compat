@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0268_cascoon/cascoon.png": "normal_sprite:regular/0268_cascoon.png",
+    "cobblemon:textures/pokemon/0268_cascoon/cascoon.png#alpha": "normal_sprite:alpha/regular/0268_cascoon.png",
+
+    "cobblemon:textures/pokemon/0268_cascoon/cascoon_shiny.png": "normal_sprite:shiny/0268_cascoon_shiny.png",
+    "cobblemon:textures/pokemon/0268_cascoon/cascoon_shiny.png#alpha": "normal_sprite:alpha/shiny/0268_cascoon_shiny.png"
+  }
+}

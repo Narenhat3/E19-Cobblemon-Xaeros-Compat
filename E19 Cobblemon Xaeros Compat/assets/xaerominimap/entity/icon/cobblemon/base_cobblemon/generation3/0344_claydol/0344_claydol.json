@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0344_claydol/claydol.png": "normal_sprite:regular/0344_claydol.png",
+    "cobblemon:textures/pokemon/0344_claydol/claydol.png#alpha": "normal_sprite:alpha/regular/0344_claydol.png",
+
+    "cobblemon:textures/pokemon/0344_claydol/claydol_shiny.png": "normal_sprite:shiny/0344_claydol_shiny.png",
+    "cobblemon:textures/pokemon/0344_claydol/claydol_shiny.png#alpha": "normal_sprite:alpha/shiny/0344_claydol_shiny.png"
+  }
+}

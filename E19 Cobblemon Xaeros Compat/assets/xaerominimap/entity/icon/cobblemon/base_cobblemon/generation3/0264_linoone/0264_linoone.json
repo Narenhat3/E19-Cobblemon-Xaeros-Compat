@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0264_linoone/linoone.png": "normal_sprite:regular/0264_linoone.png",
+    "cobblemon:textures/pokemon/0264_linoone/linoone.png#alpha": "normal_sprite:alpha/regular/0264_linoone.png",
+
+    "cobblemon:textures/pokemon/0264_linoone/linoone_shiny.png": "normal_sprite:shiny/0264_linoone_shiny.png",
+    "cobblemon:textures/pokemon/0264_linoone/linoone_shiny.png#alpha": "normal_sprite:alpha/shiny/0264_linoone_shiny.png",
+
+    "cobblemon:textures/pokemon/0264_linoone/linoone_galarian.png": "normal_sprite:regular/0264_linoone_galarian.png",
+    "cobblemon:textures/pokemon/0264_linoone/linoone_galarian.png#alpha": "normal_sprite:alpha/regular/0264_linoone_galarian.png",
+
+    "cobblemon:textures/pokemon/0264_linoone/linoone_galarian_shiny.png": "normal_sprite:shiny/0264_linoone_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0264_linoone/linoone_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0264_linoone_galarian_shiny.png"
+  }
+}

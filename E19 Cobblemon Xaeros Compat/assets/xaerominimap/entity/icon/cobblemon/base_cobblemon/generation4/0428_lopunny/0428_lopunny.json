@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny.png": "normal_sprite:regular/0428_lopunny.png",
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny.png#alpha": "normal_sprite:alpha/regular/0428_lopunny.png",
+
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny_shiny.png": "normal_sprite:shiny/0428_lopunny_shiny.png",
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny_shiny.png#alpha": "normal_sprite:alpha/shiny/0428_lopunny_shiny.png",
+
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny_mega.png": "normal_sprite:regular/0428_lopunny_mega.png",
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny_mega.png#alpha": "normal_sprite:alpha/regular/0428_lopunny_mega.png",
+
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny_mega_shiny.png": "normal_sprite:shiny/0428_lopunny_mega_shiny.png",
+    "cobblemon:textures/pokemon/0428_lopunny/lopunny_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0428_lopunny_mega_shiny.png"
+  }
+}

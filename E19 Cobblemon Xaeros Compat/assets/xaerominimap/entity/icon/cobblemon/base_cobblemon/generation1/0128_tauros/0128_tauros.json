@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0128_tauros/tauros.png": "normal_sprite:regular/0128_tauros.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros.png#alpha": "normal_sprite:alpha/regular/0128_tauros.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_shiny.png": "normal_sprite:shiny/0128_tauros_shiny.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_shiny.png#alpha": "normal_sprite:alpha/shiny/0128_tauros_shiny.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_aqua.png": "normal_sprite:regular/0128_tauros_aqua.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_aqua.png#alpha": "normal_sprite:alpha/regular/0128_tauros_aqua.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_aqua_shiny.png": "normal_sprite:shiny/0128_tauros_aqua_shiny.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_aqua_shiny.png#alpha": "normal_sprite:alpha/shiny/0128_tauros_aqua_shiny.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_blaze.png": "normal_sprite:regular/0128_tauros_blaze.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_blaze.png#alpha": "normal_sprite:alpha/regular/0128_tauros_blaze.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_blaze_shiny.png": "normal_sprite:shiny/0128_tauros_blaze_shiny.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_blaze_shiny.png#alpha": "normal_sprite:alpha/shiny/0128_tauros_blaze_shiny.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_combat.png": "normal_sprite:regular/0128_tauros_combat.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_combat.png#alpha": "normal_sprite:alpha/regular/0128_tauros_combat.png",
+
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_combat_shiny.png": "normal_sprite:shiny/0128_tauros_combat_shiny.png",
+    "cobblemon:textures/pokemon/0128_tauros/tauros_paldean_combat_shiny.png#alpha": "normal_sprite:alpha/shiny/0128_tauros_combat_shiny.png"
+  }
+}

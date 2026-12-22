@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0426_drifblim/drifblim.png": "normal_sprite:regular/0426_drifblim.png",
+    "cobblemon:textures/pokemon/0426_drifblim/drifblim.png#alpha": "normal_sprite:alpha/regular/0426_drifblim.png",
+
+    "cobblemon:textures/pokemon/0426_drifblim/drifblim_shiny.png": "normal_sprite:shiny/0426_drifblim_shiny.png",
+    "cobblemon:textures/pokemon/0426_drifblim/drifblim_shiny.png#alpha": "normal_sprite:alpha/shiny/0426_drifblim_shiny.png"
+  }
+}

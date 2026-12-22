@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0749_mudbray/mudbray.png": "normal_sprite:regular/0749_mudbray.png",
+    "cobblemon:textures/pokemon/0749_mudbray/mudbray.png#alpha": "normal_sprite:alpha/regular/0749_mudbray.png",
+
+    "cobblemon:textures/pokemon/0749_mudbray/mudbray_shiny.png": "normal_sprite:shiny/0749_mudbray_shiny.png",
+    "cobblemon:textures/pokemon/0749_mudbray/mudbray_shiny.png#alpha": "normal_sprite:alpha/shiny/0749_mudbray_shiny.png"
+  }
+}

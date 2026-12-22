@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan.png": "normal_sprite:regular/0115_kangaskhan.png",
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan.png#alpha": "normal_sprite:alpha/regular/0115_kangaskhan.png",
+
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan_shiny.png": "normal_sprite:shiny/0115_kangaskhan_shiny.png",
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan_shiny.png#alpha": "normal_sprite:alpha/shiny/0115_kangaskhan_shiny.png",
+
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan_mega.png": "normal_sprite:regular/0115_kangaskhan_mega.png",
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan_mega.png#alpha": "normal_sprite:alpha/regular/0115_kangaskhan_mega.png",
+
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan_mega_shiny.png": "normal_sprite:shiny/0115_kangaskhan_mega_shiny.png",
+    "cobblemon:textures/pokemon/0115_kangaskhan/kangaskhan_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0115_kangaskhan_mega_shiny.png"
+  }
+}

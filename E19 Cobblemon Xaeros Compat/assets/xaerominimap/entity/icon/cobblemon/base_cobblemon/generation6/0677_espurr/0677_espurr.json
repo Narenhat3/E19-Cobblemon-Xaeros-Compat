@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0677_espurr/espurr.png#female": "normal_sprite:regular/0677_espurr_female.png",
+    "cobblemon:textures/pokemon/0677_espurr/espurr.png#female,alpha": "normal_sprite:alpha/regular/0677_espurr_female.png",
+
+    "cobblemon:textures/pokemon/0677_espurr/espurr_shiny.png#female": "normal_sprite:shiny/0677_espurr_female_shiny.png",
+    "cobblemon:textures/pokemon/0677_espurr/espurr_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0677_espurr_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0677_espurr/espurr.png#male": "normal_sprite:regular/0677_espurr_male.png",
+    "cobblemon:textures/pokemon/0677_espurr/espurr.png#male,alpha": "normal_sprite:alpha/regular/0677_espurr_male.png",
+
+    "cobblemon:textures/pokemon/0677_espurr/espurr_shiny.png#male": "normal_sprite:shiny/0677_espurr_male_shiny.png",
+    "cobblemon:textures/pokemon/0677_espurr/espurr_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0677_espurr_male_shiny.png"
+  }
+}

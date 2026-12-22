@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0109_koffing/koffing.png": "normal_sprite:regular/0109_koffing.png",
+    "cobblemon:textures/pokemon/0109_koffing/koffing.png#alpha": "normal_sprite:alpha/regular/0109_koffing.png",
+
+    "cobblemon:textures/pokemon/0109_koffing/koffing_shiny.png": "normal_sprite:shiny/0109_koffing_shiny.png",
+    "cobblemon:textures/pokemon/0109_koffing/koffing_shiny.png#alpha": "normal_sprite:alpha/shiny/0109_koffing_shiny.png",
+
+    "cobblemon:textures/pokemon/0109_koffing/koffing.png#region-bias-galar": "normal_sprite:regular/0109_koffing_galar_bias.png",
+    "cobblemon:textures/pokemon/0109_koffing/koffing.png#region-bias-galar,alpha": "normal_sprite:alpha/regular/0109_koffing_galar_bias.png",
+
+    "cobblemon:textures/pokemon/0109_koffing/koffing_shiny.png#region-bias-galar": "normal_sprite:shiny/0109_koffing_galar_bias_shiny.png",
+    "cobblemon:textures/pokemon/0109_koffing/koffing_shiny.png#region-bias-galar,alpha": "normal_sprite:alpha/shiny/0109_koffing_galar_bias_shiny.png"
+  }
+}

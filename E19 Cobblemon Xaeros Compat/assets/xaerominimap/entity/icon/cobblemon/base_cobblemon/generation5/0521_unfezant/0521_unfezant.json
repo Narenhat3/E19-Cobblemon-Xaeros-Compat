@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_female.png": "normal_sprite:regular/0521_unfezant_female.png",
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_female.png#alpha": "normal_sprite:alpha/regular/0521_unfezant_female.png",
+
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_female_shiny.png": "normal_sprite:shiny/0521_unfezant_female_shiny.png",
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_female_shiny.png#alpha": "normal_sprite:alpha/shiny/0521_unfezant_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_male.png": "normal_sprite:regular/0521_unfezant_male.png",
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_male.png#alpha": "normal_sprite:alpha/regular/0521_unfezant_male.png",
+
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_male_shiny.png": "normal_sprite:shiny/0521_unfezant_male_shiny.png",
+    "cobblemon:textures/pokemon/0521_unfezant/unfezant_male_shiny.png#alpha": "normal_sprite:alpha/shiny/0521_unfezant_male_shiny.png"
+  }
+}

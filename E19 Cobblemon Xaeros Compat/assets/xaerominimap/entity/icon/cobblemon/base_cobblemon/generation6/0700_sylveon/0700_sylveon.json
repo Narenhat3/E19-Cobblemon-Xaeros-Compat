@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0700_sylveon/sylveon.png": "normal_sprite:regular/0700_sylveon.png",
+    "cobblemon:textures/pokemon/0700_sylveon/sylveon.png#alpha": "normal_sprite:alpha/regular/0700_sylveon.png",
+
+    "cobblemon:textures/pokemon/0700_sylveon/sylveon_shiny.png": "normal_sprite:shiny/0700_sylveon_shiny.png",
+    "cobblemon:textures/pokemon/0700_sylveon/sylveon_shiny.png#alpha": "normal_sprite:alpha/shiny/0700_sylveon_shiny.png"
+  }
+}

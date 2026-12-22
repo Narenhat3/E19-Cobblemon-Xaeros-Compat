@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0589_escavalier/escavalier.png": "normal_sprite:regular/0589_escavalier.png",
+    "cobblemon:textures/pokemon/0589_escavalier/escavalier.png#alpha": "normal_sprite:alpha/regular/0589_escavalier.png",
+
+    "cobblemon:textures/pokemon/0589_escavalier/escavalier_shiny.png": "normal_sprite:shiny/0589_escavalier_shiny.png",
+    "cobblemon:textures/pokemon/0589_escavalier/escavalier_shiny.png#alpha": "normal_sprite:alpha/shiny/0589_escavalier_shiny.png"
+  }
+}

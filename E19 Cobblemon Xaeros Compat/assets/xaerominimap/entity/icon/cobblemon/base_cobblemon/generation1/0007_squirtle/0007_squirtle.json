@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle.png": "normal_sprite:regular/0007_squirtle.png",
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle.png#alpha": "normal_sprite:alpha/regular/0007_squirtle.png",
+
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle_shiny.png": "normal_sprite:shiny/0007_squirtle_shiny.png",
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle_shiny.png#alpha": "normal_sprite:alpha/shiny/0007_squirtle_shiny.png",
+
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle.png#cosmetic_item-black_glasses": "normal_sprite:regular/0007_squirtle_black_glasses.png",
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/regular/0007_squirtle_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle_shiny.png#cosmetic_item-black_glasses": "normal_sprite:shiny/0007_squirtle_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/shiny/0007_squirtle_black_glasses_shiny.png",
+
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle.png#cosmetic_item-wise_glasses": "normal_sprite:regular/0007_squirtle_wise_glasses.png",
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/regular/0007_squirtle_wise_glasses.png",
+
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle_shiny.png#cosmetic_item-wise_glasses": "normal_sprite:shiny/0007_squirtle_wise_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0007_squirtle/squirtle_shiny.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/shiny/0007_squirtle_wise_glasses_shiny.png"
+  }
+}

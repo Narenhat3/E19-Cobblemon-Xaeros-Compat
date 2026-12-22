@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar.png": "normal_sprite:regular/0967_cyclizar.png",
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar.png#alpha": "normal_sprite:alpha/regular/0967_cyclizar.png",
+
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_shiny.png": "normal_sprite:shiny/0967_cyclizar_shiny.png",
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_shiny.png#alpha": "normal_sprite:alpha/shiny/0967_cyclizar_shiny.png",
+
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar.png@riding": "normal_sprite:regular/0967_cyclizar_ride.png",
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar.png#alpha@riding": "normal_sprite:alpha/regular/0967_cyclizar_ride.png",
+
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_shiny.png@riding": "normal_sprite:shiny/0967_cyclizar_ride_shiny.png",
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_shiny.png#alpha@riding": "normal_sprite:alpha/shiny/0967_cyclizar_ride_shiny.png",
+
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar.png@in_battle": "normal_sprite:regular/0967_cyclizar_basic.png",
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar.png#alpha@in_battle": "normal_sprite:alpha/regular/0967_cyclizar_basic.png",
+
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_shiny.png@in_battle": "normal_sprite:shiny/0967_cyclizar_basic_shiny.png",
+    "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_shiny.png#alpha@in_battle": "normal_sprite:alpha/shiny/0967_cyclizar_basic_shiny.png"
+  }
+}

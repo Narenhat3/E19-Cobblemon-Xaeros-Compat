@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0470_leafeon/leafeon.png": "normal_sprite:regular/0470_leafeon.png",
+    "cobblemon:textures/pokemon/0470_leafeon/leafeon.png#alpha": "normal_sprite:alpha/regular/0470_leafeon.png",
+
+    "cobblemon:textures/pokemon/0470_leafeon/leafeon_shiny.png": "normal_sprite:shiny/0470_leafeon_shiny.png",
+    "cobblemon:textures/pokemon/0470_leafeon/leafeon_shiny.png#alpha": "normal_sprite:alpha/shiny/0470_leafeon_shiny.png"
+  }
+}

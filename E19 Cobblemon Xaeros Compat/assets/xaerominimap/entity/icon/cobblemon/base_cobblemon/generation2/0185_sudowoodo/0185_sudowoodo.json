@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png": "normal_sprite:regular/0185_sudowoodo.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#alpha": "normal_sprite:alpha/regular/0185_sudowoodo.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png": "normal_sprite:shiny/0185_sudowoodo_shiny.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#alpha": "normal_sprite:alpha/shiny/0185_sudowoodo_shiny.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#female": "normal_sprite:regular/0185_sudowoodo_female.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#female,alpha": "normal_sprite:alpha/regular/0185_sudowoodo_female.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#female": "normal_sprite:shiny/0185_sudowoodo_female_shiny.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0185_sudowoodo_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#cosmetic_item-gold_armor": "normal_sprite:regular/0185_sudowoodo_gold.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#cosmetic_item-gold_armor,alpha": "normal_sprite:alpha/regular/0185_sudowoodo_gold.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#cosmetic_item-gold_armor": "normal_sprite:shiny/0185_sudowoodo_gold_shiny.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#cosmetic_item-gold_armor,alpha": "normal_sprite:alpha/shiny/0185_sudowoodo_gold_shiny.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#cosmetic_item-gold_armor,female": "normal_sprite:regular/0185_sudowoodo_gold_female.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo.png#cosmetic_item-gold_armor,female,alpha": "normal_sprite:alpha/regular/0185_sudowoodo_gold_female.png",
+
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#cosmetic_item-gold_armor,female": "normal_sprite:shiny/0185_sudowoodo_gold_female_shiny.png",
+    "cobblemon:textures/pokemon/0185_sudowoodo/sudowoodo_shiny.png#cosmetic_item-gold_armor,female,alpha": "normal_sprite:alpha/shiny/0185_sudowoodo_gold_female_shiny.png"
+  }
+}

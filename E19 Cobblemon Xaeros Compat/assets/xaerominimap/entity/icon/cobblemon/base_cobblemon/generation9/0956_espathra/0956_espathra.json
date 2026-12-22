@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0956_espathra/espathra.png": "normal_sprite:regular/0956_espathra.png",
+    "cobblemon:textures/pokemon/0956_espathra/espathra.png#alpha": "normal_sprite:alpha/regular/0956_espathra.png",
+
+    "cobblemon:textures/pokemon/0956_espathra/espathra_shiny.png": "normal_sprite:shiny/0956_espathra_shiny.png",
+    "cobblemon:textures/pokemon/0956_espathra/espathra_shiny.png#alpha": "normal_sprite:alpha/shiny/0956_espathra_shiny.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0052_meowth/meowth.png": "normal_sprite:regular/0052_meowth.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth.png#alpha": "normal_sprite:alpha/regular/0052_meowth.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_shiny.png": "normal_sprite:shiny/0052_meowth_shiny.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_shiny.png#alpha": "normal_sprite:alpha/shiny/0052_meowth_shiny.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_alolan.png": "normal_sprite:regular/0052_meowth_alolan.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_alolan.png#alpha": "normal_sprite:alpha/regular/0052_meowth_alolan.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_alolan_shiny.png": "normal_sprite:shiny/0052_meowth_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0052_meowth_alolan_shiny.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_galarian.png": "normal_sprite:regular/0052_meowth_galarian.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_galarian.png#alpha": "normal_sprite:alpha/regular/0052_meowth_galarian.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_galarian_shiny.png": "normal_sprite:shiny/0052_meowth_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0052_meowth_galarian_shiny.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_gigantamax.png": "normal_sprite:regular/0052_meowth_gigantamax.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_gigantamax.png#alpha": "normal_sprite:alpha/regular/0052_meowth_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0052_meowth/meowth_gigantamax_shiny.png": "normal_sprite:shiny/0052_meowth_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0052_meowth/meowth_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0052_meowth_gigantamax_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0212_scizor/scizor.png": "normal_sprite:regular/0212_scizor.png",
+    "cobblemon:textures/pokemon/0212_scizor/scizor.png#alpha": "normal_sprite:alpha/regular/0212_scizor.png",
+
+    "cobblemon:textures/pokemon/0212_scizor/scizor_shiny.png": "normal_sprite:shiny/0212_scizor_shiny.png",
+    "cobblemon:textures/pokemon/0212_scizor/scizor_shiny.png#alpha": "normal_sprite:alpha/shiny/0212_scizor_shiny.png",
+
+    "cobblemon:textures/pokemon/0212_scizor/scizor.png#female": "normal_sprite:regular/0212_scizor_female.png",
+    "cobblemon:textures/pokemon/0212_scizor/scizor.png#female,alpha": "normal_sprite:alpha/regular/0212_scizor_female.png",
+
+    "cobblemon:textures/pokemon/0212_scizor/scizor_shiny.png#female": "normal_sprite:shiny/0212_scizor_female_shiny.png",
+    "cobblemon:textures/pokemon/0212_scizor/scizor_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0212_scizor_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0212_scizor/scizor_mega.png": "normal_sprite:regular/0212_scizor_mega.png",
+    "cobblemon:textures/pokemon/0212_scizor/scizor_mega.png#alpha": "normal_sprite:alpha/regular/0212_scizor_mega.png",
+
+    "cobblemon:textures/pokemon/0212_scizor/scizor_mega_shiny.png": "normal_sprite:shiny/0212_scizor_mega_shiny.png",
+    "cobblemon:textures/pokemon/0212_scizor/scizor_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0212_scizor_mega_shiny.png"
+  }
+}

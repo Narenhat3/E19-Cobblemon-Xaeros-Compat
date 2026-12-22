@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0446_munchlax/munchlax.png": "normal_sprite:regular/0446_munchlax.png",
+    "cobblemon:textures/pokemon/0446_munchlax/munchlax.png#alpha": "normal_sprite:alpha/regular/0446_munchlax.png",
+
+    "cobblemon:textures/pokemon/0446_munchlax/munchlax_shiny.png": "normal_sprite:shiny/0446_munchlax_shiny.png",
+    "cobblemon:textures/pokemon/0446_munchlax/munchlax_shiny.png#alpha": "normal_sprite:alpha/shiny/0446_munchlax_shiny.png"
+  }
+}

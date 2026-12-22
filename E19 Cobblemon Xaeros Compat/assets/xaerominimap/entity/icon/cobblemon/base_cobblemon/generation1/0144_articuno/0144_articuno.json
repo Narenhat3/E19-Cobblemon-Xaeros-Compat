@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0144_articuno/articuno.png": "normal_sprite:regular/0144_articuno.png",
+    "cobblemon:textures/pokemon/0144_articuno/articuno.png#alpha": "normal_sprite:alpha/regular/0144_articuno.png",
+
+    "cobblemon:textures/pokemon/0144_articuno/articuno_shiny.png": "normal_sprite:shiny/0144_articuno_shiny.png",
+    "cobblemon:textures/pokemon/0144_articuno/articuno_shiny.png#alpha": "normal_sprite:alpha/shiny/0144_articuno_shiny.png",
+
+    "cobblemon:textures/pokemon/0144_articuno/articuno_galarian.png": "normal_sprite:regular/0144_articuno_galarian.png",
+    "cobblemon:textures/pokemon/0144_articuno/articuno_galarian.png#alpha": "normal_sprite:alpha/regular/0144_articuno_galarian.png",
+
+    "cobblemon:textures/pokemon/0144_articuno/articuno_galarian_shiny.png": "normal_sprite:shiny/0144_articuno_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0144_articuno/articuno_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0144_articuno_galarian_shiny.png"
+  }
+}

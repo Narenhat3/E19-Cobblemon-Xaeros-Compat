@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0747_mareanie/mareanie.png": "normal_sprite:regular/0747_mareanie.png",
+    "cobblemon:textures/pokemon/0747_mareanie/mareanie.png#alpha": "normal_sprite:alpha/regular/0747_mareanie.png",
+
+    "cobblemon:textures/pokemon/0747_mareanie/mareanie_shiny.png": "normal_sprite:shiny/0747_mareanie_shiny.png",
+    "cobblemon:textures/pokemon/0747_mareanie/mareanie_shiny.png#alpha": "normal_sprite:alpha/shiny/0747_mareanie_shiny.png"
+  }
+}

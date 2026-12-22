@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0868_milcery/milcery.png": "normal_sprite:regular/0868_milcery.png",
+    "cobblemon:textures/pokemon/0868_milcery/milcery.png#alpha": "normal_sprite:alpha/regular/0868_milcery.png",
+
+    "cobblemon:textures/pokemon/0868_milcery/milcery_shiny.png": "normal_sprite:shiny/0868_milcery_shiny.png",
+    "cobblemon:textures/pokemon/0868_milcery/milcery_shiny.png#alpha": "normal_sprite:alpha/shiny/0868_milcery_shiny.png"
+  }
+}

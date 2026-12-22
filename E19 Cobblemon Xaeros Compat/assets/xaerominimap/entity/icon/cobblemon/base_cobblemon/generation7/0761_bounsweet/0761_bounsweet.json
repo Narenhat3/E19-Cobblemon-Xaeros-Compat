@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0761_bounsweet/bounsweet.png": "normal_sprite:regular/0761_bounsweet.png",
+    "cobblemon:textures/pokemon/0761_bounsweet/bounsweet.png#alpha": "normal_sprite:alpha/regular/0761_bounsweet.png",
+
+    "cobblemon:textures/pokemon/0761_bounsweet/bounsweet_shiny.png": "normal_sprite:shiny/0761_bounsweet_shiny.png",
+    "cobblemon:textures/pokemon/0761_bounsweet/bounsweet_shiny.png#alpha": "normal_sprite:alpha/shiny/0761_bounsweet_shiny.png"
+  }
+}

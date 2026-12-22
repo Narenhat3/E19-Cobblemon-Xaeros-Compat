@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch.png": "normal_sprite:regular/0851_centiskorch.png",
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch.png#alpha": "normal_sprite:alpha/regular/0851_centiskorch.png",
+
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch_shiny.png": "normal_sprite:shiny/0851_centiskorch_shiny.png",
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch_shiny.png#alpha": "normal_sprite:alpha/shiny/0851_centiskorch_shiny.png",
+
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch_gigantamax.png": "normal_sprite:regular/0851_centiskorch_gigantamax.png",
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch_gigantamax.png#alpha": "normal_sprite:alpha/regular/0851_centiskorch_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch_gigantamax_shiny.png": "normal_sprite:shiny/0851_centiskorch_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0851_centiskorch/centiskorch_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0851_centiskorch_gigantamax_shiny.png"
+  }
+}

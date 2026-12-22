@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0110_weezing/weezing.png": "normal_sprite:regular/0110_weezing.png",
+    "cobblemon:textures/pokemon/0110_weezing/weezing.png#alpha": "normal_sprite:alpha/regular/0110_weezing.png",
+
+    "cobblemon:textures/pokemon/0110_weezing/weezing_shiny.png": "normal_sprite:shiny/0110_weezing_shiny.png",
+    "cobblemon:textures/pokemon/0110_weezing/weezing_shiny.png#alpha": "normal_sprite:alpha/shiny/0110_weezing_shiny.png",
+
+    "cobblemon:textures/pokemon/0110_weezing/weezing_galar.png": "normal_sprite:regular/0110_weezing_galarian.png",
+    "cobblemon:textures/pokemon/0110_weezing/weezing_galar.png#alpha": "normal_sprite:alpha/regular/0110_weezing_galarian.png",
+
+    "cobblemon:textures/pokemon/0110_weezing/weezing_galar_shiny.png": "normal_sprite:shiny/0110_weezing_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0110_weezing/weezing_galar_shiny.png#alpha": "normal_sprite:alpha/shiny/0110_weezing_galarian_shiny.png"
+  }
+}

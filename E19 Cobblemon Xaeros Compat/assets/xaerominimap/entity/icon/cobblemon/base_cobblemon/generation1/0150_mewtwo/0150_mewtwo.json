@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo.png": "normal_sprite:regular/0150_mewtwo.png",
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo.png#alpha": "normal_sprite:alpha/regular/0150_mewtwo.png",
+
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_shiny.png": "normal_sprite:shiny/0150_mewtwo_shiny.png",
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_shiny.png#alpha": "normal_sprite:alpha/shiny/0150_mewtwo_shiny.png",
+
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megax.png": "normal_sprite:regular/0150_mewtwo_megax.png",
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megax.png#alpha": "normal_sprite:alpha/regular/0150_mewtwo_megax.png",
+
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megax_shiny.png": "normal_sprite:shiny/0150_mewtwo_megax_shiny.png",
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megax_shiny.png#alpha": "normal_sprite:alpha/shiny/0150_mewtwo_megax_shiny.png",
+
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megay.png": "normal_sprite:regular/0150_mewtwo_megay.png",
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megay.png#alpha": "normal_sprite:alpha/regular/0150_mewtwo_megay.png",
+
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megay_shiny.png": "normal_sprite:shiny/0150_mewtwo_megay_shiny.png",
+    "cobblemon:textures/pokemon/0150_mewtwo/mewtwo_megay_shiny.png#alpha": "normal_sprite:alpha/shiny/0150_mewtwo_megay_shiny.png"
+  }
+}

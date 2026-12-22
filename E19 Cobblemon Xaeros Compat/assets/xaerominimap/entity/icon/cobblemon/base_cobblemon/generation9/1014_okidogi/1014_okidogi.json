@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1014_okidogi/okidogi.png": "normal_sprite:regular/1014_okidogi.png",
+    "cobblemon:textures/pokemon/1014_okidogi/okidogi.png#alpha": "normal_sprite:alpha/regular/1014_okidogi.png",
+
+    "cobblemon:textures/pokemon/1014_okidogi/okidogi_shiny.png": "normal_sprite:shiny/1014_okidogi_shiny.png",
+    "cobblemon:textures/pokemon/1014_okidogi/okidogi_shiny.png#alpha": "normal_sprite:alpha/shiny/1014_okidogi_shiny.png"
+  }
+}

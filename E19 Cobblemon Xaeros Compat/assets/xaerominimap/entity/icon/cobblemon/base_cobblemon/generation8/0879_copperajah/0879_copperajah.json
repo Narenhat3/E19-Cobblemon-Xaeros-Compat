@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah.png": "normal_sprite:regular/0879_copperajah.png",
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah.png#alpha": "normal_sprite:alpha/regular/0879_copperajah.png",
+
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah_shiny.png": "normal_sprite:shiny/0879_copperajah_shiny.png",
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah_shiny.png#alpha": "normal_sprite:alpha/shiny/0879_copperajah_shiny.png",
+
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah_gigantamax.png": "normal_sprite:regular/0879_copperajah_gigantamax.png",
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah_gigantamax.png#alpha": "normal_sprite:alpha/regular/0879_copperajah_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah_gigantamax_shiny.png": "normal_sprite:shiny/0879_copperajah_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0879_copperajah/copperajah_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0879_copperajah_gigantamax_shiny.png"
+  }
+}

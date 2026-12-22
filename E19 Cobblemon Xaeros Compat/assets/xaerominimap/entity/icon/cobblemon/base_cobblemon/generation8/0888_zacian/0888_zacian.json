@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0888_zacian/zacian.png": "normal_sprite:regular/0888_zacian.png",
+    "cobblemon:textures/pokemon/0888_zacian/zacian.png#alpha": "normal_sprite:alpha/regular/0888_zacian.png",
+
+    "cobblemon:textures/pokemon/0888_zacian/zacian_shiny.png": "normal_sprite:shiny/0888_zacian_shiny.png",
+    "cobblemon:textures/pokemon/0888_zacian/zacian_shiny.png#alpha": "normal_sprite:alpha/shiny/0888_zacian_shiny.png",
+
+    "cobblemon:textures/pokemon/0888_zacian/zacian_behemoth.png": "normal_sprite:regular/0888_zacian_behemoth.png",
+    "cobblemon:textures/pokemon/0888_zacian/zacian_behemoth.png#alpha": "normal_sprite:alpha/regular/0888_zacian_behemoth.png",
+
+    "cobblemon:textures/pokemon/0888_zacian/zacian_behemoth_shiny.png": "normal_sprite:shiny/0888_zacian_behemoth_shiny.png",
+    "cobblemon:textures/pokemon/0888_zacian/zacian_behemoth_shiny.png#alpha": "normal_sprite:alpha/shiny/0888_zacian_behemoth_shiny.png",
+
+    "cobblemon:textures/pokemon/0888_zacian/zacian_crown.png": "normal_sprite:regular/0888_zacian_crown.png",
+    "cobblemon:textures/pokemon/0888_zacian/zacian_crown.png#alpha": "normal_sprite:alpha/regular/0888_zacian_crown.png",
+
+    "cobblemon:textures/pokemon/0888_zacian/zacian_crown_shiny.png": "normal_sprite:shiny/0888_zacian_crown_shiny.png",
+    "cobblemon:textures/pokemon/0888_zacian/zacian_crown_shiny.png#alpha": "normal_sprite:alpha/shiny/0888_zacian_crown_shiny.png"
+  }
+}

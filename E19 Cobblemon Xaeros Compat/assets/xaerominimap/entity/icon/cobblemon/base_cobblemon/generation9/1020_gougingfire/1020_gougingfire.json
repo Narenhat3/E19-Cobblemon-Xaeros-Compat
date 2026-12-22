@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1020_gougingfire/gougingfire.png": "normal_sprite:regular/1020_gougingfire.png",
+    "cobblemon:textures/pokemon/1020_gougingfire/gougingfire.png#alpha": "normal_sprite:alpha/regular/1020_gougingfire.png",
+
+    "cobblemon:textures/pokemon/1020_gougingfire/gougingfire_shiny.png": "normal_sprite:shiny/1020_gougingfire_shiny.png",
+    "cobblemon:textures/pokemon/1020_gougingfire/gougingfire_shiny.png#alpha": "normal_sprite:alpha/shiny/1020_gougingfire_shiny.png"
+  }
+}

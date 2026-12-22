@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne.png": "normal_sprite:regular/0332_cacturne.png",
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne.png#alpha": "normal_sprite:alpha/regular/0332_cacturne.png",
+
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne_shiny.png": "normal_sprite:shiny/0332_cacturne_shiny.png",
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne_shiny.png#alpha": "normal_sprite:alpha/shiny/0332_cacturne_shiny.png",
+
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne.png#female": "normal_sprite:regular/0332_cacturne_female.png",
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne.png#female,alpha": "normal_sprite:alpha/regular/0332_cacturne_female.png",
+
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne_shiny.png#female": "normal_sprite:shiny/0332_cacturne_female_shiny.png",
+    "cobblemon:textures/pokemon/0332_cacturne/cacturne_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0332_cacturne_female_shiny.png"
+  }
+}

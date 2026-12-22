@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0987_fluttermane/fluttermane.png": "normal_sprite:regular/0987_fluttermane.png",
+    "cobblemon:textures/pokemon/0987_fluttermane/fluttermane.png#alpha": "normal_sprite:alpha/regular/0987_fluttermane.png",
+
+    "cobblemon:textures/pokemon/0987_fluttermane/fluttermane_shiny.png": "normal_sprite:shiny/0987_fluttermane_shiny.png",
+    "cobblemon:textures/pokemon/0987_fluttermane/fluttermane_shiny.png#alpha": "normal_sprite:alpha/shiny/0987_fluttermane_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0297_hariyama/hariyama.png": "normal_sprite:regular/0297_hariyama.png",
+    "cobblemon:textures/pokemon/0297_hariyama/hariyama.png#alpha": "normal_sprite:alpha/regular/0297_hariyama.png",
+
+    "cobblemon:textures/pokemon/0297_hariyama/hariyama_shiny.png": "normal_sprite:shiny/0297_hariyama_shiny.png",
+    "cobblemon:textures/pokemon/0297_hariyama/hariyama_shiny.png#alpha": "normal_sprite:alpha/shiny/0297_hariyama_shiny.png"
+  }
+}

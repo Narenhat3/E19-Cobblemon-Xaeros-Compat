@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0662_fletchinder/fletchinder.png": "normal_sprite:regular/0662_fletchinder.png",
+    "cobblemon:textures/pokemon/0662_fletchinder/fletchinder.png#alpha": "normal_sprite:alpha/regular/0662_fletchinder.png",
+
+    "cobblemon:textures/pokemon/0662_fletchinder/fletchinder_shiny.png": "normal_sprite:shiny/0662_fletchinder_shiny.png",
+    "cobblemon:textures/pokemon/0662_fletchinder/fletchinder_shiny.png#alpha": "normal_sprite:alpha/shiny/0662_fletchinder_shiny.png"
+  }
+}

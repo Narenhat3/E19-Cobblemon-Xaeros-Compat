@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0180_flaaffy/flaaffy.png": "normal_sprite:regular/0180_flaaffy.png",
+    "cobblemon:textures/pokemon/0180_flaaffy/flaaffy.png#alpha": "normal_sprite:alpha/regular/0180_flaaffy.png",
+
+    "cobblemon:textures/pokemon/0180_flaaffy/flaaffy_shiny.png": "normal_sprite:shiny/0180_flaaffy_shiny.png",
+    "cobblemon:textures/pokemon/0180_flaaffy/flaaffy_shiny.png#alpha": "normal_sprite:alpha/shiny/0180_flaaffy_shiny.png"
+  }
+}

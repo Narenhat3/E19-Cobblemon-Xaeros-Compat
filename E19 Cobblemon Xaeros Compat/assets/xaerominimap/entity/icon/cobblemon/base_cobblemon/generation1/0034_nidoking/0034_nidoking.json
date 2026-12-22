@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0034_nidoking/nidoking.png": "normal_sprite:regular/0034_nidoking.png",
+    "cobblemon:textures/pokemon/0034_nidoking/nidoking.png#alpha": "normal_sprite:alpha/regular/0034_nidoking.png",
+
+    "cobblemon:textures/pokemon/0034_nidoking/nidoking_shiny.png": "normal_sprite:shiny/0034_nidoking_shiny.png",
+    "cobblemon:textures/pokemon/0034_nidoking/nidoking_shiny.png#alpha": "normal_sprite:alpha/shiny/0034_nidoking_shiny.png"
+  }
+}

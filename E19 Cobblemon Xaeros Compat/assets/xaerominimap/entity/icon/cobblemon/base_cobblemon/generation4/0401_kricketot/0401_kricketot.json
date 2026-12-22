@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot.png": "normal_sprite:regular/0401_kricketot.png",
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot.png#alpha": "normal_sprite:alpha/regular/0401_kricketot.png",
+
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot_shiny.png": "normal_sprite:shiny/0401_kricketot_shiny.png",
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot_shiny.png#alpha": "normal_sprite:alpha/shiny/0401_kricketot_shiny.png",
+
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot.png#female": "normal_sprite:regular/0401_kricketot_female.png",
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot.png#female,alpha": "normal_sprite:alpha/regular/0401_kricketot_female.png",
+
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot_shiny.png#female": "normal_sprite:shiny/0401_kricketot_female_shiny.png",
+    "cobblemon:textures/pokemon/0401_kricketot/kricketot_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0401_kricketot_female_shiny.png"
+  }
+}

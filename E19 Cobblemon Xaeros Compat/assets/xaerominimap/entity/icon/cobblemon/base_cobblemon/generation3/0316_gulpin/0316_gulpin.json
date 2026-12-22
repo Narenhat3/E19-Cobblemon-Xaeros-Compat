@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin.png": "normal_sprite:regular/0316_gulpin.png",
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin.png#alpha": "normal_sprite:alpha/regular/0316_gulpin.png",
+
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin_shiny.png": "normal_sprite:shiny/0316_gulpin_shiny.png",
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin_shiny.png#alpha": "normal_sprite:alpha/shiny/0316_gulpin_shiny.png",
+
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin.png#female": "normal_sprite:regular/0316_gulpin_female.png",
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin.png#female,alpha": "normal_sprite:alpha/regular/0316_gulpin_female.png",
+
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin_shiny.png#female": "normal_sprite:shiny/0316_gulpin_female_shiny.png",
+    "cobblemon:textures/pokemon/0316_gulpin/gulpin_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0316_gulpin_female_shiny.png"
+  }
+}

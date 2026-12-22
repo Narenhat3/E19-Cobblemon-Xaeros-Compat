@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0179_mareep/mareep.png": "normal_sprite:regular/0179_mareep.png",
+    "cobblemon:textures/pokemon/0179_mareep/mareep.png#alpha": "normal_sprite:alpha/regular/0179_mareep.png",
+
+    "cobblemon:textures/pokemon/0179_mareep/mareep_shiny.png": "normal_sprite:shiny/0179_mareep_shiny.png",
+    "cobblemon:textures/pokemon/0179_mareep/mareep_shiny.png#alpha": "normal_sprite:alpha/shiny/0179_mareep_shiny.png",
+
+    "cobblemon:textures/pokemon/0179_mareep/mareep.png#sheared": "normal_sprite:regular/0179_mareep_sheared.png",
+    "cobblemon:textures/pokemon/0179_mareep/mareep.png#sheared,alpha": "normal_sprite:alpha/regular/0179_mareep_sheared.png",
+
+    "cobblemon:textures/pokemon/0179_mareep/mareep_shiny.png#sheared": "normal_sprite:shiny/0179_mareep_sheared_shiny.png",
+    "cobblemon:textures/pokemon/0179_mareep/mareep_shiny.png#sheared,alpha": "normal_sprite:alpha/shiny/0179_mareep_sheared_shiny.png"
+  }
+}

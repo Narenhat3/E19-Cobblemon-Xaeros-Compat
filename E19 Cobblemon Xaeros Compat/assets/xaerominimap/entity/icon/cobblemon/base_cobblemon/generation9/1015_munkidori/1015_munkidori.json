@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1015_munkidori/munkidori.png": "normal_sprite:regular/1015_munkidori.png",
+    "cobblemon:textures/pokemon/1015_munkidori/munkidori.png#alpha": "normal_sprite:alpha/regular/1015_munkidori.png",
+
+    "cobblemon:textures/pokemon/1015_munkidori/munkidori_shiny.png": "normal_sprite:shiny/1015_munkidori_shiny.png",
+    "cobblemon:textures/pokemon/1015_munkidori/munkidori_shiny.png#alpha": "normal_sprite:alpha/shiny/1015_munkidori_shiny.png"
+  }
+}

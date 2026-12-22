@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple.png": "normal_sprite:regular/0265_wurmple.png",
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple.png#alpha": "normal_sprite:alpha/regular/0265_wurmple.png",
+
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple_shiny.png": "normal_sprite:shiny/0265_wurmple_shiny.png",
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple_shiny.png#alpha": "normal_sprite:alpha/shiny/0265_wurmple_shiny.png",
+
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple.png#cascoon-cocoon": "normal_sprite:regular/0265_wurmple_cascoon.png",
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple.png#cascoon-cocoon,alpha": "normal_sprite:alpha/regular/0265_wurmple_cascoon.png",
+
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple_shiny.png#cascoon-cocoon": "normal_sprite:shiny/0265_wurmple_cascoon_shiny.png",
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple_shiny.png#cascoon-cocoon,alpha": "normal_sprite:alpha/shiny/0265_wurmple_cascoon_shiny.png",
+
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple.png#silcoon-cocoon": "normal_sprite:regular/0265_wurmple_silcoon.png",
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple.png#silcoon-cocoon,alpha": "normal_sprite:alpha/regular/0265_wurmple_silcoon.png",
+
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple_shiny.png#silcoon-cocoon": "normal_sprite:shiny/0265_wurmple_silcoon_shiny.png",
+    "cobblemon:textures/pokemon/0265_wurmple/wurmple_shiny.png#silcoon-cocoon,alpha": "normal_sprite:alpha/shiny/0265_wurmple_silcoon_shiny.png"
+  }
+}

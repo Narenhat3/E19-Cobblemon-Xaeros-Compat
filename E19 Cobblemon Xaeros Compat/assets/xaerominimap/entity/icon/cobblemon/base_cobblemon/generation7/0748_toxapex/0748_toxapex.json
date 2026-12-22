@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0748_toxapex/toxapex.png": "normal_sprite:regular/0748_toxapex.png",
+    "cobblemon:textures/pokemon/0748_toxapex/toxapex.png#alpha": "normal_sprite:alpha/regular/0748_toxapex.png",
+
+    "cobblemon:textures/pokemon/0748_toxapex/toxapex_shiny.png": "normal_sprite:shiny/0748_toxapex_shiny.png",
+    "cobblemon:textures/pokemon/0748_toxapex/toxapex_shiny.png#alpha": "normal_sprite:alpha/shiny/0748_toxapex_shiny.png"
+  }
+}

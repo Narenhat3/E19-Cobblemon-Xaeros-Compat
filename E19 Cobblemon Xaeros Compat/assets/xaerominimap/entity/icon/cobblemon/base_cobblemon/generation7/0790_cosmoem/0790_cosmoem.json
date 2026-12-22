@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0790_cosmoem/cosmoem.png": "normal_sprite:regular/0790_cosmoem.png",
+    "cobblemon:textures/pokemon/0790_cosmoem/cosmoem.png#alpha": "normal_sprite:alpha/regular/0790_cosmoem.png",
+
+    "cobblemon:textures/pokemon/0790_cosmoem/cosmoem_shiny.png": "normal_sprite:shiny/0790_cosmoem_shiny.png",
+    "cobblemon:textures/pokemon/0790_cosmoem/cosmoem_shiny.png#alpha": "normal_sprite:alpha/shiny/0790_cosmoem_shiny.png"
+  }
+}

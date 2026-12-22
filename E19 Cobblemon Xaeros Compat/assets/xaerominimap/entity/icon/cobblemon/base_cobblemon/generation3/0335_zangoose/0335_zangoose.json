@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0335_zangoose/zangoose.png": "normal_sprite:regular/0335_zangoose.png",
+    "cobblemon:textures/pokemon/0335_zangoose/zangoose.png#alpha": "normal_sprite:alpha/regular/0335_zangoose.png",
+
+    "cobblemon:textures/pokemon/0335_zangoose/zangoose_shiny.png": "normal_sprite:shiny/0335_zangoose_shiny.png",
+    "cobblemon:textures/pokemon/0335_zangoose/zangoose_shiny.png#alpha": "normal_sprite:alpha/shiny/0335_zangoose_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0322_numel/numel.png": "normal_sprite:regular/0322_numel.png",
+    "cobblemon:textures/pokemon/0322_numel/numel.png#alpha": "normal_sprite:alpha/regular/0322_numel.png",
+
+    "cobblemon:textures/pokemon/0322_numel/numel_shiny.png": "normal_sprite:shiny/0322_numel_shiny.png",
+    "cobblemon:textures/pokemon/0322_numel/numel_shiny.png#alpha": "normal_sprite:alpha/shiny/0322_numel_shiny.png",
+
+    "cobblemon:textures/pokemon/0322_numel/numel.png#female": "normal_sprite:regular/0322_numel_female.png",
+    "cobblemon:textures/pokemon/0322_numel/numel.png#female,alpha": "normal_sprite:alpha/regular/0322_numel_female.png",
+
+    "cobblemon:textures/pokemon/0322_numel/numel_shiny.png#female": "normal_sprite:shiny/0322_numel_female_shiny.png",
+    "cobblemon:textures/pokemon/0322_numel/numel_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0322_numel_female_shiny.png"
+  }
+}

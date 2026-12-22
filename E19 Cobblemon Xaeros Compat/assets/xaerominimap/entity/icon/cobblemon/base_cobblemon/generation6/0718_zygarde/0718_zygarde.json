@@ -1,0 +1,45 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde.png": "normal_sprite:regular/0718_zygarde_50.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_50.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_shiny.png": "normal_sprite:shiny/0718_zygarde_50_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_50_shiny.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_10.png": "normal_sprite:regular/0718_zygarde_10.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_10.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_10.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_10_shiny.png": "normal_sprite:shiny/0718_zygarde_10_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_10_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_10_shiny.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_50.png": "normal_sprite:regular/0718_zygarde_50.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_50.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_50.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_50_shiny.png": "normal_sprite:shiny/0718_zygarde_50_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_50_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_50_shiny.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_cell.png": "normal_sprite:regular/0718_zygarde_cell.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_cell.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_cell.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_cell_shiny.png": "normal_sprite:shiny/0718_zygarde_cell_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_cell_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_cell_shiny.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_complete.png": "normal_sprite:regular/0718_zygarde_complete.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_complete.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_complete.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_complete_shiny.png": "normal_sprite:shiny/0718_zygarde_complete_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_complete_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_complete_shiny.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_core.png": "normal_sprite:regular/0718_zygarde_core.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_core.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_core.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_core_shiny.png": "normal_sprite:shiny/0718_zygarde_core_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_core_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_core_shiny.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_mega.png": "normal_sprite:regular/0718_zygarde_mega.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_mega.png#alpha": "normal_sprite:alpha/regular/0718_zygarde_mega.png",
+
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_mega_shiny.png": "normal_sprite:shiny/0718_zygarde_mega_shiny.png",
+    "cobblemon:textures/pokemon/0718_zygarde/zygarde_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0718_zygarde_mega_shiny.png"
+  }
+}

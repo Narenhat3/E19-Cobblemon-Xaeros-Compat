@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel.png": "normal_sprite:regular/0215_sneasel.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel.png#alpha": "normal_sprite:alpha/regular/0215_sneasel.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_shiny.png": "normal_sprite:shiny/0215_sneasel_shiny.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_shiny.png#alpha": "normal_sprite:alpha/shiny/0215_sneasel_shiny.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel.png#female": "normal_sprite:regular/0215_sneasel_female.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel.png#female,alpha": "normal_sprite:alpha/regular/0215_sneasel_female.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_shiny.png#female": "normal_sprite:shiny/0215_sneasel_female_shiny.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0215_sneasel_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian.png": "normal_sprite:regular/0215_sneasel_hisuian.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian.png#alpha": "normal_sprite:alpha/regular/0215_sneasel_hisuian.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian_shiny.png": "normal_sprite:shiny/0215_sneasel_hisuian_shiny.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian_shiny.png#alpha": "normal_sprite:alpha/shiny/0215_sneasel_hisuian_shiny.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian.png#female": "normal_sprite:regular/0215_sneasel_hisuian_female.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian.png#female,alpha": "normal_sprite:alpha/regular/0215_sneasel_hisuian_female.png",
+
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian_shiny.png#female": "normal_sprite:shiny/0215_sneasel_hisuian_female_shiny.png",
+    "cobblemon:textures/pokemon/0215_sneasel/sneasel_hisuian_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0215_sneasel_hisuian_female_shiny.png"
+  }
+}

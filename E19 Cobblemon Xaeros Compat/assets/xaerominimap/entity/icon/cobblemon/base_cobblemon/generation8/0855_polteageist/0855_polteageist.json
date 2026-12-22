@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist.png": "normal_sprite:regular/0855_polteageist.png",
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist.png#alpha": "normal_sprite:alpha/regular/0855_polteageist.png",
+
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist_shiny.png": "normal_sprite:shiny/0855_polteageist_shiny.png",
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist_shiny.png#alpha": "normal_sprite:alpha/shiny/0855_polteageist_shiny.png",
+
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist.png#antique": "normal_sprite:regular/0855_polteageist_antique.png",
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist.png#antique,alpha": "normal_sprite:alpha/regular/0855_polteageist_antique.png",
+
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist_shiny.png#antique": "normal_sprite:shiny/0855_polteageist_antique_shiny.png",
+    "cobblemon:textures/pokemon/0855_polteageist/polteageist_shiny.png#antique,alpha": "normal_sprite:alpha/shiny/0855_polteageist_antique_shiny.png"
+  }
+}

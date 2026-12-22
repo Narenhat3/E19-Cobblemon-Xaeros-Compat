@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0378_regice/regice.png": "normal_sprite:regular/0378_regice.png",
+    "cobblemon:textures/pokemon/0378_regice/regice.png#alpha": "normal_sprite:alpha/regular/0378_regice.png",
+
+    "cobblemon:textures/pokemon/0378_regice/regice_shiny.png": "normal_sprite:shiny/0378_regice_shiny.png",
+    "cobblemon:textures/pokemon/0378_regice/regice_shiny.png#alpha": "normal_sprite:alpha/shiny/0378_regice_shiny.png"
+  }
+}

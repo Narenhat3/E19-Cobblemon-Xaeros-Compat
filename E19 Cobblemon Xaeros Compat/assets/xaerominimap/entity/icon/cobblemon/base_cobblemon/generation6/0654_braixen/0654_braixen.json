@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0654_braixen/braixen.png": "normal_sprite:regular/0654_braixen.png",
+    "cobblemon:textures/pokemon/0654_braixen/braixen.png#alpha": "normal_sprite:alpha/regular/0654_braixen.png",
+
+    "cobblemon:textures/pokemon/0654_braixen/braixen_shiny.png": "normal_sprite:shiny/0654_braixen_shiny.png",
+    "cobblemon:textures/pokemon/0654_braixen/braixen_shiny.png#alpha": "normal_sprite:alpha/shiny/0654_braixen_shiny.png",
+
+    "cobblemon:textures/pokemon/0654_braixen/braixen.png#cosmetic_item-silk_scarf": "normal_sprite:regular/0654_braixen_silk_scarf.png",
+    "cobblemon:textures/pokemon/0654_braixen/braixen.png#cosmetic_item-silk_scarf,alpha": "normal_sprite:alpha/regular/0654_braixen_silk_scarf.png",
+
+    "cobblemon:textures/pokemon/0654_braixen/braixen_shiny.png#cosmetic_item-silk_scarf": "normal_sprite:shiny/0654_braixen_silk_scarf_shiny.png",
+    "cobblemon:textures/pokemon/0654_braixen/braixen_shiny.png#cosmetic_item-silk_scarf,alpha": "normal_sprite:alpha/shiny/0654_braixen_silk_scarf_shiny.png"
+  }
+}

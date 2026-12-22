@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png": "normal_sprite:regular/0533_gurdurr.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#alpha": "normal_sprite:alpha/regular/0533_gurdurr.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png": "normal_sprite:shiny/0533_gurdurr_shiny.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#alpha": "normal_sprite:alpha/shiny/0533_gurdurr_shiny.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-copper": "normal_sprite:regular/0533_gurdurr_metals_copper.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-copper,alpha": "normal_sprite:alpha/regular/0533_gurdurr_metals_copper.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-copper": "normal_sprite:shiny/0533_gurdurr_metals_copper_shiny.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-copper,alpha": "normal_sprite:alpha/shiny/0533_gurdurr_metals_copper_shiny.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-gold": "normal_sprite:regular/0533_gurdurr_metals_gold.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-gold,alpha": "normal_sprite:alpha/regular/0533_gurdurr_metals_gold.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-gold": "normal_sprite:shiny/0533_gurdurr_metals_gold_shiny.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-gold,alpha": "normal_sprite:alpha/shiny/0533_gurdurr_metals_gold_shiny.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-iron": "normal_sprite:regular/0533_gurdurr_metals_iron.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-iron,alpha": "normal_sprite:alpha/regular/0533_gurdurr_metals_iron.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-iron": "normal_sprite:shiny/0533_gurdurr_metals_iron_shiny.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-iron,alpha": "normal_sprite:alpha/shiny/0533_gurdurr_metals_iron_shiny.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-netherite": "normal_sprite:regular/0533_gurdurr_metals_netherite.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr.png#metals-netherite,alpha": "normal_sprite:alpha/regular/0533_gurdurr_metals_netherite.png",
+
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-netherite": "normal_sprite:shiny/0533_gurdurr_metals_netherite_shiny.png",
+    "cobblemon:textures/pokemon/0533_gurdurr/gurdurr_shiny.png#metals-netherite,alpha": "normal_sprite:alpha/shiny/0533_gurdurr_metals_netherite_shiny.png"
+  }
+}

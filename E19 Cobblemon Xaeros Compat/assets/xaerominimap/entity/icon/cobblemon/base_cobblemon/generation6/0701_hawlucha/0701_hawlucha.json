@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha.png": "normal_sprite:regular/0701_hawlucha.png",
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha.png#alpha": "normal_sprite:alpha/regular/0701_hawlucha.png",
+
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_shiny.png": "normal_sprite:shiny/0701_hawlucha_shiny.png",
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_shiny.png#alpha": "normal_sprite:alpha/shiny/0701_hawlucha_shiny.png",
+
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_leafmask.png": "normal_sprite:regular/0701_hawlucha_leafmask.png",
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_leafmask.png#alpha": "normal_sprite:alpha/regular/0701_hawlucha_leafmask.png",
+
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_leafmask_shiny.png": "normal_sprite:shiny/0701_hawlucha_leafmask_shiny.png",
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_leafmask_shiny.png#alpha": "normal_sprite:alpha/shiny/0701_hawlucha_leafmask_shiny.png",
+
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_mega.png": "normal_sprite:regular/0701_hawlucha_mega.png",
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_mega.png#alpha": "normal_sprite:alpha/regular/0701_hawlucha_mega.png",
+
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_mega_shiny.png": "normal_sprite:shiny/0701_hawlucha_mega_shiny.png",
+    "cobblemon:textures/pokemon/0701_hawlucha/hawlucha_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0701_hawlucha_mega_shiny.png"
+  }
+}

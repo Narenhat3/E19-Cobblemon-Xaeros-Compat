@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff.png": "normal_sprite:regular/0744_rockruff.png",
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff.png#alpha": "normal_sprite:alpha/regular/0744_rockruff.png",
+
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff_shiny.png": "normal_sprite:shiny/0744_rockruff_shiny.png",
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff_shiny.png#alpha": "normal_sprite:alpha/shiny/0744_rockruff_shiny.png",
+
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff.png#dusk-form": "normal_sprite:regular/0744_rockruff_dusk.png",
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff.png#dusk-form,alpha": "normal_sprite:alpha/regular/0744_rockruff_dusk.png",
+
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff_shiny.png#dusk-form": "normal_sprite:shiny/0744_rockruff_dusk_shiny.png",
+    "cobblemon:textures/pokemon/0744_rockruff/rockruff_shiny.png#dusk-form,alpha": "normal_sprite:alpha/shiny/0744_rockruff_dusk_shiny.png"
+  }
+}

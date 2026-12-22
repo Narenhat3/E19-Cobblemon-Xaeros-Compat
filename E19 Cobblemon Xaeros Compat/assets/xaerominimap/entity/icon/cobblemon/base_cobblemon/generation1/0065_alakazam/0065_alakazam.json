@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png": "normal_sprite:regular/0065_alakazam.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#alpha": "normal_sprite:alpha/regular/0065_alakazam.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png": "normal_sprite:shiny/0065_alakazam_shiny.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#alpha": "normal_sprite:alpha/shiny/0065_alakazam_shiny.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#female": "normal_sprite:regular/0065_alakazam_female.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#female,alpha": "normal_sprite:alpha/regular/0065_alakazam_female.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#female": "normal_sprite:shiny/0065_alakazam_female_shiny.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0065_alakazam_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#color-black": "normal_sprite:regular/0065_alakazam_black.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#color-black,alpha": "normal_sprite:alpha/regular/0065_alakazam_black.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#color-black": "normal_sprite:shiny/0065_alakazam_black_shiny.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#color-black,alpha": "normal_sprite:alpha/shiny/0065_alakazam_black_shiny.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#color-black,female": "normal_sprite:regular/0065_alakazam_female_black.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam.png#color-black,female,alpha": "normal_sprite:alpha/regular/0065_alakazam_female_black.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#color-black,female": "normal_sprite:shiny/0065_alakazam_female_black_shiny.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_shiny.png#color-black,female,alpha": "normal_sprite:alpha/shiny/0065_alakazam_female_black_shiny.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_mega.png": "normal_sprite:regular/0065_alakazam_mega.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_mega.png#alpha": "normal_sprite:alpha/regular/0065_alakazam_mega.png",
+
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_mega_shiny.png": "normal_sprite:shiny/0065_alakazam_mega_shiny.png",
+    "cobblemon:textures/pokemon/0065_alakazam/alakazam_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0065_alakazam_mega_shiny.png"
+  }
+}

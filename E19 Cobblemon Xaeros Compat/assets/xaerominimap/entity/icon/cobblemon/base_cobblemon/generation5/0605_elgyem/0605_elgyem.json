@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0605_elgyem/elgyem.png": "normal_sprite:regular/0605_elgyem.png",
+    "cobblemon:textures/pokemon/0605_elgyem/elgyem.png#alpha": "normal_sprite:alpha/regular/0605_elgyem.png",
+
+    "cobblemon:textures/pokemon/0605_elgyem/elgyem_shiny.png": "normal_sprite:shiny/0605_elgyem_shiny.png",
+    "cobblemon:textures/pokemon/0605_elgyem/elgyem_shiny.png#alpha": "normal_sprite:alpha/shiny/0605_elgyem_shiny.png"
+  }
+}

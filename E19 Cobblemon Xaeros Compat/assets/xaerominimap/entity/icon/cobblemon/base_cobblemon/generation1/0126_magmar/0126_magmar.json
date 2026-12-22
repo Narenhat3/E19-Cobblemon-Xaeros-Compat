@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0126_magmar/magmar.png": "normal_sprite:regular/0126_magmar.png",
+    "cobblemon:textures/pokemon/0126_magmar/magmar.png#alpha": "normal_sprite:alpha/regular/0126_magmar.png",
+
+    "cobblemon:textures/pokemon/0126_magmar/magmar_shiny.png": "normal_sprite:shiny/0126_magmar_shiny.png",
+    "cobblemon:textures/pokemon/0126_magmar/magmar_shiny.png#alpha": "normal_sprite:alpha/shiny/0126_magmar_shiny.png"
+  }
+}

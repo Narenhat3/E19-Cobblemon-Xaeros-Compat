@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0596_galvantula/galvantula.png": "normal_sprite:regular/0596_galvantula.png",
+    "cobblemon:textures/pokemon/0596_galvantula/galvantula.png#alpha": "normal_sprite:alpha/regular/0596_galvantula.png",
+
+    "cobblemon:textures/pokemon/0596_galvantula/galvantula_shiny.png": "normal_sprite:shiny/0596_galvantula_shiny.png",
+    "cobblemon:textures/pokemon/0596_galvantula/galvantula_shiny.png#alpha": "normal_sprite:alpha/shiny/0596_galvantula_shiny.png"
+  }
+}

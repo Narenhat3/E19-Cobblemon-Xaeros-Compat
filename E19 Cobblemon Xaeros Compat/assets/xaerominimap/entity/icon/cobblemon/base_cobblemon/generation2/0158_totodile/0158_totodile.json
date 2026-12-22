@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0158_totodile/totodile.png": "normal_sprite:regular/0158_totodile.png",
+    "cobblemon:textures/pokemon/0158_totodile/totodile.png#alpha": "normal_sprite:alpha/regular/0158_totodile.png",
+
+    "cobblemon:textures/pokemon/0158_totodile/totodile_shiny.png": "normal_sprite:shiny/0158_totodile_shiny.png",
+    "cobblemon:textures/pokemon/0158_totodile/totodile_shiny.png#alpha": "normal_sprite:alpha/shiny/0158_totodile_shiny.png"
+  }
+}

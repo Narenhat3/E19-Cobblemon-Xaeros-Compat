@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0938_tadbulb/tadbulb.png": "normal_sprite:regular/0938_tadbulb.png",
+    "cobblemon:textures/pokemon/0938_tadbulb/tadbulb.png#alpha": "normal_sprite:alpha/regular/0938_tadbulb.png",
+
+    "cobblemon:textures/pokemon/0938_tadbulb/tadbulb_shiny.png": "normal_sprite:shiny/0938_tadbulb_shiny.png",
+    "cobblemon:textures/pokemon/0938_tadbulb/tadbulb_shiny.png#alpha": "normal_sprite:alpha/shiny/0938_tadbulb_shiny.png"
+  }
+}

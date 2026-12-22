@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume.png": "normal_sprite:regular/0045_vileplume.png",
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume.png#alpha": "normal_sprite:alpha/regular/0045_vileplume.png",
+
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_shiny.png": "normal_sprite:shiny/0045_vileplume_shiny.png",
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_shiny.png#alpha": "normal_sprite:alpha/shiny/0045_vileplume_shiny.png",
+
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume.png#female": "normal_sprite:regular/0045_vileplume_female.png",
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume.png#female,alpha": "normal_sprite:alpha/regular/0045_vileplume_female.png",
+
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_shiny.png#female": "normal_sprite:shiny/0045_vileplume_female_shiny.png",
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0045_vileplume_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_valencian.png": "normal_sprite:regular/0045_vileplume_valencian.png",
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_valencian.png#alpha": "normal_sprite:alpha/regular/0045_vileplume_valencian.png",
+
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_valencian_shiny.png": "normal_sprite:shiny/0045_vileplume_valencian_shiny.png",
+    "cobblemon:textures/pokemon/0045_vileplume/vileplume_valencian_shiny.png#alpha": "normal_sprite:alpha/shiny/0045_vileplume_valencian_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0167_spinarak/spinarak.png": "normal_sprite:regular/0167_spinarak.png",
+    "cobblemon:textures/pokemon/0167_spinarak/spinarak.png#alpha": "normal_sprite:alpha/regular/0167_spinarak.png",
+
+    "cobblemon:textures/pokemon/0167_spinarak/spinarak_shiny.png": "normal_sprite:shiny/0167_spinarak_shiny.png",
+    "cobblemon:textures/pokemon/0167_spinarak/spinarak_shiny.png#alpha": "normal_sprite:alpha/shiny/0167_spinarak_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0186_politoed/politoed.png": "normal_sprite:regular/0186_politoed.png",
+    "cobblemon:textures/pokemon/0186_politoed/politoed.png#alpha": "normal_sprite:alpha/regular/0186_politoed.png",
+
+    "cobblemon:textures/pokemon/0186_politoed/politoed_shiny.png": "normal_sprite:shiny/0186_politoed_shiny.png",
+    "cobblemon:textures/pokemon/0186_politoed/politoed_shiny.png#alpha": "normal_sprite:alpha/shiny/0186_politoed_shiny.png",
+
+    "cobblemon:textures/pokemon/0186_politoed/politoed.png#female": "normal_sprite:regular/0186_politoed_female.png",
+    "cobblemon:textures/pokemon/0186_politoed/politoed.png#female,alpha": "normal_sprite:alpha/regular/0186_politoed_female.png",
+
+    "cobblemon:textures/pokemon/0186_politoed/politoed_shiny.png#female": "normal_sprite:shiny/0186_politoed_female_shiny.png",
+    "cobblemon:textures/pokemon/0186_politoed/politoed_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0186_politoed_female_shiny.png"
+  }
+}

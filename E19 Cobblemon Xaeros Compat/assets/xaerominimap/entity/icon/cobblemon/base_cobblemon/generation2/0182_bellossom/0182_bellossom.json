@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom.png": "normal_sprite:regular/0182_bellossom.png",
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom.png#alpha": "normal_sprite:alpha/regular/0182_bellossom.png",
+
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom_shiny.png": "normal_sprite:shiny/0182_bellossom_shiny.png",
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom_shiny.png#alpha": "normal_sprite:alpha/shiny/0182_bellossom_shiny.png",
+
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom_valencian.png": "normal_sprite:regular/0182_bellossom_valencian.png",
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom_valencian.png#alpha": "normal_sprite:alpha/regular/0182_bellossom_valencian.png",
+
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom_valencian_shiny.png": "normal_sprite:shiny/0182_bellossom_valencian_shiny.png",
+    "cobblemon:textures/pokemon/0182_bellossom/bellossom_valencian_shiny.png#alpha": "normal_sprite:alpha/shiny/0182_bellossom_valencian_shiny.png"
+  }
+}

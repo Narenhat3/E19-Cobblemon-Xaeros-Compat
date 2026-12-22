@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu.png": "normal_sprite:regular/0787_tapubulu.png",
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu.png#alpha": "normal_sprite:alpha/regular/0787_tapubulu.png",
+
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu_shiny.png": "normal_sprite:shiny/0787_tapubulu_shiny.png",
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu_shiny.png#alpha": "normal_sprite:alpha/shiny/0787_tapubulu_shiny.png",
+
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu_zmove.png": "normal_sprite:regular/0787_tapubulu_zmove.png",
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu_zmove.png#alpha": "normal_sprite:alpha/regular/0787_tapubulu_zmove.png",
+
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu_zmove_shiny.png": "normal_sprite:shiny/0787_tapubulu_zmove_shiny.png",
+    "cobblemon:textures/pokemon/0787_tapubulu/tapubulu_zmove_shiny.png#alpha": "normal_sprite:alpha/shiny/0787_tapubulu_zmove_shiny.png"
+  }
+}

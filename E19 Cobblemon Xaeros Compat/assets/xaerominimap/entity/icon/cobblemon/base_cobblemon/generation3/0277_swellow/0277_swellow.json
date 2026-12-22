@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0277_swellow/swellow.png": "normal_sprite:regular/0277_swellow.png",
+    "cobblemon:textures/pokemon/0277_swellow/swellow.png#alpha": "normal_sprite:alpha/regular/0277_swellow.png",
+
+    "cobblemon:textures/pokemon/0277_swellow/swellow_shiny.png": "normal_sprite:shiny/0277_swellow_shiny.png",
+    "cobblemon:textures/pokemon/0277_swellow/swellow_shiny.png#alpha": "normal_sprite:alpha/shiny/0277_swellow_shiny.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite.png": "normal_sprite:regular/0149_dragonite.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite.png#alpha": "normal_sprite:alpha/regular/0149_dragonite.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png": "normal_sprite:shiny/0149_dragonite_shiny.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png#alpha": "normal_sprite:alpha/shiny/0149_dragonite_shiny.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite.png#cosmetic_item-bundle": "normal_sprite:regular/0149_dragonite_bundle.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite.png#cosmetic_item-bundle,alpha": "normal_sprite:alpha/regular/0149_dragonite_bundle.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png#cosmetic_item-bundle": "normal_sprite:shiny/0149_dragonite_bundle_shiny.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png#cosmetic_item-bundle,alpha": "normal_sprite:alpha/shiny/0149_dragonite_bundle_shiny.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite.png#cosmetic_item-chest": "normal_sprite:regular/0149_dragonite_bundle.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite.png#cosmetic_item-chest,alpha": "normal_sprite:alpha/regular/0149_dragonite_bundle.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png#cosmetic_item-chest": "normal_sprite:shiny/0149_dragonite_bundle_shiny.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png#cosmetic_item-chest,alpha": "normal_sprite:alpha/shiny/0149_dragonite_bundle_shiny.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_mega.png": "normal_sprite:regular/0149_dragonite_mega.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_mega.png#alpha": "normal_sprite:alpha/regular/0149_dragonite_mega.png",
+
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_mega_shiny.png": "normal_sprite:shiny/0149_dragonite_mega_shiny.png",
+    "cobblemon:textures/pokemon/0149_dragonite/dragonite_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0149_dragonite_mega_shiny.png"
+  }
+}

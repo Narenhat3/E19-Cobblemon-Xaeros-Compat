@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo.png": "normal_sprite:regular/0791_solgaleo.png",
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo.png#alpha": "normal_sprite:alpha/regular/0791_solgaleo.png",
+
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo_shiny.png": "normal_sprite:shiny/0791_solgaleo_shiny.png",
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo_shiny.png#alpha": "normal_sprite:alpha/shiny/0791_solgaleo_shiny.png",
+
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo_radiant_sun.png": "normal_sprite:regular/0791_solgaleo_radiant_sun.png",
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo_radiant_sun.png#alpha": "normal_sprite:alpha/regular/0791_solgaleo_radiant_sun.png",
+
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo_radiant_sun_shiny.png": "normal_sprite:shiny/0791_solgaleo_radiant_sun_shiny.png",
+    "cobblemon:textures/pokemon/0791_solgaleo/solgaleo_radiant_sun_shiny.png#alpha": "normal_sprite:alpha/shiny/0791_solgaleo_radiant_sun_shiny.png"
+  }
+}

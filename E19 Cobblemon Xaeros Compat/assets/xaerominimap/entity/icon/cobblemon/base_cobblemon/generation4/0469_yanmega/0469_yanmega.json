@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0469_yanmega/yanmega.png": "normal_sprite:regular/0469_yanmega.png",
+    "cobblemon:textures/pokemon/0469_yanmega/yanmega.png#alpha": "normal_sprite:alpha/regular/0469_yanmega.png",
+
+    "cobblemon:textures/pokemon/0469_yanmega/yanmega_shiny.png": "normal_sprite:shiny/0469_yanmega_shiny.png",
+    "cobblemon:textures/pokemon/0469_yanmega/yanmega_shiny.png#alpha": "normal_sprite:alpha/shiny/0469_yanmega_shiny.png"
+  }
+}

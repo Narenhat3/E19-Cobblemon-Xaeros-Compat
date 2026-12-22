@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1018_archaludon/archaludon.png": "normal_sprite:regular/1018_archaludon.png",
+    "cobblemon:textures/pokemon/1018_archaludon/archaludon.png#alpha": "normal_sprite:alpha/regular/1018_archaludon.png",
+
+    "cobblemon:textures/pokemon/1018_archaludon/archaludon_shiny.png": "normal_sprite:shiny/1018_archaludon_shiny.png",
+    "cobblemon:textures/pokemon/1018_archaludon/archaludon_shiny.png#alpha": "normal_sprite:alpha/shiny/1018_archaludon_shiny.png"
+  }
+}

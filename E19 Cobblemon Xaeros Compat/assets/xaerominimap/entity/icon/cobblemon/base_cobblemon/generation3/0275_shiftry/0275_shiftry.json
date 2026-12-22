@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry.png": "normal_sprite:regular/0275_shiftry.png",
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry.png#alpha": "normal_sprite:alpha/regular/0275_shiftry.png",
+
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry_shiny.png": "normal_sprite:shiny/0275_shiftry_shiny.png",
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry_shiny.png#alpha": "normal_sprite:alpha/shiny/0275_shiftry_shiny.png",
+
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry.png#female": "normal_sprite:regular/0275_shiftry_female.png",
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry.png#female,alpha": "normal_sprite:alpha/regular/0275_shiftry_female.png",
+
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry_shiny.png#female": "normal_sprite:shiny/0275_shiftry_female_shiny.png",
+    "cobblemon:textures/pokemon/0275_shiftry/shiftry_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0275_shiftry_female_shiny.png"
+  }
+}

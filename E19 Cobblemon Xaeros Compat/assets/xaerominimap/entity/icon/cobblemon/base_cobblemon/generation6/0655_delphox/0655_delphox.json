@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0655_delphox/delphox.png": "normal_sprite:regular/0655_delphox.png",
+    "cobblemon:textures/pokemon/0655_delphox/delphox.png#alpha": "normal_sprite:alpha/regular/0655_delphox.png",
+
+    "cobblemon:textures/pokemon/0655_delphox/delphox_shiny.png": "normal_sprite:shiny/0655_delphox_shiny.png",
+    "cobblemon:textures/pokemon/0655_delphox/delphox_shiny.png#alpha": "normal_sprite:alpha/shiny/0655_delphox_shiny.png",
+
+    "cobblemon:textures/pokemon/0655_delphox/delphox.png#cosmetic_item-silk_scarf": "normal_sprite:regular/0655_delphox_silk_scarf.png",
+    "cobblemon:textures/pokemon/0655_delphox/delphox.png#cosmetic_item-silk_scarf,alpha": "normal_sprite:alpha/regular/0655_delphox_silk_scarf.png",
+
+    "cobblemon:textures/pokemon/0655_delphox/delphox_shiny.png#cosmetic_item-silk_scarf": "normal_sprite:shiny/0655_delphox_silk_scarf_shiny.png",
+    "cobblemon:textures/pokemon/0655_delphox/delphox_shiny.png#cosmetic_item-silk_scarf,alpha": "normal_sprite:alpha/shiny/0655_delphox_silk_scarf_shiny.png",
+
+    "cobblemon:textures/pokemon/0655_delphox/delphox_mega.png": "normal_sprite:regular/0655_delphox_mega.png",
+    "cobblemon:textures/pokemon/0655_delphox/delphox_mega.png#alpha": "normal_sprite:alpha/regular/0655_delphox_mega.png",
+
+    "cobblemon:textures/pokemon/0655_delphox/delphox_mega_shiny.png": "normal_sprite:shiny/0655_delphox_mega_shiny.png",
+    "cobblemon:textures/pokemon/0655_delphox/delphox_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0655_delphox_mega_shiny.png"
+  }
+}

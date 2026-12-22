@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0940_wattrel/wattrel.png": "normal_sprite:regular/0940_wattrel.png",
+    "cobblemon:textures/pokemon/0940_wattrel/wattrel.png#alpha": "normal_sprite:alpha/regular/0940_wattrel.png",
+
+    "cobblemon:textures/pokemon/0940_wattrel/wattrel_shiny.png": "normal_sprite:shiny/0940_wattrel_shiny.png",
+    "cobblemon:textures/pokemon/0940_wattrel/wattrel_shiny.png#alpha": "normal_sprite:alpha/shiny/0940_wattrel_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0732_trumbeak/trumbeak.png": "normal_sprite:regular/0732_trumbeak.png",
+    "cobblemon:textures/pokemon/0732_trumbeak/trumbeak.png#alpha": "normal_sprite:alpha/regular/0732_trumbeak.png",
+
+    "cobblemon:textures/pokemon/0732_trumbeak/trumbeak_shiny.png": "normal_sprite:shiny/0732_trumbeak_shiny.png",
+    "cobblemon:textures/pokemon/0732_trumbeak/trumbeak_shiny.png#alpha": "normal_sprite:alpha/shiny/0732_trumbeak_shiny.png"
+  }
+}

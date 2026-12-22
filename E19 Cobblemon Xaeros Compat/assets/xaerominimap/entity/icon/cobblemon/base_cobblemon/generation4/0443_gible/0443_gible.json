@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0443_gible/gible.png": "normal_sprite:regular/0443_gible.png",
+    "cobblemon:textures/pokemon/0443_gible/gible.png#alpha": "normal_sprite:alpha/regular/0443_gible.png",
+
+    "cobblemon:textures/pokemon/0443_gible/gible_shiny.png": "normal_sprite:shiny/0443_gible_shiny.png",
+    "cobblemon:textures/pokemon/0443_gible/gible_shiny.png#alpha": "normal_sprite:alpha/shiny/0443_gible_shiny.png",
+
+    "cobblemon:textures/pokemon/0443_gible/gible.png#female": "normal_sprite:regular/0443_gible_female.png",
+    "cobblemon:textures/pokemon/0443_gible/gible.png#female,alpha": "normal_sprite:alpha/regular/0443_gible_female.png",
+
+    "cobblemon:textures/pokemon/0443_gible/gible_shiny.png#female": "normal_sprite:shiny/0443_gible_female_shiny.png",
+    "cobblemon:textures/pokemon/0443_gible/gible_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0443_gible_female_shiny.png"
+  }
+}

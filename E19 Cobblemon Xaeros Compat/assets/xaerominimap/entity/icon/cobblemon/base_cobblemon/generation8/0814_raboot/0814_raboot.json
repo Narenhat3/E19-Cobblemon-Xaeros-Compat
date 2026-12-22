@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0814_raboot/raboot.png": "normal_sprite:regular/0814_raboot.png",
+    "cobblemon:textures/pokemon/0814_raboot/raboot.png#alpha": "normal_sprite:alpha/regular/0814_raboot.png",
+
+    "cobblemon:textures/pokemon/0814_raboot/raboot_shiny.png": "normal_sprite:shiny/0814_raboot_shiny.png",
+    "cobblemon:textures/pokemon/0814_raboot/raboot_shiny.png#alpha": "normal_sprite:alpha/shiny/0814_raboot_shiny.png"
+  }
+}

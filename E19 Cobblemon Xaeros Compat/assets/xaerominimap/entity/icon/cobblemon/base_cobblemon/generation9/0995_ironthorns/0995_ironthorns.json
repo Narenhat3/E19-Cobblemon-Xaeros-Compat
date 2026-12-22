@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0995_ironthorns/ironthorns.png": "normal_sprite:regular/0995_ironthorns.png",
+    "cobblemon:textures/pokemon/0995_ironthorns/ironthorns.png#alpha": "normal_sprite:alpha/regular/0995_ironthorns.png",
+
+    "cobblemon:textures/pokemon/0995_ironthorns/ironthorns_shiny.png": "normal_sprite:shiny/0995_ironthorns_shiny.png",
+    "cobblemon:textures/pokemon/0995_ironthorns/ironthorns_shiny.png#alpha": "normal_sprite:alpha/shiny/0995_ironthorns_shiny.png"
+  }
+}

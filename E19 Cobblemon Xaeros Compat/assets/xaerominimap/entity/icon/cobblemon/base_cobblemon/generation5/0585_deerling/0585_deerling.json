@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0585_deerling/deerling_autumn.png": "normal_sprite:regular/0585_deerling_autumn.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_autumn.png#alpha": "normal_sprite:alpha/regular/0585_deerling_autumn.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_autumn_shiny.png": "normal_sprite:shiny/0585_deerling_autumn_shiny.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_autumn_shiny.png#alpha": "normal_sprite:alpha/shiny/0585_deerling_autumn_shiny.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring.png": "normal_sprite:regular/0585_deerling_spring.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring.png#alpha": "normal_sprite:alpha/regular/0585_deerling_spring.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring_shiny.png": "normal_sprite:shiny/0585_deerling_spring_shiny.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring_shiny.png#alpha": "normal_sprite:alpha/shiny/0585_deerling_spring_shiny.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring.png#spring": "normal_sprite:regular/0585_deerling_spring.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring.png#spring,alpha": "normal_sprite:alpha/regular/0585_deerling_spring.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring_shiny.png#spring": "normal_sprite:shiny/0585_deerling_spring_shiny.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_spring_shiny.png#spring,alpha": "normal_sprite:alpha/shiny/0585_deerling_spring_shiny.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_summer.png": "normal_sprite:regular/0585_deerling_summer.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_summer.png#alpha": "normal_sprite:alpha/regular/0585_deerling_summer.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_summer_shiny.png": "normal_sprite:shiny/0585_deerling_summer_shiny.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_summer_shiny.png#alpha": "normal_sprite:alpha/shiny/0585_deerling_summer_shiny.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_winter.png": "normal_sprite:regular/0585_deerling_winter.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_winter.png#alpha": "normal_sprite:alpha/regular/0585_deerling_winter.png",
+
+    "cobblemon:textures/pokemon/0585_deerling/deerling_winter_shiny.png": "normal_sprite:shiny/0585_deerling_winter_shiny.png",
+    "cobblemon:textures/pokemon/0585_deerling/deerling_winter_shiny.png#alpha": "normal_sprite:alpha/shiny/0585_deerling_winter_shiny.png"
+  }
+}

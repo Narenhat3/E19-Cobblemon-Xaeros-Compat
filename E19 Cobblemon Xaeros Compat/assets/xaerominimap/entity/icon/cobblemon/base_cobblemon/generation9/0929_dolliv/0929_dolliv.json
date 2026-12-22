@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0929_dolliv/dolliv.png": "normal_sprite:regular/0929_dolliv.png",
+    "cobblemon:textures/pokemon/0929_dolliv/dolliv.png#alpha": "normal_sprite:alpha/regular/0929_dolliv.png",
+
+    "cobblemon:textures/pokemon/0929_dolliv/dolliv_shiny.png": "normal_sprite:shiny/0929_dolliv_shiny.png",
+    "cobblemon:textures/pokemon/0929_dolliv/dolliv_shiny.png#alpha": "normal_sprite:alpha/shiny/0929_dolliv_shiny.png"
+  }
+}

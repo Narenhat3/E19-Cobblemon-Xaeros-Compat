@@ -1,0 +1,207 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png": "normal_sprite:regular/0832_dubwool.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#alpha": "normal_sprite:alpha/regular/0832_dubwool.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png": "normal_sprite:shiny/0832_dubwool_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#alpha": "normal_sprite:alpha/shiny/0832_dubwool_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-black": "normal_sprite:regular/0832_dubwool_black.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-black,alpha": "normal_sprite:alpha/regular/0832_dubwool_black.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-black": "normal_sprite:shiny/0832_dubwool_black_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-black,alpha": "normal_sprite:alpha/shiny/0832_dubwool_black_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-black,sheared": "normal_sprite:regular/0832_dubwool_sheared_black.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-black,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_black.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-black,sheared": "normal_sprite:shiny/0832_dubwool_sheared_black_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-black,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_black_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-blue": "normal_sprite:regular/0832_dubwool_blue.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-blue,alpha": "normal_sprite:alpha/regular/0832_dubwool_blue.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-blue": "normal_sprite:shiny/0832_dubwool_blue_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-blue,alpha": "normal_sprite:alpha/shiny/0832_dubwool_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-blue,sheared": "normal_sprite:regular/0832_dubwool_sheared_blue.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-blue,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_blue.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-blue,sheared": "normal_sprite:shiny/0832_dubwool_sheared_blue_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-blue,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-brown": "normal_sprite:regular/0832_dubwool_brown.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-brown,alpha": "normal_sprite:alpha/regular/0832_dubwool_brown.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-brown": "normal_sprite:shiny/0832_dubwool_brown_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-brown,alpha": "normal_sprite:alpha/shiny/0832_dubwool_brown_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-brown,sheared": "normal_sprite:regular/0832_dubwool_sheared_brown.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-brown,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_brown.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-brown,sheared": "normal_sprite:shiny/0832_dubwool_sheared_brown_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-brown,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_brown_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-cyan": "normal_sprite:regular/0832_dubwool_cyan.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-cyan,alpha": "normal_sprite:alpha/regular/0832_dubwool_cyan.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-cyan": "normal_sprite:shiny/0832_dubwool_cyan_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-cyan,alpha": "normal_sprite:alpha/shiny/0832_dubwool_cyan_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-cyan,sheared": "normal_sprite:regular/0832_dubwool_sheared_cyan.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-cyan,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_cyan.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-cyan,sheared": "normal_sprite:shiny/0832_dubwool_sheared_cyan_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-cyan,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_cyan_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-gray": "normal_sprite:regular/0832_dubwool_gray.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-gray,alpha": "normal_sprite:alpha/regular/0832_dubwool_gray.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-gray": "normal_sprite:shiny/0832_dubwool_gray_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-gray,alpha": "normal_sprite:alpha/shiny/0832_dubwool_gray_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-gray,sheared": "normal_sprite:regular/0832_dubwool_sheared_gray.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-gray,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_gray.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-gray,sheared": "normal_sprite:shiny/0832_dubwool_sheared_gray_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-gray,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_gray_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-green": "normal_sprite:regular/0832_dubwool_green.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-green,alpha": "normal_sprite:alpha/regular/0832_dubwool_green.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-green": "normal_sprite:shiny/0832_dubwool_green_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-green,alpha": "normal_sprite:alpha/shiny/0832_dubwool_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-green,sheared": "normal_sprite:regular/0832_dubwool_sheared_green.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-green,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_green.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-green,sheared": "normal_sprite:shiny/0832_dubwool_sheared_green_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-green,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_green_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_blue": "normal_sprite:regular/0832_dubwool_light_blue.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_blue,alpha": "normal_sprite:alpha/regular/0832_dubwool_light_blue.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_blue": "normal_sprite:shiny/0832_dubwool_light_blue_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_blue,alpha": "normal_sprite:alpha/shiny/0832_dubwool_light_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_blue,sheared": "normal_sprite:regular/0832_dubwool_sheared_light_blue.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_blue,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_light_blue.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_blue,sheared": "normal_sprite:shiny/0832_dubwool_sheared_light_blue_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_blue,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_light_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_gray": "normal_sprite:regular/0832_dubwool_light_gray.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_gray,alpha": "normal_sprite:alpha/regular/0832_dubwool_light_gray.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_gray": "normal_sprite:shiny/0832_dubwool_light_gray_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_gray,alpha": "normal_sprite:alpha/shiny/0832_dubwool_light_gray_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_gray,sheared": "normal_sprite:regular/0832_dubwool_sheared_light_gray.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-light_gray,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_light_gray.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_gray,sheared": "normal_sprite:shiny/0832_dubwool_sheared_light_gray_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-light_gray,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_light_gray_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-lime": "normal_sprite:regular/0832_dubwool_lime.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-lime,alpha": "normal_sprite:alpha/regular/0832_dubwool_lime.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-lime": "normal_sprite:shiny/0832_dubwool_lime_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-lime,alpha": "normal_sprite:alpha/shiny/0832_dubwool_lime_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-lime,sheared": "normal_sprite:regular/0832_dubwool_sheared_lime.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-lime,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_lime.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-lime,sheared": "normal_sprite:shiny/0832_dubwool_sheared_lime_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-lime,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_lime_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-magenta": "normal_sprite:regular/0832_dubwool_magenta.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-magenta,alpha": "normal_sprite:alpha/regular/0832_dubwool_magenta.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-magenta": "normal_sprite:shiny/0832_dubwool_magenta_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-magenta,alpha": "normal_sprite:alpha/shiny/0832_dubwool_magenta_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-magenta,sheared": "normal_sprite:regular/0832_dubwool_sheared_magenta.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-magenta,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_magenta.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-magenta,sheared": "normal_sprite:shiny/0832_dubwool_sheared_magenta_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-magenta,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_magenta_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-orange": "normal_sprite:regular/0832_dubwool_orange.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-orange,alpha": "normal_sprite:alpha/regular/0832_dubwool_orange.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-orange": "normal_sprite:shiny/0832_dubwool_orange_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-orange,alpha": "normal_sprite:alpha/shiny/0832_dubwool_orange_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-orange,sheared": "normal_sprite:regular/0832_dubwool_sheared_orange.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-orange,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_orange.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-orange,sheared": "normal_sprite:shiny/0832_dubwool_sheared_orange_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-orange,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_orange_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-pink": "normal_sprite:regular/0832_dubwool_pink.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-pink,alpha": "normal_sprite:alpha/regular/0832_dubwool_pink.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-pink": "normal_sprite:shiny/0832_dubwool_pink_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-pink,alpha": "normal_sprite:alpha/shiny/0832_dubwool_pink_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-pink,sheared": "normal_sprite:regular/0832_dubwool_sheared_pink.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-pink,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_pink.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-pink,sheared": "normal_sprite:shiny/0832_dubwool_sheared_pink_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-pink,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_pink_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-purple": "normal_sprite:regular/0832_dubwool_purple.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-purple,alpha": "normal_sprite:alpha/regular/0832_dubwool_purple.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-purple": "normal_sprite:shiny/0832_dubwool_purple_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-purple,alpha": "normal_sprite:alpha/shiny/0832_dubwool_purple_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-purple,sheared": "normal_sprite:regular/0832_dubwool_sheared_purple.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-purple,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_purple.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-purple,sheared": "normal_sprite:shiny/0832_dubwool_sheared_purple_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-purple,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_purple_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-red": "normal_sprite:regular/0832_dubwool_red.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-red,alpha": "normal_sprite:alpha/regular/0832_dubwool_red.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-red": "normal_sprite:shiny/0832_dubwool_red_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-red,alpha": "normal_sprite:alpha/shiny/0832_dubwool_red_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-red,sheared": "normal_sprite:regular/0832_dubwool_sheared_red.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-red,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_red.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-red,sheared": "normal_sprite:shiny/0832_dubwool_sheared_red_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-red,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_red_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-white": "normal_sprite:regular/0832_dubwool_white.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-white,alpha": "normal_sprite:alpha/regular/0832_dubwool_white.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-white": "normal_sprite:shiny/0832_dubwool_white_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-white,alpha": "normal_sprite:alpha/shiny/0832_dubwool_white_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-white,sheared": "normal_sprite:regular/0832_dubwool_sheared_white.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-white,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_white.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-white,sheared": "normal_sprite:shiny/0832_dubwool_sheared_white_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-white,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_white_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-yellow": "normal_sprite:regular/0832_dubwool_yellow.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-yellow,alpha": "normal_sprite:alpha/regular/0832_dubwool_yellow.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-yellow": "normal_sprite:shiny/0832_dubwool_yellow_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-yellow,alpha": "normal_sprite:alpha/shiny/0832_dubwool_yellow_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-yellow,sheared": "normal_sprite:regular/0832_dubwool_sheared_yellow.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#color-yellow,sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared_yellow.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-yellow,sheared": "normal_sprite:shiny/0832_dubwool_sheared_yellow_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#color-yellow,sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_yellow_shiny.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#sheared": "normal_sprite:regular/0832_dubwool_sheared.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool.png#sheared,alpha": "normal_sprite:alpha/regular/0832_dubwool_sheared.png",
+
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#sheared": "normal_sprite:shiny/0832_dubwool_sheared_shiny.png",
+    "cobblemon:textures/pokemon/0832_dubwool/dubwool_shiny.png#sheared,alpha": "normal_sprite:alpha/shiny/0832_dubwool_sheared_shiny.png"
+  }
+}

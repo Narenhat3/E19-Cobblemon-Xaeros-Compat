@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0874_stonjourner/stonjourner.png": "normal_sprite:regular/0874_stonjourner.png",
+    "cobblemon:textures/pokemon/0874_stonjourner/stonjourner.png#alpha": "normal_sprite:alpha/regular/0874_stonjourner.png",
+
+    "cobblemon:textures/pokemon/0874_stonjourner/stonjourner_shiny.png": "normal_sprite:shiny/0874_stonjourner_shiny.png",
+    "cobblemon:textures/pokemon/0874_stonjourner/stonjourner_shiny.png#alpha": "normal_sprite:alpha/shiny/0874_stonjourner_shiny.png"
+  }
+}

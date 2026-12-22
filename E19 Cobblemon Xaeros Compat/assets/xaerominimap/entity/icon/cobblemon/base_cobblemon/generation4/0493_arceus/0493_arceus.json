@@ -1,0 +1,117 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0493_arceus/arceus.png": "normal_sprite:regular/0493_arceus.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus.png#alpha": "normal_sprite:alpha/regular/0493_arceus.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_shiny.png": "normal_sprite:shiny/0493_arceus_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_bug.png": "normal_sprite:regular/0493_arceus_bug.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_bug.png#alpha": "normal_sprite:alpha/regular/0493_arceus_bug.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_bug_shiny.png": "normal_sprite:shiny/0493_arceus_bug_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_bug_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_bug_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dark.png": "normal_sprite:regular/0493_arceus_dark.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dark.png#alpha": "normal_sprite:alpha/regular/0493_arceus_dark.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dark_shiny.png": "normal_sprite:shiny/0493_arceus_dark_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dark_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_dark_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dragon.png": "normal_sprite:regular/0493_arceus_dragon.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dragon.png#alpha": "normal_sprite:alpha/regular/0493_arceus_dragon.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dragon_shiny.png": "normal_sprite:shiny/0493_arceus_dragon_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_dragon_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_dragon_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_electric.png": "normal_sprite:regular/0493_arceus_electric.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_electric.png#alpha": "normal_sprite:alpha/regular/0493_arceus_electric.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_electric_shiny.png": "normal_sprite:shiny/0493_arceus_electric_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_electric_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_electric_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fairy.png": "normal_sprite:regular/0493_arceus_fairy.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fairy.png#alpha": "normal_sprite:alpha/regular/0493_arceus_fairy.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fairy_shiny.png": "normal_sprite:shiny/0493_arceus_fairy_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fairy_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_fairy_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fighting.png": "normal_sprite:regular/0493_arceus_fighting.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fighting.png#alpha": "normal_sprite:alpha/regular/0493_arceus_fighting.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fighting_shiny.png": "normal_sprite:shiny/0493_arceus_fighting_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fighting_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_fighting_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fire.png": "normal_sprite:regular/0493_arceus_fire.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fire.png#alpha": "normal_sprite:alpha/regular/0493_arceus_fire.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fire_shiny.png": "normal_sprite:shiny/0493_arceus_fire_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_fire_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_fire_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_flying.png": "normal_sprite:regular/0493_arceus_flying.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_flying.png#alpha": "normal_sprite:alpha/regular/0493_arceus_flying.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_flying_shiny.png": "normal_sprite:shiny/0493_arceus_flying_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_flying_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_flying_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ghost.png": "normal_sprite:regular/0493_arceus_ghost.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ghost.png#alpha": "normal_sprite:alpha/regular/0493_arceus_ghost.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ghost_shiny.png": "normal_sprite:shiny/0493_arceus_ghost_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ghost_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_ghost_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_grass.png": "normal_sprite:regular/0493_arceus_grass.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_grass.png#alpha": "normal_sprite:alpha/regular/0493_arceus_grass.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_grass_shiny.png": "normal_sprite:shiny/0493_arceus_grass_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_grass_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_grass_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ground.png": "normal_sprite:regular/0493_arceus_ground.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ground.png#alpha": "normal_sprite:alpha/regular/0493_arceus_ground.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ground_shiny.png": "normal_sprite:shiny/0493_arceus_ground_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ground_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_ground_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ice.png": "normal_sprite:regular/0493_arceus_ice.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ice.png#alpha": "normal_sprite:alpha/regular/0493_arceus_ice.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ice_shiny.png": "normal_sprite:shiny/0493_arceus_ice_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_ice_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_ice_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_legend.png": "normal_sprite:regular/0493_arceus_legend.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_legend.png#alpha": "normal_sprite:alpha/regular/0493_arceus_legend.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_legend_shiny.png": "normal_sprite:shiny/0493_arceus_legend_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_legend_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_legend_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_poison.png": "normal_sprite:regular/0493_arceus_poison.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_poison.png#alpha": "normal_sprite:alpha/regular/0493_arceus_poison.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_poison_shiny.png": "normal_sprite:shiny/0493_arceus_poison_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_poison_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_poison_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_psychic.png": "normal_sprite:regular/0493_arceus_psychic.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_psychic.png#alpha": "normal_sprite:alpha/regular/0493_arceus_psychic.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_psychic_shiny.png": "normal_sprite:shiny/0493_arceus_psychic_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_psychic_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_psychic_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_rock.png": "normal_sprite:regular/0493_arceus_rock.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_rock.png#alpha": "normal_sprite:alpha/regular/0493_arceus_rock.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_rock_shiny.png": "normal_sprite:shiny/0493_arceus_rock_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_rock_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_rock_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_steel.png": "normal_sprite:regular/0493_arceus_steel.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_steel.png#alpha": "normal_sprite:alpha/regular/0493_arceus_steel.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_steel_shiny.png": "normal_sprite:shiny/0493_arceus_steel_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_steel_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_steel_shiny.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_water.png": "normal_sprite:regular/0493_arceus_water.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_water.png#alpha": "normal_sprite:alpha/regular/0493_arceus_water.png",
+
+    "cobblemon:textures/pokemon/0493_arceus/arceus_water_shiny.png": "normal_sprite:shiny/0493_arceus_water_shiny.png",
+    "cobblemon:textures/pokemon/0493_arceus/arceus_water_shiny.png#alpha": "normal_sprite:alpha/shiny/0493_arceus_water_shiny.png"
+  }
+}

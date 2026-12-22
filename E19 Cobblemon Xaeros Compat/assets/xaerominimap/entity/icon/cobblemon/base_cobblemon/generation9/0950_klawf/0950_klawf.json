@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0950_klawf/klawf.png": "normal_sprite:regular/0950_klawf.png",
+    "cobblemon:textures/pokemon/0950_klawf/klawf.png#alpha": "normal_sprite:alpha/regular/0950_klawf.png",
+
+    "cobblemon:textures/pokemon/0950_klawf/klawf_shiny.png": "normal_sprite:shiny/0950_klawf_shiny.png",
+    "cobblemon:textures/pokemon/0950_klawf/klawf_shiny.png#alpha": "normal_sprite:alpha/shiny/0950_klawf_shiny.png"
+  }
+}

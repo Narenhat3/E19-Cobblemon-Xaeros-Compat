@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime.png": "normal_sprite:regular/0122_mr_mime.png",
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime.png#alpha": "normal_sprite:alpha/regular/0122_mr_mime.png",
+
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime_shiny.png": "normal_sprite:shiny/0122_mr_mime_shiny.png",
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime_shiny.png#alpha": "normal_sprite:alpha/shiny/0122_mr_mime_shiny.png",
+
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime_galarian.png": "normal_sprite:regular/0122_mr_mime_galarian.png",
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime_galarian.png#alpha": "normal_sprite:alpha/regular/0122_mr_mime_galarian.png",
+
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime_galarian_shiny.png": "normal_sprite:shiny/0122_mr_mime_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0122_mrmime/mr_mime_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0122_mr_mime_galarian_shiny.png"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_1.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_1.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_2.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_2.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_3.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_3.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_4.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_4.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_5.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_5.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_6.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_6.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_7.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_7.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_8.png": "normal_sprite:regular/0937_ceruledge.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_8.png#alpha": "normal_sprite:alpha/regular/0937_ceruledge.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_1.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_1.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_2.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_2.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_3.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_3.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_4.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_4.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_5.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_5.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_6.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_6.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_7.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_7.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png",
+
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_8.png": "normal_sprite:shiny/0937_ceruledge_shiny.png",
+    "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_8.png#alpha": "normal_sprite:alpha/shiny/0937_ceruledge_shiny.png"
+  }
+}

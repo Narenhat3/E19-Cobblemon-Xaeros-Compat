@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0119_seaking/seaking.png": "normal_sprite:regular/0119_seaking.png",
+    "cobblemon:textures/pokemon/0119_seaking/seaking.png#alpha": "normal_sprite:alpha/regular/0119_seaking.png",
+
+    "cobblemon:textures/pokemon/0119_seaking/seaking_shiny.png": "normal_sprite:shiny/0119_seaking_shiny.png",
+    "cobblemon:textures/pokemon/0119_seaking/seaking_shiny.png#alpha": "normal_sprite:alpha/shiny/0119_seaking_shiny.png",
+
+    "cobblemon:textures/pokemon/0119_seaking/seaking.png#female": "normal_sprite:regular/0119_seaking_female.png",
+    "cobblemon:textures/pokemon/0119_seaking/seaking.png#female,alpha": "normal_sprite:alpha/regular/0119_seaking_female.png",
+
+    "cobblemon:textures/pokemon/0119_seaking/seaking_shiny.png#female": "normal_sprite:shiny/0119_seaking_female_shiny.png",
+    "cobblemon:textures/pokemon/0119_seaking/seaking_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0119_seaking_female_shiny.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-average": "normal_sprite:regular/0711_gourgeist.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-average,alpha": "normal_sprite:alpha/regular/0711_gourgeist.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-average": "normal_sprite:shiny/0711_gourgeist_shiny.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-average,alpha": "normal_sprite:alpha/shiny/0711_gourgeist_shiny.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-large": "normal_sprite:regular/0711_gourgeist_large.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-large,alpha": "normal_sprite:alpha/regular/0711_gourgeist_large.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-large": "normal_sprite:shiny/0711_gourgeist_large_shiny.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-large,alpha": "normal_sprite:alpha/shiny/0711_gourgeist_large_shiny.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-small": "normal_sprite:regular/0711_gourgeist_small.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-small,alpha": "normal_sprite:alpha/regular/0711_gourgeist_small.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-small": "normal_sprite:shiny/0711_gourgeist_small_shiny.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-small,alpha": "normal_sprite:alpha/shiny/0711_gourgeist_small_shiny.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-super": "normal_sprite:regular/0711_gourgeist_super.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist.png#pumpkin-size-super,alpha": "normal_sprite:alpha/regular/0711_gourgeist_super.png",
+
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-super": "normal_sprite:shiny/0711_gourgeist_super_shiny.png",
+    "cobblemon:textures/pokemon/0711_gourgeist/gourgeist_shiny.png#pumpkin-size-super,alpha": "normal_sprite:alpha/shiny/0711_gourgeist_super_shiny.png"
+  }
+}

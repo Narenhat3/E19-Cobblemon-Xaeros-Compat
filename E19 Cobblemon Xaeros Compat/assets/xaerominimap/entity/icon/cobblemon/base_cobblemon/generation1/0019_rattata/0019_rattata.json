@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0019_rattata/rattata.png": "normal_sprite:regular/0019_rattata.png",
+    "cobblemon:textures/pokemon/0019_rattata/rattata.png#alpha": "normal_sprite:alpha/regular/0019_rattata.png",
+
+    "cobblemon:textures/pokemon/0019_rattata/rattata_shiny.png": "normal_sprite:shiny/0019_rattata_shiny.png",
+    "cobblemon:textures/pokemon/0019_rattata/rattata_shiny.png#alpha": "normal_sprite:alpha/shiny/0019_rattata_shiny.png",
+
+    "cobblemon:textures/pokemon/0019_rattata/rattata.png#female": "normal_sprite:regular/0019_rattata_female.png",
+    "cobblemon:textures/pokemon/0019_rattata/rattata.png#female,alpha": "normal_sprite:alpha/regular/0019_rattata_female.png",
+
+    "cobblemon:textures/pokemon/0019_rattata/rattata_shiny.png#female": "normal_sprite:shiny/0019_rattata_female_shiny.png",
+    "cobblemon:textures/pokemon/0019_rattata/rattata_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0019_rattata_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0019_rattata/rattata_alolan.png": "normal_sprite:regular/0019_rattata_alolan.png",
+    "cobblemon:textures/pokemon/0019_rattata/rattata_alolan.png#alpha": "normal_sprite:alpha/regular/0019_rattata_alolan.png",
+
+    "cobblemon:textures/pokemon/0019_rattata/rattata_alolan_shiny.png": "normal_sprite:shiny/0019_rattata_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0019_rattata/rattata_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0019_rattata_alolan_shiny.png"
+  }
+}

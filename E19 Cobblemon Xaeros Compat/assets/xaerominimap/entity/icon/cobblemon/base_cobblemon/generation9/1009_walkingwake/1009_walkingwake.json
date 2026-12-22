@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1009_walkingwake/walkingwake.png": "normal_sprite:regular/1009_walkingwake.png",
+    "cobblemon:textures/pokemon/1009_walkingwake/walkingwake.png#alpha": "normal_sprite:alpha/regular/1009_walkingwake.png",
+
+    "cobblemon:textures/pokemon/1009_walkingwake/walkingwake_shiny.png": "normal_sprite:shiny/1009_walkingwake_shiny.png",
+    "cobblemon:textures/pokemon/1009_walkingwake/walkingwake_shiny.png#alpha": "normal_sprite:alpha/shiny/1009_walkingwake_shiny.png"
+  }
+}

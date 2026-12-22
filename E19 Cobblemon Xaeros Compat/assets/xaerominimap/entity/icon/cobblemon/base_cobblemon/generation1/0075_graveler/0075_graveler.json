@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0075_graveler/graveler.png": "normal_sprite:regular/0075_graveler.png",
+    "cobblemon:textures/pokemon/0075_graveler/graveler.png#alpha": "normal_sprite:alpha/regular/0075_graveler.png",
+
+    "cobblemon:textures/pokemon/0075_graveler/graveler_shiny.png": "normal_sprite:shiny/0075_graveler_shiny.png",
+    "cobblemon:textures/pokemon/0075_graveler/graveler_shiny.png#alpha": "normal_sprite:alpha/shiny/0075_graveler_shiny.png",
+
+    "cobblemon:textures/pokemon/0075_graveler/graveler_alolan.png": "normal_sprite:regular/0075_graveler_alolan.png",
+    "cobblemon:textures/pokemon/0075_graveler/graveler_alolan.png#alpha": "normal_sprite:alpha/regular/0075_graveler_alolan.png",
+
+    "cobblemon:textures/pokemon/0075_graveler/graveler_alolan_shiny.png": "normal_sprite:shiny/0075_graveler_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0075_graveler/graveler_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0075_graveler_alolan_shiny.png"
+  }
+}

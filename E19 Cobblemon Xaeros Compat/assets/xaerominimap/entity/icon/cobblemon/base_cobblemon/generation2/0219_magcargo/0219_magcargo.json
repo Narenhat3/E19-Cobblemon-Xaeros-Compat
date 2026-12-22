@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0219_magcargo/magcargo.png": "normal_sprite:regular/0219_magcargo.png",
+    "cobblemon:textures/pokemon/0219_magcargo/magcargo.png#alpha": "normal_sprite:alpha/regular/0219_magcargo.png",
+
+    "cobblemon:textures/pokemon/0219_magcargo/magcargo_shiny.png": "normal_sprite:shiny/0219_magcargo_shiny.png",
+    "cobblemon:textures/pokemon/0219_magcargo/magcargo_shiny.png#alpha": "normal_sprite:alpha/shiny/0219_magcargo_shiny.png"
+  }
+}

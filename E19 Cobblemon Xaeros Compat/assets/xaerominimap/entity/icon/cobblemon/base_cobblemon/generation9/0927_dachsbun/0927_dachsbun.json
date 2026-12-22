@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0927_dachsbun/dachsbun.png": "normal_sprite:regular/0927_dachsbun.png",
+    "cobblemon:textures/pokemon/0927_dachsbun/dachsbun.png#alpha": "normal_sprite:alpha/regular/0927_dachsbun.png",
+
+    "cobblemon:textures/pokemon/0927_dachsbun/dachsbun_shiny.png": "normal_sprite:shiny/0927_dachsbun_shiny.png",
+    "cobblemon:textures/pokemon/0927_dachsbun/dachsbun_shiny.png#alpha": "normal_sprite:alpha/shiny/0927_dachsbun_shiny.png"
+  }
+}

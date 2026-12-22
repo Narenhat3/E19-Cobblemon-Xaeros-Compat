@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0487_giratina/giratina.png": "normal_sprite:regular/0487_giratina.png",
+    "cobblemon:textures/pokemon/0487_giratina/giratina.png#alpha": "normal_sprite:alpha/regular/0487_giratina.png",
+
+    "cobblemon:textures/pokemon/0487_giratina/giratina_shiny.png": "normal_sprite:shiny/0487_giratina_shiny.png",
+    "cobblemon:textures/pokemon/0487_giratina/giratina_shiny.png#alpha": "normal_sprite:alpha/shiny/0487_giratina_shiny.png",
+
+    "cobblemon:textures/pokemon/0487_giratina/giratina_altered.png": "normal_sprite:regular/0487_giratina.png",
+    "cobblemon:textures/pokemon/0487_giratina/giratina_altered.png#alpha": "normal_sprite:alpha/regular/0487_giratina.png",
+
+    "cobblemon:textures/pokemon/0487_giratina/giratina_altered_shiny.png": "normal_sprite:shiny/0487_giratina_shiny.png",
+    "cobblemon:textures/pokemon/0487_giratina/giratina_altered_shiny.png#alpha": "normal_sprite:alpha/shiny/0487_giratina_shiny.png",
+
+    "cobblemon:textures/pokemon/0487_giratina/giratina_origin.png": "normal_sprite:regular/0487_giratina_origin.png",
+    "cobblemon:textures/pokemon/0487_giratina/giratina_origin.png#alpha": "normal_sprite:alpha/regular/0487_giratina_origin.png",
+
+    "cobblemon:textures/pokemon/0487_giratina/giratina_origin_shiny.png": "normal_sprite:shiny/0487_giratina_origin_shiny.png",
+    "cobblemon:textures/pokemon/0487_giratina/giratina_origin_shiny.png#alpha": "normal_sprite:alpha/shiny/0487_giratina_origin_shiny.png"
+  }
+}

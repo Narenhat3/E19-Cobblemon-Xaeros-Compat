@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain.png": "normal_sprite:regular/0952_scovillain.png",
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain.png#alpha": "normal_sprite:alpha/regular/0952_scovillain.png",
+
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain_shiny.png": "normal_sprite:shiny/0952_scovillain_shiny.png",
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain_shiny.png#alpha": "normal_sprite:alpha/shiny/0952_scovillain_shiny.png",
+
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain_mega.png": "normal_sprite:regular/0952_scovillain_mega.png",
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain_mega.png#alpha": "normal_sprite:alpha/regular/0952_scovillain_mega.png",
+
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain_mega_shiny.png": "normal_sprite:shiny/0952_scovillain_mega_shiny.png",
+    "cobblemon:textures/pokemon/0952_scovillain/scovillain_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0952_scovillain_mega_shiny.png"
+  }
+}

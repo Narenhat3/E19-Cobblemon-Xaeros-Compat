@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0601_klinklang/klinklang.png": "normal_sprite:regular/0601_klinklang.png",
+    "cobblemon:textures/pokemon/0601_klinklang/klinklang.png#alpha": "normal_sprite:alpha/regular/0601_klinklang.png",
+
+    "cobblemon:textures/pokemon/0601_klinklang/klinklang_shiny.png": "normal_sprite:shiny/0601_klinklang_shiny.png",
+    "cobblemon:textures/pokemon/0601_klinklang/klinklang_shiny.png#alpha": "normal_sprite:alpha/shiny/0601_klinklang_shiny.png"
+  }
+}

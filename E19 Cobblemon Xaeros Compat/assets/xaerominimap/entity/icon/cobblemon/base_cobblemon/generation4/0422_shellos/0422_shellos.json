@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0422_shellos/shellos_east.png": "normal_sprite:regular/0422_shellos_east.png",
+    "cobblemon:textures/pokemon/0422_shellos/shellos_east.png#alpha": "normal_sprite:alpha/regular/0422_shellos_east.png",
+
+    "cobblemon:textures/pokemon/0422_shellos/shellos_east_shiny.png": "normal_sprite:shiny/0422_shellos_east_shiny.png",
+    "cobblemon:textures/pokemon/0422_shellos/shellos_east_shiny.png#alpha": "normal_sprite:alpha/shiny/0422_shellos_east_shiny.png",
+
+    "cobblemon:textures/pokemon/0422_shellos/shellos_west.png": "normal_sprite:regular/0422_shellos_west.png",
+    "cobblemon:textures/pokemon/0422_shellos/shellos_west.png#alpha": "normal_sprite:alpha/regular/0422_shellos_west.png",
+
+    "cobblemon:textures/pokemon/0422_shellos/shellos_west_shiny.png": "normal_sprite:shiny/0422_shellos_west_shiny.png",
+    "cobblemon:textures/pokemon/0422_shellos/shellos_west_shiny.png#alpha": "normal_sprite:alpha/shiny/0422_shellos_west_shiny.png"
+  }
+}

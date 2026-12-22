@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0394_prinplup/prinplup.png": "normal_sprite:regular/0394_prinplup.png",
+    "cobblemon:textures/pokemon/0394_prinplup/prinplup.png#alpha": "normal_sprite:alpha/regular/0394_prinplup.png",
+
+    "cobblemon:textures/pokemon/0394_prinplup/prinplup_shiny.png": "normal_sprite:shiny/0394_prinplup_shiny.png",
+    "cobblemon:textures/pokemon/0394_prinplup/prinplup_shiny.png#alpha": "normal_sprite:alpha/shiny/0394_prinplup_shiny.png"
+  }
+}

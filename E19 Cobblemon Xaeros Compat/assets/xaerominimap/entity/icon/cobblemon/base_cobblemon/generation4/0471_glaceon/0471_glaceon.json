@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0471_glaceon/glaceon.png": "normal_sprite:regular/0471_glaceon.png",
+    "cobblemon:textures/pokemon/0471_glaceon/glaceon.png#alpha": "normal_sprite:alpha/regular/0471_glaceon.png",
+
+    "cobblemon:textures/pokemon/0471_glaceon/glaceon_shiny.png": "normal_sprite:shiny/0471_glaceon_shiny.png",
+    "cobblemon:textures/pokemon/0471_glaceon/glaceon_shiny.png#alpha": "normal_sprite:alpha/shiny/0471_glaceon_shiny.png"
+  }
+}

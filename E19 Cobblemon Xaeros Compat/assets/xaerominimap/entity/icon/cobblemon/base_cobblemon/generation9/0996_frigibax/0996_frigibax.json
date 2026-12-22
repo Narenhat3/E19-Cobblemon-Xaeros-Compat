@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0996_frigibax/frigibax.png": "normal_sprite:regular/0996_frigibax.png",
+    "cobblemon:textures/pokemon/0996_frigibax/frigibax.png#alpha": "normal_sprite:alpha/regular/0996_frigibax.png",
+
+    "cobblemon:textures/pokemon/0996_frigibax/frigibax_shiny.png": "normal_sprite:shiny/0996_frigibax_shiny.png",
+    "cobblemon:textures/pokemon/0996_frigibax/frigibax_shiny.png#alpha": "normal_sprite:alpha/shiny/0996_frigibax_shiny.png"
+  }
+}

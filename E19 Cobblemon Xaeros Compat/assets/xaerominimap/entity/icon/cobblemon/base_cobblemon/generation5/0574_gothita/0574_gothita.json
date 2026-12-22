@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0574_gothita/gothita.png": "normal_sprite:regular/0574_gothita.png",
+    "cobblemon:textures/pokemon/0574_gothita/gothita.png#alpha": "normal_sprite:alpha/regular/0574_gothita.png",
+
+    "cobblemon:textures/pokemon/0574_gothita/gothita_shiny.png": "normal_sprite:shiny/0574_gothita_shiny.png",
+    "cobblemon:textures/pokemon/0574_gothita/gothita_shiny.png#alpha": "normal_sprite:alpha/shiny/0574_gothita_shiny.png"
+  }
+}

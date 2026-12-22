@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0022_fearow/fearow.png": "normal_sprite:regular/0022_fearow.png",
+    "cobblemon:textures/pokemon/0022_fearow/fearow.png#alpha": "normal_sprite:alpha/regular/0022_fearow.png",
+
+    "cobblemon:textures/pokemon/0022_fearow/fearow_shiny.png": "normal_sprite:shiny/0022_fearow_shiny.png",
+    "cobblemon:textures/pokemon/0022_fearow/fearow_shiny.png#alpha": "normal_sprite:alpha/shiny/0022_fearow_shiny.png"
+  }
+}

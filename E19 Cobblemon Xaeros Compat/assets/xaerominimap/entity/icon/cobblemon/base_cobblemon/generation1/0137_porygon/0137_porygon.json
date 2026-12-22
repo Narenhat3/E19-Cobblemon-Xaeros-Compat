@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0137_porygon/porygon.png": "normal_sprite:regular/0137_porygon.png",
+    "cobblemon:textures/pokemon/0137_porygon/porygon.png#alpha": "normal_sprite:alpha/regular/0137_porygon.png",
+
+    "cobblemon:textures/pokemon/0137_porygon/porygon_shiny.png": "normal_sprite:shiny/0137_porygon_shiny.png",
+    "cobblemon:textures/pokemon/0137_porygon/porygon_shiny.png#alpha": "normal_sprite:alpha/shiny/0137_porygon_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash.png": "normal_sprite:regular/0078_rapidash.png",
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash.png#alpha": "normal_sprite:alpha/regular/0078_rapidash.png",
+
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash_shiny.png": "normal_sprite:shiny/0078_rapidash_shiny.png",
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash_shiny.png#alpha": "normal_sprite:alpha/shiny/0078_rapidash_shiny.png",
+
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash_galar.png": "normal_sprite:regular/0078_rapidash_galarian.png",
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash_galar.png#alpha": "normal_sprite:alpha/regular/0078_rapidash_galarian.png",
+
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash_galar_shiny.png": "normal_sprite:shiny/0078_rapidash_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0078_rapidash/rapidash_galar_shiny.png#alpha": "normal_sprite:alpha/shiny/0078_rapidash_galarian_shiny.png"
+  }
+}

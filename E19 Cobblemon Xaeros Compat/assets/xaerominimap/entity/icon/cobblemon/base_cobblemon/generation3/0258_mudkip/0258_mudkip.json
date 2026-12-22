@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0258_mudkip/mudkip.png": "normal_sprite:regular/0258_mudkip.png",
+    "cobblemon:textures/pokemon/0258_mudkip/mudkip.png#alpha": "normal_sprite:alpha/regular/0258_mudkip.png",
+
+    "cobblemon:textures/pokemon/0258_mudkip/mudkip_shiny.png": "normal_sprite:shiny/0258_mudkip_shiny.png",
+    "cobblemon:textures/pokemon/0258_mudkip/mudkip_shiny.png#alpha": "normal_sprite:alpha/shiny/0258_mudkip_shiny.png"
+  }
+}

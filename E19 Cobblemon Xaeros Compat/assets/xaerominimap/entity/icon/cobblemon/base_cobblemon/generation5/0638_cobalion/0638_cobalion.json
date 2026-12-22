@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0638_cobalion/cobalion.png": "normal_sprite:regular/0638_cobalion.png",
+    "cobblemon:textures/pokemon/0638_cobalion/cobalion.png#alpha": "normal_sprite:alpha/regular/0638_cobalion.png",
+
+    "cobblemon:textures/pokemon/0638_cobalion/cobalion_shiny.png": "normal_sprite:shiny/0638_cobalion_shiny.png",
+    "cobblemon:textures/pokemon/0638_cobalion/cobalion_shiny.png#alpha": "normal_sprite:alpha/shiny/0638_cobalion_shiny.png"
+  }
+}

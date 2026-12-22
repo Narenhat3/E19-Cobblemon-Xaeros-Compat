@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0403_shinx/shinx.png": "normal_sprite:regular/0403_shinx.png",
+    "cobblemon:textures/pokemon/0403_shinx/shinx.png#alpha": "normal_sprite:alpha/regular/0403_shinx.png",
+
+    "cobblemon:textures/pokemon/0403_shinx/shinx_shiny.png": "normal_sprite:shiny/0403_shinx_shiny.png",
+    "cobblemon:textures/pokemon/0403_shinx/shinx_shiny.png#alpha": "normal_sprite:alpha/shiny/0403_shinx_shiny.png",
+
+    "cobblemon:textures/pokemon/0403_shinx/shinx.png#female": "normal_sprite:regular/0403_shinx_female.png",
+    "cobblemon:textures/pokemon/0403_shinx/shinx.png#female,alpha": "normal_sprite:alpha/regular/0403_shinx_female.png",
+
+    "cobblemon:textures/pokemon/0403_shinx/shinx_shiny.png#female": "normal_sprite:shiny/0403_shinx_female_shiny.png",
+    "cobblemon:textures/pokemon/0403_shinx/shinx_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0403_shinx_female_shiny.png"
+  }
+}

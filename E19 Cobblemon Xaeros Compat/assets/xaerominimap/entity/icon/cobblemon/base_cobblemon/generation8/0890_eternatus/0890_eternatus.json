@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus.png": "normal_sprite:regular/0890_eternatus.png",
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus.png#alpha": "normal_sprite:alpha/regular/0890_eternatus.png",
+
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus_shiny.png": "normal_sprite:shiny/0890_eternatus_shiny.png",
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus_shiny.png#alpha": "normal_sprite:alpha/shiny/0890_eternatus_shiny.png",
+
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus_eternamax.png": "normal_sprite:regular/0890_eternatus_eternamax.png",
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus_eternamax.png#alpha": "normal_sprite:alpha/regular/0890_eternatus_eternamax.png",
+
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus_eternamax_shiny.png": "normal_sprite:shiny/0890_eternatus_eternamax_shiny.png",
+    "cobblemon:textures/pokemon/0890_eternatus/eternatus_eternamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0890_eternatus_eternamax_shiny.png"
+  }
+}

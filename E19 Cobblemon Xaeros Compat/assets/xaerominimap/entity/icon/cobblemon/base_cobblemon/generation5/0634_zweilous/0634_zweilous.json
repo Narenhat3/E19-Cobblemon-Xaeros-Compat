@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0634_zweilous/zweilous.png": "normal_sprite:regular/0634_zweilous.png",
+    "cobblemon:textures/pokemon/0634_zweilous/zweilous.png#alpha": "normal_sprite:alpha/regular/0634_zweilous.png",
+
+    "cobblemon:textures/pokemon/0634_zweilous/zweilous_shiny.png": "normal_sprite:shiny/0634_zweilous_shiny.png",
+    "cobblemon:textures/pokemon/0634_zweilous/zweilous_shiny.png#alpha": "normal_sprite:alpha/shiny/0634_zweilous_shiny.png"
+  }
+}

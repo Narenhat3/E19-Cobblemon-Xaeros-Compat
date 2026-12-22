@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught.png": "normal_sprite:regular/0652_chesnaught.png",
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught.png#alpha": "normal_sprite:alpha/regular/0652_chesnaught.png",
+
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught_shiny.png": "normal_sprite:shiny/0652_chesnaught_shiny.png",
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught_shiny.png#alpha": "normal_sprite:alpha/shiny/0652_chesnaught_shiny.png",
+
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught_mega.png": "normal_sprite:regular/0652_chesnaught_mega.png",
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught_mega.png#alpha": "normal_sprite:alpha/regular/0652_chesnaught_mega.png",
+
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught_mega_shiny.png": "normal_sprite:shiny/0652_chesnaught_mega_shiny.png",
+    "cobblemon:textures/pokemon/0652_chesnaught/chesnaught_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0652_chesnaught_mega_shiny.png"
+  }
+}

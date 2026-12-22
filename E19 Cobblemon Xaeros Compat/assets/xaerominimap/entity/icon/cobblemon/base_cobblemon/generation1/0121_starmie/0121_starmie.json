@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0121_starmie/starmie.png": "normal_sprite:regular/0121_starmie.png",
+    "cobblemon:textures/pokemon/0121_starmie/starmie.png#alpha": "normal_sprite:alpha/regular/0121_starmie.png",
+
+    "cobblemon:textures/pokemon/0121_starmie/starmie_shiny.png": "normal_sprite:shiny/0121_starmie_shiny.png",
+    "cobblemon:textures/pokemon/0121_starmie/starmie_shiny.png#alpha": "normal_sprite:alpha/shiny/0121_starmie_shiny.png",
+
+    "cobblemon:textures/pokemon/0121_starmie/starmie_mega.png": "normal_sprite:regular/0121_starmie_mega.png",
+    "cobblemon:textures/pokemon/0121_starmie/starmie_mega.png#alpha": "normal_sprite:alpha/regular/0121_starmie_mega.png",
+
+    "cobblemon:textures/pokemon/0121_starmie/starmie_mega_shiny.png": "normal_sprite:shiny/0121_starmie_mega_shiny.png",
+    "cobblemon:textures/pokemon/0121_starmie/starmie_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0121_starmie_mega_shiny.png"
+  }
+}

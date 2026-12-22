@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0076_golem/golem.png": "normal_sprite:regular/0076_golem.png",
+    "cobblemon:textures/pokemon/0076_golem/golem.png#alpha": "normal_sprite:alpha/regular/0076_golem.png",
+
+    "cobblemon:textures/pokemon/0076_golem/golem_shiny.png": "normal_sprite:shiny/0076_golem_shiny.png",
+    "cobblemon:textures/pokemon/0076_golem/golem_shiny.png#alpha": "normal_sprite:alpha/shiny/0076_golem_shiny.png",
+
+    "cobblemon:textures/pokemon/0076_golem/golem_alolan.png": "normal_sprite:regular/0076_golem_alolan.png",
+    "cobblemon:textures/pokemon/0076_golem/golem_alolan.png#alpha": "normal_sprite:alpha/regular/0076_golem_alolan.png",
+
+    "cobblemon:textures/pokemon/0076_golem/golem_alolan_shiny.png": "normal_sprite:shiny/0076_golem_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0076_golem/golem_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0076_golem_alolan_shiny.png"
+  }
+}

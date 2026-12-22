@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele.png": "normal_sprite:regular/0786_tapulele.png",
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele.png#alpha": "normal_sprite:alpha/regular/0786_tapulele.png",
+
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele_shiny.png": "normal_sprite:shiny/0786_tapulele_shiny.png",
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele_shiny.png#alpha": "normal_sprite:alpha/shiny/0786_tapulele_shiny.png",
+
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele_zmove.png": "normal_sprite:regular/0786_tapulele_zmove.png",
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele_zmove.png#alpha": "normal_sprite:alpha/regular/0786_tapulele_zmove.png",
+
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele_zmove_shiny.png": "normal_sprite:shiny/0786_tapulele_zmove_shiny.png",
+    "cobblemon:textures/pokemon/0786_tapulele/tapulele_zmove_shiny.png#alpha": "normal_sprite:alpha/shiny/0786_tapulele_zmove_shiny.png"
+  }
+}

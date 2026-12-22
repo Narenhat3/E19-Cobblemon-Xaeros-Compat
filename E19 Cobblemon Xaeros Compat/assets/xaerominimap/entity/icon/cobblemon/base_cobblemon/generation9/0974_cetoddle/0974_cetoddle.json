@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0974_cetoddle/cetoddle.png": "normal_sprite:regular/0974_cetoddle.png",
+    "cobblemon:textures/pokemon/0974_cetoddle/cetoddle.png#alpha": "normal_sprite:alpha/regular/0974_cetoddle.png",
+
+    "cobblemon:textures/pokemon/0974_cetoddle/cetoddle_shiny.png": "normal_sprite:shiny/0974_cetoddle_shiny.png",
+    "cobblemon:textures/pokemon/0974_cetoddle/cetoddle_shiny.png#alpha": "normal_sprite:alpha/shiny/0974_cetoddle_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash.png": "normal_sprite:regular/0681_aegislash.png",
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash.png#alpha": "normal_sprite:alpha/regular/0681_aegislash.png",
+
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash_shiny.png": "normal_sprite:shiny/0681_aegislash_shiny.png",
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash_shiny.png#alpha": "normal_sprite:alpha/shiny/0681_aegislash_shiny.png",
+
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash.png#blade-forme": "normal_sprite:regular/0681_aegislash_blade.png",
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash.png#blade-forme,alpha": "normal_sprite:alpha/regular/0681_aegislash_blade.png",
+
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash_shiny.png#blade-forme": "normal_sprite:shiny/0681_aegislash_blade_shiny.png",
+    "cobblemon:textures/pokemon/0681_aegislash/aegislash_shiny.png#blade-forme,alpha": "normal_sprite:alpha/shiny/0681_aegislash_blade_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0825_dottler/dottler.png": "normal_sprite:regular/0825_dottler.png",
+    "cobblemon:textures/pokemon/0825_dottler/dottler.png#alpha": "normal_sprite:alpha/regular/0825_dottler.png",
+
+    "cobblemon:textures/pokemon/0825_dottler/dottler_shiny.png": "normal_sprite:shiny/0825_dottler_shiny.png",
+    "cobblemon:textures/pokemon/0825_dottler/dottler_shiny.png#alpha": "normal_sprite:alpha/shiny/0825_dottler_shiny.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0550_basculin/basculin_bluestripe.png": "normal_sprite:regular/0550_basculin_blue.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_bluestripe.png#alpha": "normal_sprite:alpha/regular/0550_basculin_blue.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_bluestripe_shiny.png": "normal_sprite:shiny/0550_basculin_blue_shiny.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_bluestripe_shiny.png#alpha": "normal_sprite:alpha/shiny/0550_basculin_blue_shiny.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_redstripe.png#redstriped": "normal_sprite:regular/0550_basculin_red.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_redstripe.png#redstriped,alpha": "normal_sprite:alpha/regular/0550_basculin_red.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_redstripe_shiny.png#redstriped": "normal_sprite:shiny/0550_basculin_red_shiny.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_redstripe_shiny.png#redstriped,alpha": "normal_sprite:alpha/shiny/0550_basculin_red_shiny.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe.png#female": "normal_sprite:regular/0550_basculin_white_female.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe.png#female,alpha": "normal_sprite:alpha/regular/0550_basculin_white_female.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe_shiny.png#female": "normal_sprite:shiny/0550_basculin_white_female_shiny.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0550_basculin_white_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe.png#male": "normal_sprite:regular/0550_basculin_white_male.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe.png#male,alpha": "normal_sprite:alpha/regular/0550_basculin_white_male.png",
+
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe_shiny.png#male": "normal_sprite:shiny/0550_basculin_white_male_shiny.png",
+    "cobblemon:textures/pokemon/0550_basculin/basculin_whitestripe_shiny.png#male,alpha": "normal_sprite:alpha/shiny/0550_basculin_white_male_shiny.png"
+  }
+}

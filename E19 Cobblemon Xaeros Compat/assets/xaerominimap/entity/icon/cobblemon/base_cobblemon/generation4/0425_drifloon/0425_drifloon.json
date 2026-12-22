@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0425_drifloon/drifloon.png": "normal_sprite:regular/0425_drifloon.png",
+    "cobblemon:textures/pokemon/0425_drifloon/drifloon.png#alpha": "normal_sprite:alpha/regular/0425_drifloon.png",
+
+    "cobblemon:textures/pokemon/0425_drifloon/drifloon_shiny.png": "normal_sprite:shiny/0425_drifloon_shiny.png",
+    "cobblemon:textures/pokemon/0425_drifloon/drifloon_shiny.png#alpha": "normal_sprite:alpha/shiny/0425_drifloon_shiny.png"
+  }
+}

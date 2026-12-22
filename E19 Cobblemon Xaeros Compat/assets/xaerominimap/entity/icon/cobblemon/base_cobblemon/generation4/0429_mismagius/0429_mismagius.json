@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0429_mismagius/mismagius.png": "normal_sprite:regular/0429_mismagius.png",
+    "cobblemon:textures/pokemon/0429_mismagius/mismagius.png#alpha": "normal_sprite:alpha/regular/0429_mismagius.png",
+
+    "cobblemon:textures/pokemon/0429_mismagius/mismagius_shiny.png": "normal_sprite:shiny/0429_mismagius_shiny.png",
+    "cobblemon:textures/pokemon/0429_mismagius/mismagius_shiny.png#alpha": "normal_sprite:alpha/shiny/0429_mismagius_shiny.png"
+  }
+}

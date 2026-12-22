@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0049_venomoth/venomoth.png": "normal_sprite:regular/0049_venomoth.png",
+    "cobblemon:textures/pokemon/0049_venomoth/venomoth.png#alpha": "normal_sprite:alpha/regular/0049_venomoth.png",
+
+    "cobblemon:textures/pokemon/0049_venomoth/venomoth_shiny.png": "normal_sprite:shiny/0049_venomoth_shiny.png",
+    "cobblemon:textures/pokemon/0049_venomoth/venomoth_shiny.png#alpha": "normal_sprite:alpha/shiny/0049_venomoth_shiny.png"
+  }
+}

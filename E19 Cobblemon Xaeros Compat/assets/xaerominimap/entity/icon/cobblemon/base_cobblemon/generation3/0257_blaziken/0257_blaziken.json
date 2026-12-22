@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken.png": "normal_sprite:regular/0257_blaziken.png",
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken.png#alpha": "normal_sprite:alpha/regular/0257_blaziken.png",
+
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_shiny.png": "normal_sprite:shiny/0257_blaziken_shiny.png",
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_shiny.png#alpha": "normal_sprite:alpha/shiny/0257_blaziken_shiny.png",
+
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken.png#female": "normal_sprite:regular/0257_blaziken_female.png",
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken.png#female,alpha": "normal_sprite:alpha/regular/0257_blaziken_female.png",
+
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_shiny.png#female": "normal_sprite:shiny/0257_blaziken_female_shiny.png",
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0257_blaziken_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_mega.png": "normal_sprite:regular/0257_blaziken_mega.png",
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_mega.png#alpha": "normal_sprite:alpha/regular/0257_blaziken_mega.png",
+
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_mega_shiny.png": "normal_sprite:shiny/0257_blaziken_mega_shiny.png",
+    "cobblemon:textures/pokemon/0257_blaziken/blaziken_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0257_blaziken_mega_shiny.png"
+  }
+}

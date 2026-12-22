@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0494_victini/victini.png": "normal_sprite:regular/0494_victini.png",
+    "cobblemon:textures/pokemon/0494_victini/victini.png#alpha": "normal_sprite:alpha/regular/0494_victini.png",
+
+    "cobblemon:textures/pokemon/0494_victini/victini_shiny.png": "normal_sprite:shiny/0494_victini_shiny.png",
+    "cobblemon:textures/pokemon/0494_victini/victini_shiny.png#alpha": "normal_sprite:alpha/shiny/0494_victini_shiny.png"
+  }
+}

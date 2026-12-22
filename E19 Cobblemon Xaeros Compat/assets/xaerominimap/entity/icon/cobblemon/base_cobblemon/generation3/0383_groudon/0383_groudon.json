@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0383_groudon/groudon.png": "normal_sprite:regular/0383_groudon.png",
+    "cobblemon:textures/pokemon/0383_groudon/groudon.png#alpha": "normal_sprite:alpha/regular/0383_groudon.png",
+
+    "cobblemon:textures/pokemon/0383_groudon/groudon_shiny.png": "normal_sprite:shiny/0383_groudon_shiny.png",
+    "cobblemon:textures/pokemon/0383_groudon/groudon_shiny.png#alpha": "normal_sprite:alpha/shiny/0383_groudon_shiny.png",
+
+    "cobblemon:textures/pokemon/0383_groudon/groudon_primal.png": "normal_sprite:regular/0383_groudon_primal.png",
+    "cobblemon:textures/pokemon/0383_groudon/groudon_primal.png#alpha": "normal_sprite:alpha/regular/0383_groudon_primal.png",
+
+    "cobblemon:textures/pokemon/0383_groudon/groudon_primal_shiny.png": "normal_sprite:shiny/0383_groudon_primal_shiny.png",
+    "cobblemon:textures/pokemon/0383_groudon/groudon_primal_shiny.png#alpha": "normal_sprite:alpha/shiny/0383_groudon_primal_shiny.png"
+  }
+}

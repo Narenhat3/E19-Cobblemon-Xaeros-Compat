@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod.png": "normal_sprite:regular/0768_golisopod.png",
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod.png#alpha": "normal_sprite:alpha/regular/0768_golisopod.png",
+
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod_shiny.png": "normal_sprite:shiny/0768_golisopod_shiny.png",
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod_shiny.png#alpha": "normal_sprite:alpha/shiny/0768_golisopod_shiny.png",
+
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod_mega.png": "normal_sprite:regular/0768_golisopod_mega.png",
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod_mega.png#alpha": "normal_sprite:alpha/regular/0768_golisopod_mega.png",
+
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod_mega_shiny.png": "normal_sprite:shiny/0768_golisopod_mega_shiny.png",
+    "cobblemon:textures/pokemon/0768_golisopod/golisopod_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0768_golisopod_mega_shiny.png"
+  }
+}

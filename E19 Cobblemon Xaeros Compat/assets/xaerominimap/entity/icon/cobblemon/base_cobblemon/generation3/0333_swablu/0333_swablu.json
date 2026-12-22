@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0333_swablu/swablu.png": "normal_sprite:regular/0333_swablu.png",
+    "cobblemon:textures/pokemon/0333_swablu/swablu.png#alpha": "normal_sprite:alpha/regular/0333_swablu.png",
+
+    "cobblemon:textures/pokemon/0333_swablu/swablu_shiny.png": "normal_sprite:shiny/0333_swablu_shiny.png",
+    "cobblemon:textures/pokemon/0333_swablu/swablu_shiny.png#alpha": "normal_sprite:alpha/shiny/0333_swablu_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0108_lickitung/lickitung.png": "normal_sprite:regular/0108_lickitung.png",
+    "cobblemon:textures/pokemon/0108_lickitung/lickitung.png#alpha": "normal_sprite:alpha/regular/0108_lickitung.png",
+
+    "cobblemon:textures/pokemon/0108_lickitung/lickitung_shiny.png": "normal_sprite:shiny/0108_lickitung_shiny.png",
+    "cobblemon:textures/pokemon/0108_lickitung/lickitung_shiny.png#alpha": "normal_sprite:alpha/shiny/0108_lickitung_shiny.png"
+  }
+}

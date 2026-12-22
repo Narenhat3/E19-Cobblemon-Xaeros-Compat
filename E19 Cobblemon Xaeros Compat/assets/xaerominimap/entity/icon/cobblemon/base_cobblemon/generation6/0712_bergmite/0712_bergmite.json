@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite.png": "normal_sprite:regular/0712_bergmite.png",
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite.png#alpha": "normal_sprite:alpha/regular/0712_bergmite.png",
+
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite_shiny.png": "normal_sprite:shiny/0712_bergmite_shiny.png",
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite_shiny.png#alpha": "normal_sprite:alpha/shiny/0712_bergmite_shiny.png",
+
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite.png#region-bias-hisui": "normal_sprite:regular/0712_bergmite_hisui_bias.png",
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite.png#region-bias-hisui,alpha": "normal_sprite:alpha/regular/0712_bergmite_hisui_bias.png",
+
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite_shiny.png#region-bias-hisui": "normal_sprite:shiny/0712_bergmite_hisui_bias_shiny.png",
+    "cobblemon:textures/pokemon/0712_bergmite/bergmite_shiny.png#region-bias-hisui,alpha": "normal_sprite:alpha/shiny/0712_bergmite_hisui_bias_shiny.png"
+  }
+}

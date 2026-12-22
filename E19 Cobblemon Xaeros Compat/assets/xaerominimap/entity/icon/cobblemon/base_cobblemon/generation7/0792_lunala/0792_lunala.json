@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0792_lunala/lunala.png": "normal_sprite:regular/0792_lunala.png",
+    "cobblemon:textures/pokemon/0792_lunala/lunala.png#alpha": "normal_sprite:alpha/regular/0792_lunala.png",
+
+    "cobblemon:textures/pokemon/0792_lunala/lunala_shiny.png": "normal_sprite:shiny/0792_lunala_shiny.png",
+    "cobblemon:textures/pokemon/0792_lunala/lunala_shiny.png#alpha": "normal_sprite:alpha/shiny/0792_lunala_shiny.png",
+
+    "cobblemon:textures/pokemon/0792_lunala/lunala_full_moon.png": "normal_sprite:regular/0792_lunala_full_moon.png",
+    "cobblemon:textures/pokemon/0792_lunala/lunala_full_moon.png#alpha": "normal_sprite:alpha/regular/0792_lunala_full_moon.png",
+
+    "cobblemon:textures/pokemon/0792_lunala/lunala_full_moon_shiny.png": "normal_sprite:shiny/0792_lunala_full_moon_shiny.png",
+    "cobblemon:textures/pokemon/0792_lunala/lunala_full_moon_shiny.png#alpha": "normal_sprite:alpha/shiny/0792_lunala_full_moon_shiny.png"
+  }
+}

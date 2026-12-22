@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene.png": "normal_sprite:regular/0858_hatterene.png",
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene.png#alpha": "normal_sprite:alpha/regular/0858_hatterene.png",
+
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene_shiny.png": "normal_sprite:shiny/0858_hatterene_shiny.png",
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene_shiny.png#alpha": "normal_sprite:alpha/shiny/0858_hatterene_shiny.png",
+
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene_gigantamax.png": "normal_sprite:regular/0858_hatterene_gigantamax.png",
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene_gigantamax.png#alpha": "normal_sprite:alpha/regular/0858_hatterene_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene_gigantamax_shiny.png": "normal_sprite:shiny/0858_hatterene_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0858_hatterene/hatterene_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0858_hatterene_gigantamax_shiny.png"
+  }
+}

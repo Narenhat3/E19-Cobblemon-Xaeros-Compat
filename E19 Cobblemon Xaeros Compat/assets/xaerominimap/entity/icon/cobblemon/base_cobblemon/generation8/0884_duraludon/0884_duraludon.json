@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon.png": "normal_sprite:regular/0884_duraludon.png",
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon.png#alpha": "normal_sprite:alpha/regular/0884_duraludon.png",
+
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon_shiny.png": "normal_sprite:shiny/0884_duraludon_shiny.png",
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon_shiny.png#alpha": "normal_sprite:alpha/shiny/0884_duraludon_shiny.png",
+
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon_gigantamax.png": "normal_sprite:regular/0884_duraludon_gigantamax.png",
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon_gigantamax.png#alpha": "normal_sprite:alpha/regular/0884_duraludon_gigantamax.png",
+
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon_gigantamax_shiny.png": "normal_sprite:shiny/0884_duraludon_gigantamax_shiny.png",
+    "cobblemon:textures/pokemon/0884_duraludon/duraludon_gigantamax_shiny.png#alpha": "normal_sprite:alpha/shiny/0884_duraludon_gigantamax_shiny.png"
+  }
+}

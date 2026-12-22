@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff.png": "normal_sprite:regular/0958_tinkatuff.png",
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff.png#alpha": "normal_sprite:alpha/regular/0958_tinkatuff.png",
+
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_shiny.png": "normal_sprite:shiny/0958_tinkatuff_shiny.png",
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_shiny.png#alpha": "normal_sprite:alpha/shiny/0958_tinkatuff_shiny.png",
+
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff.png#cosmetic_item-music": "normal_sprite:regular/0958_tinkatuff_dot.png",
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff.png#cosmetic_item-music,alpha": "normal_sprite:alpha/regular/0958_tinkatuff_dot.png",
+
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_shiny.png#cosmetic_item-music": "normal_sprite:shiny/0958_tinkatuff_dot_shiny.png",
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_shiny.png#cosmetic_item-music,alpha": "normal_sprite:alpha/shiny/0958_tinkatuff_dot_shiny.png",
+
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_dot.png": "normal_sprite:regular/0958_tinkatuff_dot.png",
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_dot.png#alpha": "normal_sprite:alpha/regular/0958_tinkatuff_dot.png",
+
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_dot_shiny.png": "normal_sprite:shiny/0958_tinkatuff_dot_shiny.png",
+    "cobblemon:textures/pokemon/0958_tinkatuff/tinkatuff_dot_shiny.png#alpha": "normal_sprite:alpha/shiny/0958_tinkatuff_dot_shiny.png"
+  }
+}

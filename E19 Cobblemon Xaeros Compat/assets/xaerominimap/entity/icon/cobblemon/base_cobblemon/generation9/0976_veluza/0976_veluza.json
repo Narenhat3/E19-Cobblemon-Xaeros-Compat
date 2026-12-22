@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0976_veluza/veluza.png": "normal_sprite:regular/0976_veluza.png",
+    "cobblemon:textures/pokemon/0976_veluza/veluza.png#alpha": "normal_sprite:alpha/regular/0976_veluza.png",
+
+    "cobblemon:textures/pokemon/0976_veluza/veluza_shiny.png": "normal_sprite:shiny/0976_veluza_shiny.png",
+    "cobblemon:textures/pokemon/0976_veluza/veluza_shiny.png#alpha": "normal_sprite:alpha/shiny/0976_veluza_shiny.png"
+  }
+}

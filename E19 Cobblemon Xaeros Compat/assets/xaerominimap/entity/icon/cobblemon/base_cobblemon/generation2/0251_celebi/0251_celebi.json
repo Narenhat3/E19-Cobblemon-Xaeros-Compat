@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0251_celebi/celebi.png": "normal_sprite:regular/0251_celebi.png",
+    "cobblemon:textures/pokemon/0251_celebi/celebi.png#alpha": "normal_sprite:alpha/regular/0251_celebi.png",
+
+    "cobblemon:textures/pokemon/0251_celebi/celebi_shiny.png": "normal_sprite:shiny/0251_celebi_shiny.png",
+    "cobblemon:textures/pokemon/0251_celebi/celebi_shiny.png#alpha": "normal_sprite:alpha/shiny/0251_celebi_shiny.png"
+  }
+}

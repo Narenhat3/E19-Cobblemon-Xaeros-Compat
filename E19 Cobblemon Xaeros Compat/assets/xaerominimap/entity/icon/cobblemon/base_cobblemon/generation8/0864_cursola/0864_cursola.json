@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0864_cursola/cursola.png": "normal_sprite:regular/0864_cursola.png",
+    "cobblemon:textures/pokemon/0864_cursola/cursola.png#alpha": "normal_sprite:alpha/regular/0864_cursola.png",
+
+    "cobblemon:textures/pokemon/0864_cursola/cursola_shiny.png": "normal_sprite:shiny/0864_cursola_shiny.png",
+    "cobblemon:textures/pokemon/0864_cursola/cursola_shiny.png#alpha": "normal_sprite:alpha/shiny/0864_cursola_shiny.png"
+  }
+}

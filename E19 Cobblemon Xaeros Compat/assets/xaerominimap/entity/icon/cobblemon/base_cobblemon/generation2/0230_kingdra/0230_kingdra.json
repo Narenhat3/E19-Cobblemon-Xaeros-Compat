@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0230_kingdra/kingdra.png": "normal_sprite:regular/0230_kingdra.png",
+    "cobblemon:textures/pokemon/0230_kingdra/kingdra.png#alpha": "normal_sprite:alpha/regular/0230_kingdra.png",
+
+    "cobblemon:textures/pokemon/0230_kingdra/kingdra_shiny.png": "normal_sprite:shiny/0230_kingdra_shiny.png",
+    "cobblemon:textures/pokemon/0230_kingdra/kingdra_shiny.png#alpha": "normal_sprite:alpha/shiny/0230_kingdra_shiny.png"
+  }
+}

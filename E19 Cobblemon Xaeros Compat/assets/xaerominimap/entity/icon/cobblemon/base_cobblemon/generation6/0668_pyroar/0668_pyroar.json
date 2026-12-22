@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_female.png": "normal_sprite:regular/0668_pyroar_female.png",
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_female.png#alpha": "normal_sprite:alpha/regular/0668_pyroar_female.png",
+
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_female_shiny.png": "normal_sprite:shiny/0668_pyroar_female_shiny.png",
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_female_shiny.png#alpha": "normal_sprite:alpha/shiny/0668_pyroar_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_male.png": "normal_sprite:regular/0668_pyroar_male.png",
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_male.png#alpha": "normal_sprite:alpha/regular/0668_pyroar_male.png",
+
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_male_shiny.png": "normal_sprite:shiny/0668_pyroar_male_shiny.png",
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_male_shiny.png#alpha": "normal_sprite:alpha/shiny/0668_pyroar_male_shiny.png",
+
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_mega.png": "normal_sprite:regular/0668_pyroar_mega.png",
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_mega.png#alpha": "normal_sprite:alpha/regular/0668_pyroar_mega.png",
+
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_mega_shiny.png": "normal_sprite:shiny/0668_pyroar_mega_shiny.png",
+    "cobblemon:textures/pokemon/0668_pyroar/pyroar_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0668_pyroar_mega_shiny.png"
+  }
+}

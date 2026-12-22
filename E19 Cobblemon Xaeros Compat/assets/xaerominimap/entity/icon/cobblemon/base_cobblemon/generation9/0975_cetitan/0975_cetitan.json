@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0975_cetitan/cetitan.png": "normal_sprite:regular/0975_cetitan.png",
+    "cobblemon:textures/pokemon/0975_cetitan/cetitan.png#alpha": "normal_sprite:alpha/regular/0975_cetitan.png",
+
+    "cobblemon:textures/pokemon/0975_cetitan/cetitan_shiny.png": "normal_sprite:shiny/0975_cetitan_shiny.png",
+    "cobblemon:textures/pokemon/0975_cetitan/cetitan_shiny.png#alpha": "normal_sprite:alpha/shiny/0975_cetitan_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix.png": "normal_sprite:regular/0037_vulpix.png",
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix.png#alpha": "normal_sprite:alpha/regular/0037_vulpix.png",
+
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix_shiny.png": "normal_sprite:shiny/0037_vulpix_shiny.png",
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix_shiny.png#alpha": "normal_sprite:alpha/shiny/0037_vulpix_shiny.png",
+
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix_alolan.png": "normal_sprite:regular/0037_vulpix_alolan.png",
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix_alolan.png#alpha": "normal_sprite:alpha/regular/0037_vulpix_alolan.png",
+
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix_alolan_shiny.png": "normal_sprite:shiny/0037_vulpix_alolan_shiny.png",
+    "cobblemon:textures/pokemon/0037_vulpix/vulpix_alolan_shiny.png#alpha": "normal_sprite:alpha/shiny/0037_vulpix_alolan_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0830_eldegoss/eldegoss.png": "normal_sprite:regular/0830_eldegoss.png",
+    "cobblemon:textures/pokemon/0830_eldegoss/eldegoss.png#alpha": "normal_sprite:alpha/regular/0830_eldegoss.png",
+
+    "cobblemon:textures/pokemon/0830_eldegoss/eldegoss_shiny.png": "normal_sprite:shiny/0830_eldegoss_shiny.png",
+    "cobblemon:textures/pokemon/0830_eldegoss/eldegoss_shiny.png#alpha": "normal_sprite:alpha/shiny/0830_eldegoss_shiny.png"
+  }
+}

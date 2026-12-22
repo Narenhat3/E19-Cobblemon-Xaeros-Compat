@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1010_ironleaves/ironleaves.png": "normal_sprite:regular/1010_ironleaves.png",
+    "cobblemon:textures/pokemon/1010_ironleaves/ironleaves.png#alpha": "normal_sprite:alpha/regular/1010_ironleaves.png",
+
+    "cobblemon:textures/pokemon/1010_ironleaves/ironleaves_shiny.png": "normal_sprite:shiny/1010_ironleaves_shiny.png",
+    "cobblemon:textures/pokemon/1010_ironleaves/ironleaves_shiny.png#alpha": "normal_sprite:alpha/shiny/1010_ironleaves_shiny.png"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro.png": "normal_sprite:regular/0080_slowbro.png",
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro.png#alpha": "normal_sprite:alpha/regular/0080_slowbro.png",
+
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_shiny.png": "normal_sprite:shiny/0080_slowbro_shiny.png",
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_shiny.png#alpha": "normal_sprite:alpha/shiny/0080_slowbro_shiny.png",
+
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_galarian.png": "normal_sprite:regular/0080_slowbro_galarian.png",
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_galarian.png#alpha": "normal_sprite:alpha/regular/0080_slowbro_galarian.png",
+
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_galarian_shiny.png": "normal_sprite:shiny/0080_slowbro_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0080_slowbro_galarian_shiny.png",
+
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_mega.png": "normal_sprite:regular/0080_slowbro_mega.png",
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_mega.png#alpha": "normal_sprite:alpha/regular/0080_slowbro_mega.png",
+
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_mega_shiny.png": "normal_sprite:shiny/0080_slowbro_mega_shiny.png",
+    "cobblemon:textures/pokemon/0080_slowbro/slowbro_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0080_slowbro_mega_shiny.png"
+  }
+}

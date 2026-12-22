@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0817_drizzile/drizzile.png": "normal_sprite:regular/0817_drizzile.png",
+    "cobblemon:textures/pokemon/0817_drizzile/drizzile.png#alpha": "normal_sprite:alpha/regular/0817_drizzile.png",
+
+    "cobblemon:textures/pokemon/0817_drizzile/drizzile_shiny.png": "normal_sprite:shiny/0817_drizzile_shiny.png",
+    "cobblemon:textures/pokemon/0817_drizzile/drizzile_shiny.png#alpha": "normal_sprite:alpha/shiny/0817_drizzile_shiny.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-average": "normal_sprite:regular/0710_pumpkaboo.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-average,alpha": "normal_sprite:alpha/regular/0710_pumpkaboo.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-average": "normal_sprite:shiny/0710_pumpkaboo_shiny.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-average,alpha": "normal_sprite:alpha/shiny/0710_pumpkaboo_shiny.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-large": "normal_sprite:regular/0710_pumpkaboo_large.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-large,alpha": "normal_sprite:alpha/regular/0710_pumpkaboo_large.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-large": "normal_sprite:shiny/0710_pumpkaboo_large_shiny.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-large,alpha": "normal_sprite:alpha/shiny/0710_pumpkaboo_large_shiny.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-small": "normal_sprite:regular/0710_pumpkaboo_small.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-small,alpha": "normal_sprite:alpha/regular/0710_pumpkaboo_small.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-small": "normal_sprite:shiny/0710_pumpkaboo_small_shiny.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-small,alpha": "normal_sprite:alpha/shiny/0710_pumpkaboo_small_shiny.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-super": "normal_sprite:regular/0710_pumpkaboo_super.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo.png#pumpkin-size-super,alpha": "normal_sprite:alpha/regular/0710_pumpkaboo_super.png",
+
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-super": "normal_sprite:shiny/0710_pumpkaboo_super_shiny.png",
+    "cobblemon:textures/pokemon/0710_pumpkaboo/pumpkaboo_shiny.png#pumpkin-size-super,alpha": "normal_sprite:alpha/shiny/0710_pumpkaboo_super_shiny.png"
+  }
+}

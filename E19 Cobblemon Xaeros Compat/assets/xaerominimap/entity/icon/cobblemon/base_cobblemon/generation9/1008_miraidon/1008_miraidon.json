@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png": "normal_sprite:regular/1008_miraidon_low_power.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png#alpha": "normal_sprite:alpha/regular/1008_miraidon_low_power.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png": "normal_sprite:shiny/1008_miraidon_low_power_shiny.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png#alpha": "normal_sprite:alpha/shiny/1008_miraidon_low_power_shiny.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png@flying": "normal_sprite:regular/1008_miraidon_glide.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png#alpha@flying": "normal_sprite:alpha/regular/1008_miraidon_glide.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png@flying": "normal_sprite:shiny/1008_miraidon_glide_shiny.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png#alpha@flying": "normal_sprite:alpha/shiny/1008_miraidon_glide_shiny.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png@in_battle": "normal_sprite:regular/1008_miraidon.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png#alpha@in_battle": "normal_sprite:alpha/regular/1008_miraidon.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png@in_battle": "normal_sprite:shiny/1008_miraidon_shiny.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png#alpha@in_battle": "normal_sprite:alpha/shiny/1008_miraidon_shiny.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png@in_water": "normal_sprite:regular/1008_miraidon_aquatic.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png#alpha@in_water": "normal_sprite:alpha/regular/1008_miraidon_aquatic.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png@in_water": "normal_sprite:shiny/1008_miraidon_aquatic_shiny.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png#alpha@in_water": "normal_sprite:alpha/shiny/1008_miraidon_aquatic_shiny.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png@riding": "normal_sprite:regular/1008_miraidon_drive.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon.png#alpha@riding": "normal_sprite:alpha/regular/1008_miraidon_drive.png",
+
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png@riding": "normal_sprite:shiny/1008_miraidon_drive_shiny.png",
+    "cobblemon:textures/pokemon/1008_miraidon/miraidon_shiny.png#alpha@riding": "normal_sprite:alpha/shiny/1008_miraidon_drive_shiny.png"
+  }
+}

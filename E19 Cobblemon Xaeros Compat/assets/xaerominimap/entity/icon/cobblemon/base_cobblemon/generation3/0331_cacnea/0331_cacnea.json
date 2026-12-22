@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0331_cacnea/cacnea.png": "normal_sprite:regular/0331_cacnea.png",
+    "cobblemon:textures/pokemon/0331_cacnea/cacnea.png#alpha": "normal_sprite:alpha/regular/0331_cacnea.png",
+
+    "cobblemon:textures/pokemon/0331_cacnea/cacnea_shiny.png": "normal_sprite:shiny/0331_cacnea_shiny.png",
+    "cobblemon:textures/pokemon/0331_cacnea/cacnea_shiny.png#alpha": "normal_sprite:alpha/shiny/0331_cacnea_shiny.png"
+  }
+}

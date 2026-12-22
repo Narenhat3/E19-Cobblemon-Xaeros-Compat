@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_east.png": "normal_sprite:regular/0423_gastrodon_east.png",
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_east.png#alpha": "normal_sprite:alpha/regular/0423_gastrodon_east.png",
+
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_east_shiny.png": "normal_sprite:shiny/0423_gastrodon_east_shiny.png",
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_east_shiny.png#alpha": "normal_sprite:alpha/shiny/0423_gastrodon_east_shiny.png",
+
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_west.png": "normal_sprite:regular/0423_gastrodon_west.png",
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_west.png#alpha": "normal_sprite:alpha/regular/0423_gastrodon_west.png",
+
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_west_shiny.png": "normal_sprite:shiny/0423_gastrodon_west_shiny.png",
+    "cobblemon:textures/pokemon/0423_gastrodon/gastrodon_west_shiny.png#alpha": "normal_sprite:alpha/shiny/0423_gastrodon_west_shiny.png"
+  }
+}

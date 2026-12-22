@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas.png": "normal_sprite:regular/0716_xerneas.png",
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas.png#alpha": "normal_sprite:alpha/regular/0716_xerneas.png",
+
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_shiny.png": "normal_sprite:shiny/0716_xerneas_shiny.png",
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_shiny.png#alpha": "normal_sprite:alpha/shiny/0716_xerneas_shiny.png",
+
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_active.png": "normal_sprite:regular/0716_xerneas.png",
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_active.png#alpha": "normal_sprite:alpha/regular/0716_xerneas.png",
+
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_active_shiny.png": "normal_sprite:shiny/0716_xerneas_shiny.png",
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_active_shiny.png#alpha": "normal_sprite:alpha/shiny/0716_xerneas_shiny.png",
+
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_neutral.png": "normal_sprite:regular/0716_xerneas_neutral.png",
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_neutral.png#alpha": "normal_sprite:alpha/regular/0716_xerneas_neutral.png",
+
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_neutral_shiny.png": "normal_sprite:shiny/0716_xerneas_neutral_shiny.png",
+    "cobblemon:textures/pokemon/0716_xerneas/xerneas_neutral_shiny.png#alpha": "normal_sprite:alpha/shiny/0716_xerneas_neutral_shiny.png"
+  }
+}

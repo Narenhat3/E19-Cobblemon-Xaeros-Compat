@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0098_krabby/krabby.png": "normal_sprite:regular/0098_krabby.png",
+    "cobblemon:textures/pokemon/0098_krabby/krabby.png#alpha": "normal_sprite:alpha/regular/0098_krabby.png",
+
+    "cobblemon:textures/pokemon/0098_krabby/krabby_shiny.png": "normal_sprite:shiny/0098_krabby_shiny.png",
+    "cobblemon:textures/pokemon/0098_krabby/krabby_shiny.png#alpha": "normal_sprite:alpha/shiny/0098_krabby_shiny.png"
+  }
+}

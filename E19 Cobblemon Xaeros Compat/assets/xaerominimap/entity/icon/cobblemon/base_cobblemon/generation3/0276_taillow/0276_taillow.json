@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0276_taillow/taillow.png": "normal_sprite:regular/0276_taillow.png",
+    "cobblemon:textures/pokemon/0276_taillow/taillow.png#alpha": "normal_sprite:alpha/regular/0276_taillow.png",
+
+    "cobblemon:textures/pokemon/0276_taillow/taillow_shiny.png": "normal_sprite:shiny/0276_taillow_shiny.png",
+    "cobblemon:textures/pokemon/0276_taillow/taillow_shiny.png#alpha": "normal_sprite:alpha/shiny/0276_taillow_shiny.png"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0479_rotom/rotom.png": "normal_sprite:regular/0479_rotom.png",
+    "cobblemon:textures/pokemon/0479_rotom/rotom.png#alpha": "normal_sprite:alpha/regular/0479_rotom.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/rotom_shiny.png": "normal_sprite:shiny/0479_rotom_shiny.png",
+    "cobblemon:textures/pokemon/0479_rotom/rotom_shiny.png#alpha": "normal_sprite:alpha/shiny/0479_rotom_shiny.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/fan/rotom_fan.png": "normal_sprite:regular/0479_rotom_fan.png",
+    "cobblemon:textures/pokemon/0479_rotom/fan/rotom_fan.png#alpha": "normal_sprite:alpha/regular/0479_rotom_fan.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/fan/rotom_fan_shiny.png": "normal_sprite:shiny/0479_rotom_fan_shiny.png",
+    "cobblemon:textures/pokemon/0479_rotom/fan/rotom_fan_shiny.png#alpha": "normal_sprite:alpha/shiny/0479_rotom_fan_shiny.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/frost/rotom_frost.png": "normal_sprite:regular/0479_rotom_frost.png",
+    "cobblemon:textures/pokemon/0479_rotom/frost/rotom_frost.png#alpha": "normal_sprite:alpha/regular/0479_rotom_frost.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/frost/rotom_frost_shiny.png": "normal_sprite:shiny/0479_rotom_frost_shiny.png",
+    "cobblemon:textures/pokemon/0479_rotom/frost/rotom_frost_shiny.png#alpha": "normal_sprite:alpha/shiny/0479_rotom_frost_shiny.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/heat/rotom_heat.png": "normal_sprite:regular/0479_rotom_heat.png",
+    "cobblemon:textures/pokemon/0479_rotom/heat/rotom_heat.png#alpha": "normal_sprite:alpha/regular/0479_rotom_heat.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/heat/rotom_heat_shiny.png": "normal_sprite:shiny/0479_rotom_heat_shiny.png",
+    "cobblemon:textures/pokemon/0479_rotom/heat/rotom_heat_shiny.png#alpha": "normal_sprite:alpha/shiny/0479_rotom_heat_shiny.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/mow/rotom_mow.png": "normal_sprite:regular/0479_rotom_mow.png",
+    "cobblemon:textures/pokemon/0479_rotom/mow/rotom_mow.png#alpha": "normal_sprite:alpha/regular/0479_rotom_mow.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/mow/rotom_mow_shiny.png": "normal_sprite:shiny/0479_rotom_mow_shiny.png",
+    "cobblemon:textures/pokemon/0479_rotom/mow/rotom_mow_shiny.png#alpha": "normal_sprite:alpha/shiny/0479_rotom_mow_shiny.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/wash/rotom_wash.png": "normal_sprite:regular/0479_rotom_wash.png",
+    "cobblemon:textures/pokemon/0479_rotom/wash/rotom_wash.png#alpha": "normal_sprite:alpha/regular/0479_rotom_wash.png",
+
+    "cobblemon:textures/pokemon/0479_rotom/wash/rotom_wash_shiny.png": "normal_sprite:shiny/0479_rotom_wash_shiny.png",
+    "cobblemon:textures/pokemon/0479_rotom/wash/rotom_wash_shiny.png#alpha": "normal_sprite:alpha/shiny/0479_rotom_wash_shiny.png"
+  }
+}

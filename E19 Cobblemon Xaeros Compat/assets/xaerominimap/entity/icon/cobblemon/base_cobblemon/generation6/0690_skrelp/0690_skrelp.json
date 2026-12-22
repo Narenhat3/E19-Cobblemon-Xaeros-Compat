@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0690_skrelp/skrelp.png": "normal_sprite:regular/0690_skrelp.png",
+    "cobblemon:textures/pokemon/0690_skrelp/skrelp.png#alpha": "normal_sprite:alpha/regular/0690_skrelp.png",
+
+    "cobblemon:textures/pokemon/0690_skrelp/skrelp_shiny.png": "normal_sprite:shiny/0690_skrelp_shiny.png",
+    "cobblemon:textures/pokemon/0690_skrelp/skrelp_shiny.png#alpha": "normal_sprite:alpha/shiny/0690_skrelp_shiny.png"
+  }
+}

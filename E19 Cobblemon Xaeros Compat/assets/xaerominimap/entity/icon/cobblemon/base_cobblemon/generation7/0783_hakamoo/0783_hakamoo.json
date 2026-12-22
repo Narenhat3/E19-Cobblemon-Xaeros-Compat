@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0783_hakamoo/hakamo-o.png": "normal_sprite:regular/0783_hakamo-o.png",
+    "cobblemon:textures/pokemon/0783_hakamoo/hakamo-o.png#alpha": "normal_sprite:alpha/regular/0783_hakamo-o.png",
+
+    "cobblemon:textures/pokemon/0783_hakamoo/hakamo-o_shiny.png": "normal_sprite:shiny/0783_hakamo-o_shiny.png",
+    "cobblemon:textures/pokemon/0783_hakamoo/hakamo-o_shiny.png#alpha": "normal_sprite:alpha/shiny/0783_hakamo-o_shiny.png"
+  }
+}

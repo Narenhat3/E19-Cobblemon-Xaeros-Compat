@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0904_overqwil/overqwil.png": "normal_sprite:regular/0904_overqwil.png",
+    "cobblemon:textures/pokemon/0904_overqwil/overqwil.png#alpha": "normal_sprite:alpha/regular/0904_overqwil.png",
+
+    "cobblemon:textures/pokemon/0904_overqwil/overqwil_shiny.png": "normal_sprite:shiny/0904_overqwil_shiny.png",
+    "cobblemon:textures/pokemon/0904_overqwil/overqwil_shiny.png#alpha": "normal_sprite:alpha/shiny/0904_overqwil_shiny.png"
+  }
+}

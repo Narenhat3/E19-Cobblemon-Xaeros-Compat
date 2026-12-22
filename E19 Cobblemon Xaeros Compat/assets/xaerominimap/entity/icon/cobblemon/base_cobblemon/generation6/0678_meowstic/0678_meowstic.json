@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_female.png": "normal_sprite:regular/0678_meowstic_female.png",
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_female.png#alpha": "normal_sprite:alpha/regular/0678_meowstic_female.png",
+
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_female_shiny.png": "normal_sprite:shiny/0678_meowstic_female_shiny.png",
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_female_shiny.png#alpha": "normal_sprite:alpha/shiny/0678_meowstic_female_shiny.png",
+
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_male.png": "normal_sprite:regular/0678_meowstic_male.png",
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_male.png#alpha": "normal_sprite:alpha/regular/0678_meowstic_male.png",
+
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_male_shiny.png": "normal_sprite:shiny/0678_meowstic_male_shiny.png",
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_male_shiny.png#alpha": "normal_sprite:alpha/shiny/0678_meowstic_male_shiny.png",
+
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_mega.png": "normal_sprite:regular/0678_meowstic_mega.png",
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_mega.png#alpha": "normal_sprite:alpha/regular/0678_meowstic_mega.png",
+
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_mega_shiny.png": "normal_sprite:shiny/0678_meowstic_mega_shiny.png",
+    "cobblemon:textures/pokemon/0678_meowstic/meowstic_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0678_meowstic_mega_shiny.png"
+  }
+}

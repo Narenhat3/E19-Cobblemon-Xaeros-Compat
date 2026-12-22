@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0173_cleffa/cleffa.png": "normal_sprite:regular/0173_cleffa.png",
+    "cobblemon:textures/pokemon/0173_cleffa/cleffa.png#alpha": "normal_sprite:alpha/regular/0173_cleffa.png",
+
+    "cobblemon:textures/pokemon/0173_cleffa/cleffa_shiny.png": "normal_sprite:shiny/0173_cleffa_shiny.png",
+    "cobblemon:textures/pokemon/0173_cleffa/cleffa_shiny.png#alpha": "normal_sprite:alpha/shiny/0173_cleffa_shiny.png"
+  }
+}

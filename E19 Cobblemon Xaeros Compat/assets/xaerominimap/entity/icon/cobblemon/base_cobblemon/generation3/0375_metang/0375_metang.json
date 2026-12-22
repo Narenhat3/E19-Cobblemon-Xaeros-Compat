@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0375_metang/metang.png": "normal_sprite:regular/0375_metang.png",
+    "cobblemon:textures/pokemon/0375_metang/metang.png#alpha": "normal_sprite:alpha/regular/0375_metang.png",
+
+    "cobblemon:textures/pokemon/0375_metang/metang_shiny.png": "normal_sprite:shiny/0375_metang_shiny.png",
+    "cobblemon:textures/pokemon/0375_metang/metang_shiny.png#alpha": "normal_sprite:alpha/shiny/0375_metang_shiny.png"
+  }
+}

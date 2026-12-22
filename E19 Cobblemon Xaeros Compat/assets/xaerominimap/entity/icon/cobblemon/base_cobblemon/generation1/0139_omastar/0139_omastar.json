@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0139_omastar/omastar.png": "normal_sprite:regular/0139_omastar.png",
+    "cobblemon:textures/pokemon/0139_omastar/omastar.png#alpha": "normal_sprite:alpha/regular/0139_omastar.png",
+
+    "cobblemon:textures/pokemon/0139_omastar/omastar_shiny.png": "normal_sprite:shiny/0139_omastar_shiny.png",
+    "cobblemon:textures/pokemon/0139_omastar/omastar_shiny.png#alpha": "normal_sprite:alpha/shiny/0139_omastar_shiny.png"
+  }
+}

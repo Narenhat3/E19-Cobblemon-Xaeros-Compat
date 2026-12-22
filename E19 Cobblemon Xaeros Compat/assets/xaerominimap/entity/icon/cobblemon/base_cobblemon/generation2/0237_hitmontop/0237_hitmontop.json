@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0237_hitmontop/hitmontop.png": "normal_sprite:regular/0237_hitmontop.png",
+    "cobblemon:textures/pokemon/0237_hitmontop/hitmontop.png#alpha": "normal_sprite:alpha/regular/0237_hitmontop.png",
+
+    "cobblemon:textures/pokemon/0237_hitmontop/hitmontop_shiny.png": "normal_sprite:shiny/0237_hitmontop_shiny.png",
+    "cobblemon:textures/pokemon/0237_hitmontop/hitmontop_shiny.png#alpha": "normal_sprite:alpha/shiny/0237_hitmontop_shiny.png"
+  }
+}

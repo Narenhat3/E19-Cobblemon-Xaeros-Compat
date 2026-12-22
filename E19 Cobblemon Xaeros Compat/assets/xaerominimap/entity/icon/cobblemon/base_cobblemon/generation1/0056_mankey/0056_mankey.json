@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0056_mankey/mankey.png": "normal_sprite:regular/0056_mankey.png",
+    "cobblemon:textures/pokemon/0056_mankey/mankey.png#alpha": "normal_sprite:alpha/regular/0056_mankey.png",
+
+    "cobblemon:textures/pokemon/0056_mankey/mankey_shiny.png": "normal_sprite:shiny/0056_mankey_shiny.png",
+    "cobblemon:textures/pokemon/0056_mankey/mankey_shiny.png#alpha": "normal_sprite:alpha/shiny/0056_mankey_shiny.png"
+  }
+}

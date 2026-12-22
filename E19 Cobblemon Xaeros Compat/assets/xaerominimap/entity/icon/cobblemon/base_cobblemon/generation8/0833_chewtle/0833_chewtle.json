@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0833_chewtle/chewtle.png": "normal_sprite:regular/0833_chewtle.png",
+    "cobblemon:textures/pokemon/0833_chewtle/chewtle.png#alpha": "normal_sprite:alpha/regular/0833_chewtle.png",
+
+    "cobblemon:textures/pokemon/0833_chewtle/chewtle_shiny.png": "normal_sprite:shiny/0833_chewtle_shiny.png",
+    "cobblemon:textures/pokemon/0833_chewtle/chewtle_shiny.png#alpha": "normal_sprite:alpha/shiny/0833_chewtle_shiny.png"
+  }
+}

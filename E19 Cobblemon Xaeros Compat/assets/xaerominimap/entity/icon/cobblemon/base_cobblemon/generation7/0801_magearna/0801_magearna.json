@@ -1,0 +1,51 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0801_magearna/magearna.png": "normal_sprite:regular/0801_magearna.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna.png#alpha": "normal_sprite:alpha/regular/0801_magearna.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_shiny.png": "normal_sprite:shiny/0801_magearna_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_mega.png": "normal_sprite:regular/0801_magearna_mega.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_mega.png#alpha": "normal_sprite:alpha/regular/0801_magearna_mega.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_mega_shiny.png": "normal_sprite:shiny/0801_magearna_mega_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_off.png": "normal_sprite:regular/0801_magearna_off.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_off.png#alpha": "normal_sprite:alpha/regular/0801_magearna_off.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_off_shiny.png": "normal_sprite:shiny/0801_magearna_off_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_off_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_off_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original.png": "normal_sprite:regular/0801_magearna_original.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original.png#alpha": "normal_sprite:alpha/regular/0801_magearna_original.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_shiny.png": "normal_sprite:shiny/0801_magearna_original_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_original_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_mega.png": "normal_sprite:regular/0801_magearna_original_mega.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_mega.png#alpha": "normal_sprite:alpha/regular/0801_magearna_original_mega.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_mega_shiny.png": "normal_sprite:shiny/0801_magearna_original_mega_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_original_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_off.png": "normal_sprite:regular/0801_magearna_original_off.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_off.png#alpha": "normal_sprite:alpha/regular/0801_magearna_original_off.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_off_shiny.png": "normal_sprite:shiny/0801_magearna_original_off_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_off_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_original_off_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_sleeping.png": "normal_sprite:regular/0801_magearna_original_sleeping.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_sleeping.png#alpha": "normal_sprite:alpha/regular/0801_magearna_original_sleeping.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_sleeping_shiny.png": "normal_sprite:shiny/0801_magearna_original_sleeping_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_original_sleeping_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_original_sleeping_shiny.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_sleeping.png": "normal_sprite:regular/0801_magearna_sleeping.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_sleeping.png#alpha": "normal_sprite:alpha/regular/0801_magearna_sleeping.png",
+
+    "cobblemon:textures/pokemon/0801_magearna/magearna_sleeping_shiny.png": "normal_sprite:shiny/0801_magearna_sleeping_shiny.png",
+    "cobblemon:textures/pokemon/0801_magearna/magearna_sleeping_shiny.png#alpha": "normal_sprite:alpha/shiny/0801_magearna_sleeping_shiny.png"
+  }
+}

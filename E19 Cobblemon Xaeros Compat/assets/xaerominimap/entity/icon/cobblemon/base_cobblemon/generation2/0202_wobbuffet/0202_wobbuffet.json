@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet.png": "normal_sprite:regular/0202_wobbuffet.png",
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet.png#alpha": "normal_sprite:alpha/regular/0202_wobbuffet.png",
+
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet_shiny.png": "normal_sprite:shiny/0202_wobbuffet_shiny.png",
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet_shiny.png#alpha": "normal_sprite:alpha/shiny/0202_wobbuffet_shiny.png",
+
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet.png#female": "normal_sprite:regular/0202_wobbuffet_female.png",
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet.png#female,alpha": "normal_sprite:alpha/regular/0202_wobbuffet_female.png",
+
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet_shiny.png#female": "normal_sprite:shiny/0202_wobbuffet_female_shiny.png",
+    "cobblemon:textures/pokemon/0202_wobbuffet/wobbuffet_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0202_wobbuffet_female_shiny.png"
+  }
+}

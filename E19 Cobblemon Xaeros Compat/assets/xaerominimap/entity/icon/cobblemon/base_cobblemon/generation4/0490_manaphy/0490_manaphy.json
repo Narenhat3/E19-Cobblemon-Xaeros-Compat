@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0490_manaphy/manaphy.png": "normal_sprite:regular/0490_manaphy.png",
+    "cobblemon:textures/pokemon/0490_manaphy/manaphy.png#alpha": "normal_sprite:alpha/regular/0490_manaphy.png",
+
+    "cobblemon:textures/pokemon/0490_manaphy/manaphy_shiny.png": "normal_sprite:shiny/0490_manaphy_shiny.png",
+    "cobblemon:textures/pokemon/0490_manaphy/manaphy_shiny.png#alpha": "normal_sprite:alpha/shiny/0490_manaphy_shiny.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0674_pancham/pancham.png": "normal_sprite:regular/0674_pancham.png",
+    "cobblemon:textures/pokemon/0674_pancham/pancham.png#alpha": "normal_sprite:alpha/regular/0674_pancham.png",
+
+    "cobblemon:textures/pokemon/0674_pancham/pancham_shiny.png": "normal_sprite:shiny/0674_pancham_shiny.png",
+    "cobblemon:textures/pokemon/0674_pancham/pancham_shiny.png#alpha": "normal_sprite:alpha/shiny/0674_pancham_shiny.png",
+
+    "cobblemon:textures/pokemon/0674_pancham/pancham.png#cosmetic_item-black_glasses": "normal_sprite:regular/0674_pancham_black_glasses.png",
+    "cobblemon:textures/pokemon/0674_pancham/pancham.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/regular/0674_pancham_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0674_pancham/pancham_shiny.png#cosmetic_item-black_glasses": "normal_sprite:shiny/0674_pancham_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0674_pancham/pancham_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/shiny/0674_pancham_black_glasses_shiny.png"
+  }
+}

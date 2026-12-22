@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf.png": "normal_sprite:regular/0274_nuzleaf.png",
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf.png#alpha": "normal_sprite:alpha/regular/0274_nuzleaf.png",
+
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf_shiny.png": "normal_sprite:shiny/0274_nuzleaf_shiny.png",
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf_shiny.png#alpha": "normal_sprite:alpha/shiny/0274_nuzleaf_shiny.png",
+
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf.png#female": "normal_sprite:regular/0274_nuzleaf_female.png",
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf.png#female,alpha": "normal_sprite:alpha/regular/0274_nuzleaf_female.png",
+
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf_shiny.png#female": "normal_sprite:shiny/0274_nuzleaf_female_shiny.png",
+    "cobblemon:textures/pokemon/0274_nuzleaf/nuzleaf_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0274_nuzleaf_female_shiny.png"
+  }
+}

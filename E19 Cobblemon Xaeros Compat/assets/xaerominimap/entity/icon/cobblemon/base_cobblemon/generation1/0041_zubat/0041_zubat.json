@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0041_zubat/zubat.png": "normal_sprite:regular/0041_zubat.png",
+    "cobblemon:textures/pokemon/0041_zubat/zubat.png#alpha": "normal_sprite:alpha/regular/0041_zubat.png",
+
+    "cobblemon:textures/pokemon/0041_zubat/zubat_shiny.png": "normal_sprite:shiny/0041_zubat_shiny.png",
+    "cobblemon:textures/pokemon/0041_zubat/zubat_shiny.png#alpha": "normal_sprite:alpha/shiny/0041_zubat_shiny.png",
+
+    "cobblemon:textures/pokemon/0041_zubat/zubat.png#female": "normal_sprite:regular/0041_zubat_female.png",
+    "cobblemon:textures/pokemon/0041_zubat/zubat.png#female,alpha": "normal_sprite:alpha/regular/0041_zubat_female.png",
+
+    "cobblemon:textures/pokemon/0041_zubat/zubat_shiny.png#female": "normal_sprite:shiny/0041_zubat_female_shiny.png",
+    "cobblemon:textures/pokemon/0041_zubat/zubat_shiny.png#female,alpha": "normal_sprite:alpha/shiny/0041_zubat_female_shiny.png"
+  }
+}

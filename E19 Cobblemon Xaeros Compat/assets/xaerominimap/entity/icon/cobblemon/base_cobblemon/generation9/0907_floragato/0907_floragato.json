@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0907_floragato/floragato.png": "normal_sprite:regular/0907_floragato.png",
+    "cobblemon:textures/pokemon/0907_floragato/floragato.png#alpha": "normal_sprite:alpha/regular/0907_floragato.png",
+
+    "cobblemon:textures/pokemon/0907_floragato/floragato_shiny.png": "normal_sprite:shiny/0907_floragato_shiny.png",
+    "cobblemon:textures/pokemon/0907_floragato/floragato_shiny.png#alpha": "normal_sprite:alpha/shiny/0907_floragato_shiny.png"
+  }
+}

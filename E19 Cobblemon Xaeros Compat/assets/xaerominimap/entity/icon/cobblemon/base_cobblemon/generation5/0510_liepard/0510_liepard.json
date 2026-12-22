@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0510_liepard/liepard.png": "normal_sprite:regular/0510_liepard.png",
+    "cobblemon:textures/pokemon/0510_liepard/liepard.png#alpha": "normal_sprite:alpha/regular/0510_liepard.png",
+
+    "cobblemon:textures/pokemon/0510_liepard/liepard_shiny.png": "normal_sprite:shiny/0510_liepard_shiny.png",
+    "cobblemon:textures/pokemon/0510_liepard/liepard_shiny.png#alpha": "normal_sprite:alpha/shiny/0510_liepard_shiny.png"
+  }
+}

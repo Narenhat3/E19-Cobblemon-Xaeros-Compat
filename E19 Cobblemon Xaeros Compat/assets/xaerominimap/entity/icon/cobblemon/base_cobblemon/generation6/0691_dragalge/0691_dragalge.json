@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge.png": "normal_sprite:regular/0691_dragalge.png",
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge.png#alpha": "normal_sprite:alpha/regular/0691_dragalge.png",
+
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge_shiny.png": "normal_sprite:shiny/0691_dragalge_shiny.png",
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge_shiny.png#alpha": "normal_sprite:alpha/shiny/0691_dragalge_shiny.png",
+
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge_mega.png": "normal_sprite:regular/0691_dragalge_mega.png",
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge_mega.png#alpha": "normal_sprite:alpha/regular/0691_dragalge_mega.png",
+
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge_mega_shiny.png": "normal_sprite:shiny/0691_dragalge_mega_shiny.png",
+    "cobblemon:textures/pokemon/0691_dragalge/dragalge_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0691_dragalge_mega_shiny.png"
+  }
+}

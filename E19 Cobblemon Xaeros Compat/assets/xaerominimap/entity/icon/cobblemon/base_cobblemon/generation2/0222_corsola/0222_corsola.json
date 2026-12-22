@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0222_corsola/corsola.png": "normal_sprite:regular/0222_corsola.png",
+    "cobblemon:textures/pokemon/0222_corsola/corsola.png#alpha": "normal_sprite:alpha/regular/0222_corsola.png",
+
+    "cobblemon:textures/pokemon/0222_corsola/corsola_shiny.png": "normal_sprite:shiny/0222_corsola_shiny.png",
+    "cobblemon:textures/pokemon/0222_corsola/corsola_shiny.png#alpha": "normal_sprite:alpha/shiny/0222_corsola_shiny.png",
+
+    "cobblemon:textures/pokemon/0222_corsola/corsola_galarian.png": "normal_sprite:regular/0222_corsola_galarian.png",
+    "cobblemon:textures/pokemon/0222_corsola/corsola_galarian.png#alpha": "normal_sprite:alpha/regular/0222_corsola_galarian.png",
+
+    "cobblemon:textures/pokemon/0222_corsola/corsola_galarian_shiny.png": "normal_sprite:shiny/0222_corsola_galarian_shiny.png",
+    "cobblemon:textures/pokemon/0222_corsola/corsola_galarian_shiny.png#alpha": "normal_sprite:alpha/shiny/0222_corsola_galarian_shiny.png"
+  }
+}

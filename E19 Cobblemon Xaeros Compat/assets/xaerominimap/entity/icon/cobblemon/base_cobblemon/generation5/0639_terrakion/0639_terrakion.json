@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0639_terrakion/terrakion.png": "normal_sprite:regular/0639_terrakion.png",
+    "cobblemon:textures/pokemon/0639_terrakion/terrakion.png#alpha": "normal_sprite:alpha/regular/0639_terrakion.png",
+
+    "cobblemon:textures/pokemon/0639_terrakion/terrakion_shiny.png": "normal_sprite:shiny/0639_terrakion_shiny.png",
+    "cobblemon:textures/pokemon/0639_terrakion/terrakion_shiny.png#alpha": "normal_sprite:alpha/shiny/0639_terrakion_shiny.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "cobblemon:textures/pokemon/0092_gastly/gastly.png": "normal_sprite:regular/0092_gastly.png",
+    "cobblemon:textures/pokemon/0092_gastly/gastly.png#alpha": "normal_sprite:alpha/regular/0092_gastly.png",
+
+    "cobblemon:textures/pokemon/0092_gastly/gastly_shiny.png": "normal_sprite:shiny/0092_gastly_shiny.png",
+    "cobblemon:textures/pokemon/0092_gastly/gastly_shiny.png#alpha": "normal_sprite:alpha/shiny/0092_gastly_shiny.png"
+  }
+}
