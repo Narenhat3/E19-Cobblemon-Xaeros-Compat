@@ -1,4 +1,4 @@
-# CobbleXaeroIcons Wiki
+# Cobble Xaeros Compat Wiki
 
 CobbleXaeroIcons lets resource packs define custom Xaero's Minimap and World Map radar icons for Cobblemon Pokemon based on their textures, model layers, Cobblemon aspects, and live battle state.
 
