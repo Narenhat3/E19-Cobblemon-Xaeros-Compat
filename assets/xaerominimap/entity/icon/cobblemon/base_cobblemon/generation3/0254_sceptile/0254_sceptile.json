@@ -16,6 +16,12 @@
     "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega.png#alpha": "normal_sprite:alpha/regular/0254_sceptile_mega.png",
 
     "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega_shiny.png": "normal_sprite:shiny/0254_sceptile_mega_shiny.png",
-    "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0254_sceptile_mega_shiny.png"
+    "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0254_sceptile_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega.png#cosmetic_item-stick": "normal_sprite:addon/mega_showdown/regular/0254_sceptile_mega_twig.png",
+    "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega.png#cosmetic_item-stick,alpha": "normal_sprite:alpha/addon/mega_showdown/regular/0254_sceptile_mega_twig.png",
+
+    "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega_shiny.png#cosmetic_item-stick": "normal_sprite:addon/mega_showdown/shiny/0254_sceptile_mega_twig_shiny.png",
+    "cobblemon:textures/pokemon/0254_sceptile/sceptile_mega_shiny.png#cosmetic_item-stick,alpha": "normal_sprite:alpha/addon/mega_showdown/shiny/0254_sceptile_mega_twig_shiny.png"
   }
 }

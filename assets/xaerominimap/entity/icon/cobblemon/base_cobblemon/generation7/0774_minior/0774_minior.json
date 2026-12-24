@@ -1,108 +1,51 @@
 {
   "variants": {
-    "cobblemon:textures/pokemon/0774_minior/minior_blue.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_blue.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_blue.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_blue.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_blue.png": "normal_sprite:regular/0774_minior_blue.png",
     "cobblemon:textures/pokemon/0774_minior/minior_blue.png#alpha": "normal_sprite:alpha/regular/0774_minior_blue.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,blue-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,blue-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#blue-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#blue-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,blue-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,blue-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_green.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_green.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_green.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_green.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_green.png": "normal_sprite:regular/0774_minior_green.png",
     "cobblemon:textures/pokemon/0774_minior/minior_green.png#alpha": "normal_sprite:alpha/regular/0774_minior_green.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,green-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,green-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#green-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#green-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,green-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,green-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_indigo.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_indigo.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_indigo.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_indigo.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_indigo.png": "normal_sprite:regular/0774_minior_indigo.png",
     "cobblemon:textures/pokemon/0774_minior/minior_indigo.png#alpha": "normal_sprite:alpha/regular/0774_minior_indigo.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,indigo-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,indigo-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#indigo-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#indigo-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,indigo-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,indigo-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_orange.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_orange.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_orange.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_orange.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_orange.png": "normal_sprite:regular/0774_minior_orange.png",
     "cobblemon:textures/pokemon/0774_minior/minior_orange.png#alpha": "normal_sprite:alpha/regular/0774_minior_orange.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,orange-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,orange-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#orange-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#orange-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,orange-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,orange-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_red.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_red.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_red.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_red.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_red.png": "normal_sprite:regular/0774_minior_red.png",
     "cobblemon:textures/pokemon/0774_minior/minior_red.png#alpha": "normal_sprite:alpha/regular/0774_minior_red.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,red-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,red-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#red-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#red-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,red-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,red-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_violet.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_violet.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_violet.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_violet.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_violet.png": "normal_sprite:regular/0774_minior_violet.png",
     "cobblemon:textures/pokemon/0774_minior/minior_violet.png#alpha": "normal_sprite:alpha/regular/0774_minior_violet.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,violet-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,violet-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#violet-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#violet-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,violet-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,violet-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_yellow.png#meteor-form": "normal_sprite:regular/0774_minior.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_yellow.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_yellow.png#meteor-form": "normal_sprite:regular/0774_minior_meteor.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_yellow.png#meteor-form,alpha": "normal_sprite:alpha/regular/0774_minior_meteor.png",
 
     "cobblemon:textures/pokemon/0774_minior/minior_yellow.png": "normal_sprite:regular/0774_minior_yellow.png",
     "cobblemon:textures/pokemon/0774_minior/minior_yellow.png#alpha": "normal_sprite:alpha/regular/0774_minior_yellow.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,yellow-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,yellow-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form": "normal_sprite:shiny/0774_minior_meteor_shiny.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#meteor-form,alpha": "normal_sprite:alpha/shiny/0774_minior_meteor_shiny.png",
 
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#yellow-core": "normal_sprite:shiny/0774_minior_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#yellow-core,alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png",
-
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,yellow-core": "normal_sprite:shiny/0774_minior_core_shiny.png",
-    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#core-form,yellow-core,alpha": "normal_sprite:alpha/shiny/0774_minior_core_shiny.png"
+    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png": "normal_sprite:shiny/0774_minior_shiny.png",
+    "cobblemon:textures/pokemon/0774_minior/minior_shiny.png#alpha": "normal_sprite:alpha/shiny/0774_minior_shiny.png"
   }
 }

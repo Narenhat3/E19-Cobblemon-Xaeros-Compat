@@ -28,6 +28,18 @@
     "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png#alpha": "normal_sprite:alpha/regular/0009_blastoise_mega.png",
 
     "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png": "normal_sprite:shiny/0009_blastoise_mega_shiny.png",
-    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0009_blastoise_mega_shiny.png"
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#alpha": "normal_sprite:alpha/shiny/0009_blastoise_mega_shiny.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png#cosmetic_item-black_glasses": "normal_sprite:addon/mega_showdown/regular/0009_blastoise_mega_black_glasses.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/addon/mega_showdown/regular/0009_blastoise_mega_black_glasses.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#cosmetic_item-black_glasses": "normal_sprite:addon/mega_showdown/shiny/0009_blastoise_mega_black_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#cosmetic_item-black_glasses,alpha": "normal_sprite:alpha/addon/mega_showdown/shiny/0009_blastoise_mega_black_glasses_shiny.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png#cosmetic_item-wise_glasses": "normal_sprite:addon/mega_showdown/regular/0009_blastoise_mega_wise_glasses.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega.png#cosmetic_item-wise_glasses,alpha": "normal_sprite:alpha/addon/mega_showdown/regular/0009_blastoise_mega_wise_glasses.png",
+
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#cosmetic_item-wise_glasses": "normal_sprite:addon/mega_showdown/shiny/0009_blastoise_mega_wise_glasses_shiny.png",
+    "cobblemon:textures/pokemon/0009_blastoise/blastoise_mega_shiny.png#cosmetic_item-wise_glasses,alpha,": "normal_sprite:alpha/addon/mega_showdown/shiny/0009_blastoise_mega_wise_glasses_shiny.png"
   }
 }

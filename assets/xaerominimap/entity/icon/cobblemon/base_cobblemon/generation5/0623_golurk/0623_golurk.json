@@ -3,11 +3,20 @@
     "cobblemon:textures/pokemon/0623_golurk/golurk_1.png": "normal_sprite:regular/0623_golurk.png",
     "cobblemon:textures/pokemon/0623_golurk/golurk_1.png#alpha": "normal_sprite:alpha/regular/0623_golurk.png",
 
+    "cobblemon:textures/pokemon/0623_golurk/golurk_1.png@flying": "normal_sprite:regular/0623_golurk_flying.png",
+    "cobblemon:textures/pokemon/0623_golurk/golurk_1.png#alpha@flying": "normal_sprite:alpha/regular/0623_golurk_flying.png",
+
     "cobblemon:textures/pokemon/0623_golurk/golurk_2.png": "normal_sprite:regular/0623_golurk.png",
     "cobblemon:textures/pokemon/0623_golurk/golurk_2.png#alpha": "normal_sprite:alpha/regular/0623_golurk.png",
 
+    "cobblemon:textures/pokemon/0623_golurk/golurk_2.png@flying": "normal_sprite:regular/0623_golurk_flying.png",
+    "cobblemon:textures/pokemon/0623_golurk/golurk_2.png#alpha@flying": "normal_sprite:alpha/regular/0623_golurk_flying.png",
+
     "cobblemon:textures/pokemon/0623_golurk/golurk_3.png": "normal_sprite:regular/0623_golurk.png",
     "cobblemon:textures/pokemon/0623_golurk/golurk_3.png#alpha": "normal_sprite:alpha/regular/0623_golurk.png",
+
+    "cobblemon:textures/pokemon/0623_golurk/golurk_3.png@flying": "normal_sprite:regular/0623_golurk_flying.png",
+    "cobblemon:textures/pokemon/0623_golurk/golurk_3.png#alpha@flying": "normal_sprite:alpha/regular/0623_golurk_flying.png",
 
     "cobblemon:textures/pokemon/0623_golurk/golurk_mega.png": "normal_sprite:regular/0623_golurk_mega.png",
     "cobblemon:textures/pokemon/0623_golurk/golurk_mega.png#alpha": "normal_sprite:alpha/regular/0623_golurk_mega.png",
@@ -18,10 +27,19 @@
     "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_1.png": "normal_sprite:shiny/0623_golurk_shiny.png",
     "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_1.png#alpha": "normal_sprite:alpha/shiny/0623_golurk_shiny.png",
 
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_1.png@flying": "normal_sprite:shiny/0623_golurk_flying_shiny.png",
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_1.png#alpha@flying": "normal_sprite:alpha/shiny/0623_golurk_flying_shiny.png",
+
     "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_2.png": "normal_sprite:shiny/0623_golurk_shiny.png",
     "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_2.png#alpha": "normal_sprite:alpha/shiny/0623_golurk_shiny.png",
 
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_2.png@flying": "normal_sprite:shiny/0623_golurk_flying_shiny.png",
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_2.png#alpha@flying": "normal_sprite:alpha/shiny/0623_golurk_flying_shiny.png",
+
     "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_3.png": "normal_sprite:shiny/0623_golurk_shiny.png",
-    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_3.png#alpha": "normal_sprite:alpha/shiny/0623_golurk_shiny.png"
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_3.png#alpha": "normal_sprite:alpha/shiny/0623_golurk_shiny.png",
+
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_3.png@flying": "normal_sprite:shiny/0623_golurk_flying_shiny.png",
+    "cobblemon:textures/pokemon/0623_golurk/golurk_shiny_3.png#alpha@flying": "normal_sprite:alpha/shiny/0623_golurk_flying_shiny.png"
   }
 }
